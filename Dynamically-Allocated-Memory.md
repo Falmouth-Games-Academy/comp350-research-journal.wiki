@@ -1,0 +1,1 @@
+Dynamically Allocated Memory is when you controll the size of a variable.
