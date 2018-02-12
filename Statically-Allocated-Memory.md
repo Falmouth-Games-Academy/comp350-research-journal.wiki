@@ -1,1 +1,1 @@
-Statically Allocated Memory
+Statically Allocated Memory is when a variable is declared st the begining of a program, Global and Static variables fall into this category.
