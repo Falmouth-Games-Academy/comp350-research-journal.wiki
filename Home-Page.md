@@ -1,4 +1,4 @@
-Welcome to the comp350-research-journal wiki!
+Welcome to the comp350-research-journal wiki for optimisation!
 
 [Arrays of Structures vs Structures of Array](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Arrays-of-Structures-vs-Structures-of-Array)
 
