@@ -2,7 +2,7 @@ Arrays of Structures vs Structures of Array
 
 Wikipedia page - https://en.wikipedia.org/wiki/AOS_and_SOA
 
-'''c++
+```c++
 struct Point {
 	int x;
 	int y;
@@ -64,4 +64,4 @@ void print_names(const Balls& bs) {
 		std::cout << *c_name << '\n';
 	}
 }
-'''
+```
