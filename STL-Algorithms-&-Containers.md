@@ -10,6 +10,9 @@
 | deque         | hash_set, hash_map, hash_multimap,hash_multiset      |    |
 
 
+
+
+
 ## Sequence Containers
 ### std::vector VS std::list VS std::deque
 [Benchmarking C++ Containers](https://baptiste-wicht.com/posts/2012/12/cpp-benchmark-vector-list-deque.html)
@@ -30,4 +33,17 @@ Conclusions can be drawn out as to what you should use each data structure for:
 * Non-trivial data type: use std::list unless you need the container especially for searching. But for multiple modifications of the container, it will be very slow.
 * Push to front: use std::deque or std::list
 
+### Big O notation Performance
+
+| Container     | Insertion     | Access | Erase        | Find         | 
+| ------------- |:-------------:|:-----:|:-------------:|:-------------:|
+| Vector / string| Back: O(1) or O(n) Other: O(n) | O(1) |  Back: O(1) Other: O(n) | Sorted: O(log n) Other: O(n) |
+| vector        | Insertion     |   Access     | Erase        | Find         |
+| list          | Insertion     |   Access     | Erase        | Find         |
+| slist         | Insertion     |   Access     | Erase        | Find         |
+| deque         | Insertion     |   Access     | Erase        | Find         |
+
 ## Associative Containers
+
+
+![Big O](https://cdn-images-1.medium.com/max/1600/1*yekzNjsqZzGCET2KotEROQ.png "Big O notation")
