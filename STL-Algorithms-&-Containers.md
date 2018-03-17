@@ -1,5 +1,7 @@
 # STL Containers
 The Standard template library contains a variety of different container types, as represented in the table below. Containers are objects that store data.
+
+
 | Sequence      | Associative   | Other |
 | ------------- |:-------------:| -----:|
 | pair          | set           | bitset |
