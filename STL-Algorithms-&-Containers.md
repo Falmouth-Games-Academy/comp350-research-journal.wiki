@@ -33,17 +33,19 @@ Conclusions can be drawn out as to what you should use each data structure for:
 * Non-trivial data type: use std::list unless you need the container especially for searching. But for multiple modifications of the container, it will be very slow.
 * Push to front: use std::deque or std::list
 
-### Big O notation Performance
+### Big O Notation Sequence Container Performance
 
 | Container     | Insertion     | Access | Erase        | Find         | 
 | ------------- |:-------------:|:-----:|:-------------:|:-------------:|
 | Vector / string| Back: O(1) or O(n) Other: O(n) | O(1) |  Back: O(1) Other: O(n) | Sorted: O(log n) Other: O(n) |
-| vector        | Insertion     |   Access     | Erase        | Find         |
-| list          | Insertion     |   Access     | Erase        | Find         |
-| slist         | Insertion     |   Access     | Erase        | Find         |
-| deque         | Insertion     |   Access     | Erase        | Find         |
+| deque         | Back/Front: O(1) Other: O(n)|   O(1)| Back/Front: O(1) Other: O(n)        | Sorted: O(log n)Other: O(n)|
+| list          | Back/Front: O(1) With iterator: O(1) Index: O(n)|   Back/Front: O(1) With iterator: O(1) Index: O(n)     | Back/Front: O(1) With iterator: O(1) Index: O(n)| O(n)|
 
 ## Associative Containers
 
+| Container     | Insertion     | Access | Erase        | Find          | 
+| ------------- |:-------------:|:-----:|:-------------:|:-------------:|
+| set / map     | O(log n)    |   --    | O(log n)      | O(log n)      |
+| unordered_set / unordered_map  | O(1) or O(n) |   O(1) or O(n)  | O(1) or O(n) | O(1) or O(n)|
 
 ![Big O](https://cdn-images-1.medium.com/max/1600/1*yekzNjsqZzGCET2KotEROQ.png "Big O notation")
