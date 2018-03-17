@@ -1,5 +1,5 @@
 # STL Containers
-
+The Standard template library contains a variety of different container types, as represented in the table below. Containers are objects that store data.
 | Sequence      | Associative   | Other |
 | ------------- |:-------------:| -----:|
 | pair          | set           | bitset |
@@ -45,4 +45,8 @@ Conclusions can be drawn out as to what you should use each data structure for:
 ![Big O](https://cdn-images-1.medium.com/max/1600/1*yekzNjsqZzGCET2KotEROQ.png "Big O notation")
 
 # STL Algorithms
+The Standard template library contains a large number of algorithms to perform various functions, such as; sort, search, reverse.
+These algorithms can be used on almost all of the standard template library containers.
+The Full list of algorithms within the template library can be found [here](http://en.cppreference.com/w/cpp/algorithm). 
+
 
