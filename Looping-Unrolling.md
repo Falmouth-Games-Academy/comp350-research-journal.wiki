@@ -3,3 +3,7 @@ Loop unrolling is process of optimising the efficiency of a function speed. It a
 static Loop unrolling reduces iterations in loops  by manually carrying out a repetitive function so that there is no need for the program to keep checking the loop state. For example instead of a for loop printing text a certain number of times just doing it manually using a function is more efficient. Dynamic loop unrolling is where just-in-time compilers decide while the program is running whether to use a normal loop or utilise individual instructions. This is used in situations where the size of an array is unknown. 
 
 ## Why use loop unrolling?
+Loop unrolling is a technique for optimisation. Using this technique can improve execution time for functions. Reducing how expensive loops are to run is a big part of this. Using loop unrolling also allows for dependency chains to be broken which can mean functions can be scheduled more efficiently. 
+
+## Drawbacks to loop unrolling?
+Loop unrolling can massively impact on code readability which may make it harder to maintain.
