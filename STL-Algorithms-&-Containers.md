@@ -29,6 +29,8 @@ Conclusions can be drawn out as to what you should use each data structure for:
 * Non-trivial data type: use std::list unless you need the container especially for searching. But for multiple modifications of the container, it will be very slow.
 * Push to front: use std::deque or std::list
 
+The Pair container, is the simplest container in the STL, as it only can contain two elements. The pairs values can be accessed through its public members; _first_type_ and _second_type_. The pair container is a particular case of tuple.
+
 ### Big O Notation Sequence Container Performance
 
 | Container     | Insertion     | Access | Erase        | Find         | 
