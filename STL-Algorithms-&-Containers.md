@@ -12,7 +12,7 @@ The Standard template library contains a variety of different container types, a
 
 
 
-## Sequence Containers
+## STL Sequence Containers
 ### std::vector VS std::list VS std::deque
 [Benchmarking C++ Containers](https://baptiste-wicht.com/posts/2012/12/cpp-benchmark-vector-list-deque.html)
 
@@ -39,7 +39,7 @@ The Pair container, is the simplest container in the STL, as it only can contain
 | deque         | Back/Front: O(1) Other: O(n)|   O(1)| Back/Front: O(1) Other: O(n)        | Sorted: O(log n)Other: O(n)|
 | list          | Back/Front: O(1) With iterator: O(1) Index: O(n)|   Back/Front: O(1) With iterator: O(1) Index: O(n)     | Back/Front: O(1) With iterator: O(1) Index: O(n)| O(n)|
 
-## Associative Containers
+## STL Associative Containers
 Associative containers differ from sequence containers in a verity of ways.
 For example, they automatically keep themselves sorted. Set and maps reject duplicate entries and maps and multimaps generally ignore half of each object they contain.
 
