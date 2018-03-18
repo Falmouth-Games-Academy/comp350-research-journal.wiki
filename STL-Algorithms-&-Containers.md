@@ -40,6 +40,8 @@ The Pair container, is the simplest container in the STL, as it only can contain
 | list          | Back/Front: O(1) With iterator: O(1) Index: O(n)|   Back/Front: O(1) With iterator: O(1) Index: O(n)     | Back/Front: O(1) With iterator: O(1) Index: O(n)| O(n)|
 
 ## Associative Containers
+Associative containers differ from sequence containers in a verity of ways.
+For example, they automatically keep themselves sorted. Set and maps reject duplicate entries and maps and multimaps generally ignore half of each object they contain.
 
 | Container     | Insertion     | Access | Erase        | Find          | 
 | ------------- |:-------------:|:-----:|:-------------:|:-------------:|
