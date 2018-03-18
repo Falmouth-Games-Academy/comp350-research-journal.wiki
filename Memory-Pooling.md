@@ -1,5 +1,3 @@
-# Memory Pooling
-
 ## What is memory pooling? 
 Memory pooling is the act of allocating free space to subsystems of a program before the subsystems are created effectively cutting the memory you have access to into chunks before the program runs.
 
