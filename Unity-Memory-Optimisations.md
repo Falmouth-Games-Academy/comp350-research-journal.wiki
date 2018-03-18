@@ -4,7 +4,7 @@ Outside of those cases Microsoft recommend using StringBuilders. Similarly Unity
 
 Gotseva compares Strings and StringBuilders for a number of different operations such as insert, remove, and replace. She tested each version 10 million times. Her results found that Strings are better when the whole String is being replaced but for insert StringBuilder cost less.  This suggests that for Unity optimisation StringBuilders are more efficient.  
 
-[1: Blog post by Andrew Fray on Unity memory optimisation](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)
+[1: Blog post by Andrew Fray on Unity memory optimisation](https://andrewfray.wordpress.com/2013/02/04/reducing-memory-usage-in-unity-c-and-netmono/)  
 [2: An Investigation of String and String Builder Classes in C#](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.683.8611&rep=rep1&type=pdf)
 
 
