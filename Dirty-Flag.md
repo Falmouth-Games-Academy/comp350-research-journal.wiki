@@ -5,4 +5,5 @@ Most games have something called a scene graph which is a data structure that co
 
 References:
 [1] http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.11.5295&rep=rep1&type=pdf
+
 [2] Laplante, Philip A, Dictionary of Computer Science, Engineering, and Technology
