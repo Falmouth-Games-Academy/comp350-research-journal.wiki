@@ -48,7 +48,11 @@ For example, they automatically keep themselves sorted. Set and maps reject dupl
 | set / map     | O(log n)    |   --    | O(log n)      | O(log n)      |
 | unordered_set / unordered_map  | O(1) or O(n) |   O(1) or O(n)  | O(1) or O(n) | O(1) or O(n)|
 
+The Performance of is data is represented by the [Big O notation](https://en.wikipedia.org/wiki/Big_O_notation) and can be seen in the image below.
+
 ![Big O](https://cdn-images-1.medium.com/max/1600/1*yekzNjsqZzGCET2KotEROQ.png "Big O notation")
+
+This big O notation represents the logarithmic growth of the performance of different containers.
 
 # STL Algorithms
 The Standard template library contains a large number of algorithms to perform various functions, such as; sort, search, reverse.
