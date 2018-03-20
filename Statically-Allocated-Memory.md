@@ -13,5 +13,9 @@ void func()
 ```
 Statically allocated memory produces more efficient code than dynamic memory due to its fixed size, the compiler will also throw an exception to any `null` value before the program starts.
 
-Source:
-[]()
+![](https://www.researchgate.net/profile/Prabhudev_Irabashetti/publication/265166374/figure/fig2/AS:295882940534784@1447555398016/Difference-between-static-and-dynamic-allocation.png)
+
+Sources:
+
+[Dynamic Memory Allocation: Role in Memory Management](https://www.researchgate.net/figure/Difference-between-static-and-dynamic-allocation_fig2_265166374)
+[Stack Overflow](https://stackoverflow.com/questions/8385322/difference-between-static-memory-allocation-and-dynamic-memory-allocation)
