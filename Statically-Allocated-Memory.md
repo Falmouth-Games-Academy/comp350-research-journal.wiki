@@ -18,4 +18,5 @@ Statically allocated memory produces more efficient code than dynamic memory due
 Sources:
 
 [Dynamic Memory Allocation: Role in Memory Management](https://www.researchgate.net/figure/Difference-between-static-and-dynamic-allocation_fig2_265166374)
+
 [Stack Overflow](https://stackoverflow.com/questions/8385322/difference-between-static-memory-allocation-and-dynamic-memory-allocation)
