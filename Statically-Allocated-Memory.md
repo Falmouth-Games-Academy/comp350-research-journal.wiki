@@ -10,7 +10,7 @@ void func()
 {
     static int y = 5; // declaration and definition of a static variable.
 }
-
+```
 Statically allocated memory produces more efficient code than dynamic memory due to its fixed size, the compiler will also throw an exception to any `null` value before the program starts.
 
 Source:
