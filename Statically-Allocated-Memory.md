@@ -1,4 +1,4 @@
-Statically Allocated Memory is when a variable is declared at the beginning of a program, `global` and static` commands can create variables that fall into this category. Pretty much the opposite to dynamically allocated memory, more info on this can be found [here](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Dynamically-Allocated-Memory).
+Statically Allocated Memory is when a variable is declared at the beginning of a program, `global` and `static` commands can create variables that fall into this category. Pretty much the opposite to dynamically allocated memory, more info on this can be found [here](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Dynamically-Allocated-Memory).
 
 Here is an example of how you would declare a statically allocated variable:
 ```c++
