@@ -1,5 +1,6 @@
-Statically Allocated Memory is when a variable is declared st the begining of a program, Global and Static variables fall into this category.
+Statically Allocated Memory is when a variable is declared at the beginning of a program, Global and Static variables fall into this category.
 
+Here is an example of how you would declare a statically allocated variable:
 ```c++
 #include "myclass.h"
 
