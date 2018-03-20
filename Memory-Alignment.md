@@ -5,6 +5,15 @@ One methods of making objects align includes padding structs or classes with ext
 
 Different OS's have different general stack alignment's also such as OSX having a 16 byte stack and windows having a 4 byte stack.
 
+The image below shows an example of structuring memory to increase read speed of that object, as reading misaligned data requires bitshifting to fetch the required data.
 ![alt text](https://github.com/Alli1223/comp350-research-journal/blob/master/images/memory-alignment.png?raw=true "Memory Alignment")
 
-[GoodLink](https://wr.informatik.uni-hamburg.de/_media/teaching/wintersemester_2013_2014/epc-14-haase-svenhendrik-alignmentinc-paper.pdf)
+The consequences of having misaligned data varies widely between architectures, it doesn't affect most modern hardware[1]. However with slower processors, such as in mobile or old hardware, the affect can be much larger.
+Furthermore with some Advanced RISC Machines ([ARM](https://en.wikipedia.org/wiki/ARM_architecture)) and Reduced Instruction Set Computer ([RISC](https://en.wikipedia.org/wiki/Reduced_instruction_set_computer)) processors will respond with an alignment fault if an attempt is made to access misaligned data [2].
+
+
+[1]F. Chehimi, P. Coulton, and R. Edwards, “C++ optimizations for mobile applications,” in Consumer Electronics, 2006. ISCE’06. 2006 IEEE Tenth International Symposium on, pp. 1–6, IEEE, 2006.
+
+[2] https://wr.informatik.uni-hamburg.de/_media/teaching/wintersemester_2013_2014/epc-14-haase-svenhendrik-alignmentinc-paper.pdf
+
+[3] https://www.gamasutra.com/view/feature/3942/data_alignment_part_1.php?print=1
