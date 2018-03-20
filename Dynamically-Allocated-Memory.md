@@ -40,4 +40,7 @@ delete[] pointer;
 
 The first element here deletes a single element allocated using `new`, whereas the second element deletes the elements of an array using `new` and a size in brackets `[]`.
 
+Source:
+
+[Dynamic memory](http://www.cplusplus.com/doc/tutorial/dynamic/)
 
