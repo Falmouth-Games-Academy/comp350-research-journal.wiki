@@ -9,7 +9,9 @@ Gotseva compares Strings and StringBuilders for a number of different operations
 
 
 ## Co-routines:
- Co-routines can be used for optimization as instead running code in Update it can be run in a co-routine where it can be updated less frequently.  A potential optimization issue with  Co-routines is that the use of "new WaitForSeconds()", which is used to set the delay, creates garbage. If there are many objects updating using co-routines this can create a lot of garbage which effects performance. A solution is to cache "new WaitForSeconds()" to be reused in every update, this stops a new object from being created every time and reduces garbage collection.  
+ Co-routines can be used for optimization as instead running code in Update it can be run in a co-routine where it can be updated less frequently.  A potential optimization issue with  Co-routines is that the use of "new WaitForSeconds()", which is used to set the delay, creates garbage. If there are many objects updating using co-routines this can create a lot of garbage which effects performance. A solution is to cache "new WaitForSeconds()" to be reused in every update, this stops a new object from being created every time and reduces garbage collection. 
+
+![](http://chriskugler.com/wp-content/uploads/2015/01/010615_0709_UnityInvoke6.png) 
 
 [3: Blog post by Twisted Oak Studios on Coroutines in Unity](http://twistedoakstudios.com/blog/Post83_coroutines-more-than-you-want-to-know)  
 
