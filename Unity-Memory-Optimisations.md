@@ -13,8 +13,8 @@ Gotseva compares Strings and StringBuilders for a number of different operations
 
 ![](http://chriskugler.com/wp-content/uploads/2015/01/010615_0709_UnityInvoke6.png) 
 
-[3: Blog post by Twisted Oak Studios on Coroutines in Unity](http://twistedoakstudios.com/blog/Post83_coroutines-more-than-you-want-to-know) 
-[4: Unity Documentation on coroutines](https://docs.unity3d.com/Manual/Coroutines.html) 
+[3: Blog post by Twisted Oak Studios on Coroutines in Unity](http://twistedoakstudios.com/blog/Post83_coroutines-more-than-you-want-to-know)   
+[4: Unity Documentation on coroutines](https://docs.unity3d.com/Manual/Coroutines.html)   
 
 ## Draw Call Reduction  
 In Unity every GameObject on screen requires Unity to issue a Draw Call to the GPU to render it on screen. This is a resource intensive action and therefore Unity's official documentation suggest a couple of methods to optimise this. Gesota claims that the average desktop computer can handle between 50 to 500 draw calls per frame, however that article is from 2016 so those numbers may have changed now.  
