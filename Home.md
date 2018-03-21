@@ -1,4 +1,6 @@
 Welcome to the comp350-research-journal wiki for optimisation!
+# Optimisation
+Optimisation is the process of modyfying a system to make some features of it work more efficiently or use fewer resources. Below are a list of different optimisation methods.
 
 [Arrays of Structures vs Structures of Array](/Falmouth-Games-Academy/comp350-research-journal/wiki/Arrays-of-Structures-vs-Structures-of-Array)
 
