@@ -1,5 +1,7 @@
 ## Profiler:
-Unity had a built in profiler.....
+Unity had a built in profiler tool which available from the tool bar in unitys menu system. The profiler can be run at the same time as the game and it shows a breakdown of performance across various catagories over time. Running the profiler over a long period of time is suggested because it allows users to see the peaks and troughs of the graph representing performance. With the graph users want it to remain steady and have as few peaks as possible.
+Users can also save the data from unity to go back and reference.
+This ties into the optimisation workflow of profiling to find and issue, making a change and then profiling again to check. These changes can be compared to previous saved profiling runs.
 ![Profiler](https://docs.unity3d.com/351/Documentation/Images/manual/Profiler-0.jpg)
 
 ## Strings:
