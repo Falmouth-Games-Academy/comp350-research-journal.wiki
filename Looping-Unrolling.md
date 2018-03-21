@@ -12,6 +12,9 @@ Loop unrolling is a technique for optimisation. Using this technique can improve
 
 * Unrolling loops can contain branches which are slow resources. You need to make sure that the loop which you are unrolling is not one with lots of branches because the code will still need to spend time and resources looking at the state of a each branch which would make loop unrolling less effective.
 
+## Avoid Manual Loop Unrolling
+If you do not like loop unrolling and wish for a tool to do it for you then the Intel Compiler is the tool for you, it can generate efficient vectorized code if a loop structure is not manually unrolled. The compiler is built with efficiency in mind. To do this you must first make the code as readable and as straightforward as possible then run the code through the compiler.
+
 
 References:
 [1] Loop unrolling, https://www.cs.umd.edu/users/meesh/411/website/proj01/proja/loop.html  
@@ -19,3 +22,4 @@ References:
 [3]Compiler Optimisation, http://www.compileroptimizations.com/category/loop_unrolling.html  
 [4]Advantages and Disadvatages, https://www.geeksforgeeks.org/loop-unrolling/  
 [5]Loop unrolling in C,http://www.keil.com/support/man/docs/armcc/armcc_chr1359124222660.htm  
+[6]Avoid Manual Loop Unrolling, https://software.intel.com/en-us/articles/avoid-manual-loop-unrolling
