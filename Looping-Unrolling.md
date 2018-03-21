@@ -6,8 +6,8 @@ static Loop unrolling reduces iterations in loops  by manually carrying out a re
 Loop unrolling is a technique for optimisation. Using this technique can improve execution time for functions. Reducing how expensive loops are to run is a big part of this. Using loop unrolling also allows for dependency chains to be broken which can mean functions can be scheduled more efficiently. 
 
 ## Drawbacks to loop unrolling?
-* Loop unrolling can massively impact on code readability which may make it harder to maintain, by increasing the code size.
+* Loop unrolling can massively impact on code readability which may make it harder to maintain, by increasing the code size. Making a code less readable is probably the biggest problem in a large team where multiple users may be working on the same code and need to be able to understand what each other have done.
+
+* Unrolling loops can contain branches which are slow resources. You need to make sure that the loop which you are unrolling is not one with lots of branches because the code will still need to spend time and resources looking at the state of a each branch which would make loop unrolling less effective.
 
 * Reduction in performance due to having to temporarily store values in the register.
-
-* Unrolling loops can contain branches which are slow resources.
