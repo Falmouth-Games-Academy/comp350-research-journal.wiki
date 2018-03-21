@@ -36,6 +36,11 @@ The GPU profiler shows the user how much each rendered object uses during runtim
 
 To access the GPU text profiler just type the command `stat.gpu` and a wall of text will appear ingame as seen in image 2. Using the same `stat start/stopfile` command you can load the ingame GPU information into the frontend tool for reviewing.
 
+## Memory Management in Unreal Engine 4
+The issue with poor memory management is while the project will still compile and run as intended it may be subject to slow or poor performance such as long loading times due to unmanaged memory. The console command to create a full dump of memory usage is: `memreport –full` doing this in the console will create a .memreport file in your `Saved\Profiling\MemReports`. The dumps are read in kilobytes, the largest files are taking up the most resources thus slowing down your project.
+
+
+
 Sources:
 * [Unreal 4 Optimisation With Intel](https://software.intel.com/en-us/articles/unreal-engine-4-optimization-tutorial-part-1 )
 * [General Profiling](https://docs.unrealengine.com/en-us/Engine/Performance )
@@ -43,3 +48,4 @@ Sources:
 * [Find your Bottleneck](https://www.unrealengine.com/en-US/blog/how-to-improve-game-thread-cpu-performance )
 * [GPU Bottleneck](https://docs.unrealengine.com/en-us/Engine/Performance/GPU )
 * [CPU Bottleneck](https://docs.unrealengine.com/en-us/Engine/Performance/CPU )
+* [Memory Management](https://blog.fatedgame.com/2015/10/22/memory-management-in-ue4/)
