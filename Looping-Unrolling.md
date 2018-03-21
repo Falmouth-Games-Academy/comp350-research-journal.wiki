@@ -1,5 +1,7 @@
 ## What is Loop Unrolling?
+Loops are one of the most common structures in programming lots of a codes execution time is spent in these types of structure and optimising them where possible is important.
 Loop unrolling is process of optimising the efficiency of a function speed. It is also known as loop unwinding. It aims to achieve this by reducing the amount of branches and loop maintenance instructions.There are two types of loop unrolling static unrolling and Dynamic unrolling.
+Small loops can be completely unrolled which removes the cost of updating a loop.
 static Loop unrolling reduces iterations in loops  by manually carrying out a repetitive function so that there is no need for the program to keep checking the loop state. For example instead of a for loop printing text a certain number of times just doing it manually using a function is more efficient. Dynamic loop unrolling is where just-in-time compilers decide while the program is running whether to use a normal loop or utilise individual instructions. This is used in situations where the size of an array is unknown. 
 
 ## Why use loop unrolling?
@@ -16,3 +18,4 @@ References:
 [2] Loop unrolling, https://www.d.umn.edu/~gshute/arch/loop-unrolling.xhtml  
 [3]Compiler Optimisation, http://www.compileroptimizations.com/category/loop_unrolling.html  
 [4]Advantages and Disadvatages, https://www.geeksforgeeks.org/loop-unrolling/  
+[5]Loop unrolling in C,http://www.keil.com/support/man/docs/armcc/armcc_chr1359124222660.htm  
