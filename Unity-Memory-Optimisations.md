@@ -6,7 +6,7 @@ This ties into the optimisation workflow of profiling to find and issue, making 
 
 ## Strings:
 In C# strings are asigned to the heap and are immutable so when a String is modified it is actually creating a new String.  Microsoft's official documentation on Strings in C# suggests only using String for short Strings or for when the String will need to be searched through.  
-Outside of those cases Microsoft recommend using StringBuilders. Similarly Unity refer the C# strings as inefficient and suggest using their own replacements for the String search functions as they are more efficient.
+Outside of those cases Microsoft recommend using StringBuilders. Similarly Unity refer the C# strings as inefficient and suggest using their own replacements for the String search functions as they are more efficient. Strings in C# are a reference type not a value type which is why it is allocated to the heap. Strings can also not be manipulated once they are created so instead new strings are created each time one changes.
 
 Gotseva compares Strings and StringBuilders for a number of different operations such as insert, remove, and replace. She tested each version 10 million times. Her results found that Strings are better when the whole String is being replaced but for insert StringBuilder cost less.  This suggests that for Unity optimisation StringBuilders are more efficient.  
 
@@ -44,3 +44,4 @@ One method is to combine objects to create larger meshes which requires less dra
 [4: Blog post by Twisted Oak Studios on Coroutines in Unity](http://twistedoakstudios.com/blog/Post83_coroutines-more-than-you-want-to-know)   
 [5: Unity Documentation on coroutines](https://docs.unity3d.com/Manual/Coroutines.html)   
 [6: Documentation on Draw Calls by Unity](https://docs.unity3d.com/Manual/DrawCallBatching.html)
+[7]:garbage collection unity, https://unity3d.com/learn/tutorials/topics/performance-optimization/optimizing-garbage-collection-unity-games 
