@@ -11,3 +11,9 @@ Loop unrolling is a technique for optimisation. Using this technique can improve
 * Unrolling loops can contain branches which are slow resources. You need to make sure that the loop which you are unrolling is not one with lots of branches because the code will still need to spend time and resources looking at the state of a each branch which would make loop unrolling less effective.
 
 * Reduction in performance due to having to temporarily store values in the register.
+
+References:
+[1] Loop unrolling, https://www.cs.umd.edu/users/meesh/411/website/proj01/proja/loop.html
+[2] Loop unrolling, https://www.d.umn.edu/~gshute/arch/loop-unrolling.xhtml
+[3]Compiler Optimisation, http://www.compileroptimizations.com/category/loop_unrolling.html
+[4]Advantages and Disadvatages, https://www.geeksforgeeks.org/loop-unrolling/
