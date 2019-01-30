@@ -11,4 +11,5 @@ One common area where compression is used widely is with image storage. More spe
 [2] J. H. Pujar and L. M. Kadlaskar, “A new lossless method of image
 compression and decompression using huffman coding techniques.”
 Journal of Theoretical & Applied Information Technology, vol. 15, 2010.
+
 [3]https://lifehacker.com/why-facebook-makes-your-images-look-like-crap-and-how-1727836324
