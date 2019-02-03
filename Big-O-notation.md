@@ -13,8 +13,7 @@ Generally the *efficiency* of an algorithm can be guaged by how long it takes to
 |*O*(*n*^*c*)|Polynomial (different class for each *c* > 1)|
 |*O*(*c*^*n*)|Exponential (different class for each *c* > 1)|
 |*O*(*n*!)|Factorial|
-|*O*(*n*^*n*)|Oh shit|
-[1]
+|*O*(*n*^*n*)|Oh shit| [1]
 
 
 [1] Danziger, P. "Big O Notation." [Journal](http://www.scs.ryerson.ca/~mth110/Handouts/PD/bigO.pdf), Retrieve: April (2010).
