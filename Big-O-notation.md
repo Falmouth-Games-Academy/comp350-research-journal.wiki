@@ -1,4 +1,4 @@
-Generally, the *efficiency* of an algorithm can be gauged by how long it takes to run as a function of the size of the input [1]. This can be used as a measure when optimising.
+Generally, the *efficiency* of an algorithm can be gauged by how long it takes to run as a function of the size of the input [1]. This can be used as a measure when optimising. Big O Notation, is used to describe the time complexity for a program. Both time complexity and [Space complexity] are functions of the size of the problem to be solved[2]. W. Kuo and M. J. Zuo state that Space complexity is a concern, it is often not as important as the time complexity.
 
 | Notation | Name |
 |----------|------|
@@ -17,3 +17,4 @@ Generally, the *efficiency* of an algorithm can be gauged by how long it takes t
 
 
 [1] Danziger, P. "Big O Notation." [Journal](http://www.scs.ryerson.ca/~mth110/Handouts/PD/bigO.pdf), Retrieve: April (2010).
+[2] W. Kuo and M. J. Zuo, Optimal reliability modeling: principles and applications. John Wiley & Sons, 2003 , p. 62.
