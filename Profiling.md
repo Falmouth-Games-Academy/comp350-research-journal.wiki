@@ -1,4 +1,4 @@
-In computing, profiling is a form of analysis that measures different aspects of a program, such as, the frequency and duration of function calls, the usage of particular instructions, or the time complexity of a program [1]. Profiling a program to find it's hotspots is the necessary first step in optimising the performance of the program [2].
+In computing, profiling is a form of analysis that measures different aspects of a program, such as, the frequency and duration of function calls, the usage of particular instructions, [[Time complexity]] or [[Space Complexity]] [1]. Profiling a program to find it's hotspots is the necessary first step in optimising the performance of the program [2].
 
 Profiling is achieved using a profiler, a tool which tracks lots of information about a program that is useful for improving the efficiency and performance of the code [3].
 
