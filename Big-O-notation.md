@@ -1,4 +1,4 @@
-Generally the *efficiency* of an algorithm can be guaged by how long it takes to run as a function of the size of the input [1]. This can be used as a measure when optimising.
+Generally, the *efficiency* of an algorithm can be gauged by how long it takes to run as a function of the size of the input [1]. This can be used as a measure when optimising.
 
 | Notation | Name |
 |----------|------|
