@@ -4,6 +4,13 @@ Welcome to the comp350-research-journal wiki for optimisation!
 
 The first rule of optimisation is to do less work - Gareth Lewis
 
-* [[Big O notation]]
 * [[Compression]]
 * [[Profiling]]
+* [[Big O notation]]
+* [[Space Complexity]]
+* [[Time Complexity]]
+* [[Data structure use cases]]
+* [[Object pooling]]
+* [[Occlusion Culling]]
+* [[Mobile device optimisation]]
+* [[A compare and contrast of game post mortems]]
