@@ -12,5 +12,6 @@ The first rule of optimisation is to do less work - Gareth Lewis
 * [[Data structure use cases]]
 * [[Object pooling]]
 * [[Occlusion Culling]]
+* [[Back-Face Culling]]
 * [[Mobile device optimisation]]
 * [[A compare and contrast of game post mortems]]
