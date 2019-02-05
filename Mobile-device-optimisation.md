@@ -25,7 +25,7 @@ POT textures
 ### UE4 tri count
 
 There are certain restrictions on the mesh types supported on mobile platforms due to the hardware.
-All mesh types can have up to 65k vertices due to the lack of 32 bit index support on mobile hardware.
+All mesh types can have up to 65k vertices due to the lack of 32 bit index support on mobile hardware. Even in editor.
 
 particle effects
 transparent textures
