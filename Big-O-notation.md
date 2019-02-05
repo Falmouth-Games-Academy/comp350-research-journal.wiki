@@ -19,3 +19,5 @@ Generally, the *efficiency* of an algorithm can be gauged by how long it takes t
 [1] Danziger, P. "Big O Notation." [Journal](http://www.scs.ryerson.ca/~mth110/Handouts/PD/bigO.pdf), Retrieve: April (2010).
 
 [2] W. Kuo and M. J. Zuo, [Optimal reliability modeling: principles and applications.](https://books.google.co.uk/books?hl=en&lr=&id=vdZ4Bm-LnHMC&oi=fnd&pg=PR5&dq=Optimal+reliability+modeling:+principles+and+applications&ots=dnumi_syk0&sig=R5z90TwE7ueO37jLOpkP9wCrtvA#v=onepage&q=Optimal%20reliability%20modeling%3A%20principles%20and%20applications&f=false) John Wiley & Sons, 2003 , p. 62.
+
+[3] http://bigocheatsheet.com/
