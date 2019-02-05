@@ -12,8 +12,11 @@ So, by accessing the data property, Unity allocates an additional 400MB of memor
 https://thoughtbot.com/blog/avoiding-out-of-memory-crashes-on-mobile
 
 iOS RAM cut out at half
+
 dynamic memory allocation
+
 [[Object pooling]]
+
 POT textures
 
 ## CPU
@@ -35,5 +38,9 @@ You should use square textures whenever possible as they make more efficient use
 Although non pot textures are accepted into the build, the device will convert them into pot at runtime, meaning greater overead and toring every non pot image twice. Once for the original, and again for the copy.
 
 particle effects
+
 transparent textures
+
 [[Occlusion culling]]
+
+Per device settings
