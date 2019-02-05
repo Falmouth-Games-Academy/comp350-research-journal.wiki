@@ -13,7 +13,7 @@ https://thoughtbot.com/blog/avoiding-out-of-memory-crashes-on-mobile
 
 iOS RAM cut out at half
 dynamic memory allocation
-[Object pooling]
+[[Object pooling]]
 POT textures
 
 ## CPU
@@ -25,4 +25,4 @@ POT textures
 UE4 tri count
 particle effects
 transparent textures
-[Occlusion culling]
+[[Occlusion culling]]
