@@ -6,7 +6,6 @@ Modern graphics engines will draw objects which are furthest from the camera fir
 
 [2] Unreal Engine documentation, [Visibility culling](https://docs.unrealengine.com/en-us/Engine/Rendering/VisibilityCulling), Accessed on 05 Febuary 2019.
 
-[3] Arm, [What is occlusion culling]
-(https://developer.arm.com/graphics/resources/faqs)
+[3] Arm,[What is occlusion culling](https://developer.arm.com/graphics/resources/faqs) Accessed 6th February
 
-[4] Unity, [Occlusion Culling](https://docs.unity3d.com/Manual/OcclusionCulling.html)
+[4] Unity, [Occlusion Culling](https://docs.unity3d.com/Manual/OcclusionCulling.html) Accessed 6th February
