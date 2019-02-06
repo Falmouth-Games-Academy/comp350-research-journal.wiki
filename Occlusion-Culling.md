@@ -1,4 +1,4 @@
-Occlusion culling is a method of optimisation where the scene does not render in images which cannot be seen by the camera. An example of this is if the camera is looking at a cup against a wall, the area of the wall which has been blocked by the cup would not be rendered. This reduces the amount of objects used in a scene and is very popular for mobile devices [1,3]
+Occlusion culling is a method of optimisation where the scene does not render in images which cannot be seen by the camera. An example of this is if the camera is looking at a cup against a wall, the area of the wall which has been blocked by the cup would not be rendered. This reduces the amount of objects used in a scene and is very popular for mobile devices [1,3].
 Modern graphics engines will draw objects which are furthest from the camera first and then work its way towards the camera location drawing closer objects over further away objects, this is called overdraw [4]. Unity and Unreal offer the ability for occlusion culling with some manual setup[2,4]. Note that occlusion culling is similar but not the same as frustum culling, which deals with objects out of the cameras viewing arc.
 
 
