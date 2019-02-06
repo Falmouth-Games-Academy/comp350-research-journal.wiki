@@ -14,4 +14,5 @@ The first rule of optimisation is to do less work - Gareth Lewis
 * [[Occlusion Culling]]
 * [[Back-Face Culling]]
 * [[Mobile device optimisation]]
+* [[Measuring Performance]]
 * [[A compare and contrast of game post mortems]]
