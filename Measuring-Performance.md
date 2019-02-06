@@ -1,0 +1,4 @@
+Frames Per Second (FPS) is very often used to measure the performance of a game. While FPS is a good indicator of performance, it is inconsistent when making comparisons. A much more accurate way of measuring overall performance is milliseconds(ms) per frame. For example, if a game is running at 60fps (16.666ms per frame), and after some optimisation, it is now running at 80fps (12.5ms per frame), that is a mere 4.166ms per frame improvement. On the other hand, if a game is running at 20fps (50ms per frame), and is now running at 40fps (25ms per frame), that is a 25ms per frame boost! [1]  
+
+## References
+[1] https://engineering.riotgames.com/news/profiling-measurement-and-analysis
