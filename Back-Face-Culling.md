@@ -3,10 +3,10 @@ Back Face culling is the process of determining which parts of the polygon in th
 The effects of backface culling on the Frames Per Second (FPS) can be seen in the images below.
 
 This is a graphical object which has not gone through the process of Back Face Culling.
-![NoBackFace](http://help.agi.com/AGIComponentsJava/media/GraphicsBackfaceCullingDisabled.jpg)
+![NoBackFace](https://imgur.com/a/RTV3gSn)
 
 This is the same graphical object after Back Face Culling.
-![BackFaceCulling](http://help.agi.com/AGIComponentsJava/media/GraphicsBackfaceCullingEnabled.jpg)
+![BackFaceCulling](https://imgur.com/a/yoTZKT6)
 
 [1]https://en.wikipedia.org/wiki/Back-face_culling
 [2]http://glasnost.itcarlow.ie/~powerk/GeneralGraphicsNotes/HSR/backfaceculling.html
