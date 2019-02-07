@@ -17,3 +17,4 @@ The first rule of optimisation is to do less work - Gareth Lewis
 * [[Measuring Performance]]
 * [[Refactoring]]
 * [[A compare and contrast of game post mortems]]
+* [[Micro-Optimizations]]
