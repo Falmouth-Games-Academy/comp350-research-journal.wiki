@@ -8,6 +8,8 @@ This is a graphical object which has not gone through the process of Back Face C
 This is the same graphical object after Back Face Culling.
 ![BackFaceCulling](https://i.imgur.com/K42Kk67.jpg "Back Face Enabled")
 
+As you can see the FPS of the object in the second image is higher than the first, illustrating the efficacy of Back Face Culling.
+
 [1]https://en.wikipedia.org/wiki/Back-face_culling
 [2]http://glasnost.itcarlow.ie/~powerk/GeneralGraphicsNotes/HSR/backfaceculling.html
 [3]https://www.gamasutra.com/view/feature/3366/a_compact_method_for_backface_.php?print=1
