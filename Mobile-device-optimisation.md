@@ -1,9 +1,8 @@
 # Mobile optimisation
 
-When designing software for mobile devices, the comparitively limited hardware specification is a key consideration 
-as opposed to the far greater capabilities of a modern desktop or gaming console. Mobile devices can reach performance
-bottlenecks due to memory, computational power, and rendering process. To avoid these bottlenecks, an application may need to be optimised in design, limited in execution, or have some features removed entirely.
+When designing software for mobile devices, the comparatively limited hardware specification is a key consideration as opposed to the far greater capabilities of a modern desktop or gaming console. The hardware found in modern day desktops far exceeds that found in mobile devices[1, 2] even with the large advances made in mobile hardware. Other sources claim that mobile CPUs are approaching the speed of some gaming consoles CPUs[3] with Apples'new A12X Bionic chip leading the way. While the title of [3] may lead you to believe that apples newest "Console beating" CPUs are available for phones, Apples' press release [4] only contained a reference to the chip being available in the newest Ipad.
 
+ Mobile devices can reach performance bottlenecks due to memory, computational power, and rendering process. To avoid these bottlenecks, an application may need to be optimised in design, limited in execution, or have some features removed entirely. 
 ## Memory
 
 Unity dynamic memory allocation
@@ -35,7 +34,7 @@ Texture sizes need to be a power of 2 (i.e. 2, 4, 8, 16, 32, 64, 128, 256, 512, 
 You can have non-square textures like 512 x 64, just as long as the size remains a power of 2.
 You should use square textures whenever possible as they make more efficient use of memory.
 
-Although non pot textures are accepted into the build, the device will convert them into pot at runtime, meaning greater overead and toring every non pot image twice. Once for the original, and again for the copy.
+Although non power of two (pot) textures are accepted into the build, the device will convert them into pot at runtime, meaning greater overead and toring every non pot image twice. Once for the original, and again for the copy.
 
 particle effects
 
@@ -44,3 +43,8 @@ transparent textures
 [[Occlusion culling]]
 
 Per device settings
+
+[1]https://www.quora.com/Are-smartphone-processors-finally-comparable-to-PC-processors-in-terms-of-performance
+[2]https://www.quora.com/How-do-modern-mobile-GPU-compare-to-desktop-ones
+[3]https://www.howtogeek.com/393139/mobile-cpus-are-now-as-fast-as-your-desktop-pc/
+[4]https://www.apple.com/newsroom/2018/10/new-ipad-pro-with-all-screen-design-is-most-advanced-powerful-ipad-ever/
