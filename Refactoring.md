@@ -7,32 +7,80 @@ _"Refactoring is the process of changing a software system in such a way that it
 Refactoring code is an almost essential part of software development, this can be due to a number of reasons. Usually code is refactored to improve it's readability, but it can also be refactored to improve performance.
 
 ## Examples of Refactoring
-A rather simple example of refactoring code could be changing multiple if and else if statements into like a switch case, 
+A rather simple example of refactoring code could be changing multiple if and else if statements into a switch case, or make a dictionary which could be
 ```
 // This Function converts an integer between zero and two into a string representing the number.
 string exampleFunction(int example)
 {
     if(example == 0)
     {
-        return "Zero"
+        return "Zero";
     }
 
     else if(example == 1)
     {
-        return "One"
+        return "One";
     }
 
     else if(example == 2)
     {
-        return "Two"
+        return "Two";
     }
 
     else
     {
-        return "Not a number between 0 and 2"
+        return "Not a number between 0 and 2";
     }
 
 } 
+```
+Switch Case
+```
+// This Function converts an integer between zero and two into a string representing the number.
+string exampleFunction(int example)
+{
+    String result = "";
+    switch (example) 
+    {
+    case "0":
+        result = "Zero";
+        break;
+    case "1":
+        result = "One";
+        break;
+    case "2":
+        result = "Two";
+        break;
+    Default:    
+        result = "Not a number between 0 and 2";
+        break;
+
+    return result;
+} 
+```
+Dictionary
+```
+// Initialise the Dictionary at the start for use later.
+Dictionary<int, string> exampleDict = new Dictionary<int, string>()
+                                                            {
+                                                                {0,"Zero"},
+                                                                {1,"One"},
+                                                                {2,"Two"}
+                                                            };
+//Function used to access the Dictionary
+string exampleFunction(int example)
+{
+    string result = "";
+    if(exampleDict.TryGetValue(example, out result))
+    {
+        return result;
+    }
+
+    else
+    {
+        return "Not a valid number between 0 and 2";
+    }
+}
 ```
 
 ## References
