@@ -5,7 +5,7 @@ Time Complexity is a concept in computer science that deals with the quantificat
 To describe the time complexity of a given program or function we use [[Big O Notation]].
 
 
-# Refernece 
+# Reference
 [1] https://www.techopedia.com/definition/22573/time-complexity
 
 [2] https://www.geeksforgeeks.org/understanding-time-complexity-simple-examples/
