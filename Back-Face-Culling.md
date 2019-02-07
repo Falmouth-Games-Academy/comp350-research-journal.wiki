@@ -1,4 +1,4 @@
-Back Face culling is the process of determining which parts of the polygon in the scene are facing towards the camera origin. The faces of the polygon which are not facing the cameras origin location do not need to be rendered, and can therefore be 'culled', thus saving computation time and memory traffic. Since we know half of the faces of a shape face away from the camera, this reduces the load amount of objects by 50%.
+Back Face culling is the process of determining which parts of the polygon in the scene are facing towards the camera origin. The faces of the polygon which are not facing the cameras origin location do not need to be rendered, and can therefore be 'culled', thus saving computation time and memory traffic. Since we know half of the faces of a shape face away from the camera, this reduces the load amount of objects by 50%, and can improve performance in real world applications up to 20%[3]
 
 The effects of backface culling on the Frames Per Second (FPS) can be seen in the images below.
 
