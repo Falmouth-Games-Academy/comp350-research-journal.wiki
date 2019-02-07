@@ -3,10 +3,10 @@ Back Face culling is the process of determining which parts of the polygon in th
 The effects of backface culling on the Frames Per Second (FPS) can be seen in the images below.
 
 This is a graphical object which has not gone through the process of Back Face Culling.
-![NoBackFace](https://imgur.com/a/RTV3gSn)
+![NoBackFace](https://i.imgur.com/FVR0OOD.jpg "Back Face Disabled")
 
 This is the same graphical object after Back Face Culling.
-![BackFaceCulling](https://imgur.com/a/yoTZKT6)
+![BackFaceCulling](https://i.imgur.com/K42Kk67.jpg "Back Face Enabled")
 
 [1]https://en.wikipedia.org/wiki/Back-face_culling
 [2]http://glasnost.itcarlow.ie/~powerk/GeneralGraphicsNotes/HSR/backfaceculling.html
