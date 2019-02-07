@@ -4,7 +4,7 @@ In the field of computer science, compression is the act of encoding data so tha
 
 One common area where compression is used widely is with image storage. More specifically images stored and shared on the web. *J. H. Pujar and L. M. Kadlaskar*[2] state compressing images can reduce the cost of storage and transmission. While compression may save money, using lossy compression methods on data such as images may create some backlash from users[3].
 
-
+Another field where compression is important is audio, due to the fact that audio files can be quite large, combined with the fact they need to be played at a moments notice during game play, it is probably best that the larger background music files be compressed, and the shorter clips, for applications such as voice lines be kept native so that they don't have to be decompressed as this can have quite the effect on performance. Games created within Unity on mobile devices can only decompress one audio steam at a time, and trying to decompress multiple files at one time can be extremely taxing[4]
 # References 
 [1] O. A. Mahdi, M. A. Mohammed, and A. J. Mohamed, “Implementing a novel approach an convert audio compression to text coding via hybrid technique,” International Journal of Computer Science Issues (IJCSI), vol. 9, no. 6, p. 53, 2012.
 
@@ -13,3 +13,5 @@ compression and decompression using huffman coding techniques.”
 Journal of Theoretical & Applied Information Technology, vol. 15, 2010.
 
 [3]https://lifehacker.com/why-facebook-makes-your-images-look-like-crap-and-how-1727836324
+
+[4]https://paladinstudios.com/2012/07/30/4-ways-to-increase-performance-of-your-unity-game/
