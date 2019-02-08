@@ -6,7 +6,7 @@ Modern graphics engines will draw objects which are furthest from the camera fir
 
 Visibility determination can be performed using the z-buffer algorithm: 
 
-'''
+```
 First of all, initialize the depth of each pixel.
 i.e,  d(i, j) = infinite (max length)
 Initialize the color value for each pixel 
@@ -24,7 +24,7 @@ for (each pixel in polygon's projection)
         c(i, j) = color;
     }
 }
-''' [5]
+``` [5]
 
 As this algorithm must examine every triangle in the input scene, z-buffering can consume a significant fraction of graphics processing. One way to avoid needlessly processing invisible portions of the scene is to use an occlusion culling algorithm to discard invisible polygons early in the graphics pipeline [6].
 
