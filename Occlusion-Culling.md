@@ -2,6 +2,10 @@ Occlusion culling is a method of optimisation where the scene does not render in
 
 Modern graphics engines will draw objects which are furthest from the camera first and then work its way towards the camera location drawing closer objects over further away objects, this is called overdraw [4]. Unity and Unreal offer the ability for occlusion culling with some manual setup[2,4]. Note that occlusion culling is similar but not the same as frustum culling, which deals with objects out of the cameras viewing arc.
 
+Occlusion culling requires two steps. First, for a given viewpoint, we must select a small set of good occluders to use. Second, given good occluders, we must use them to cull away occluded portions of the scene [7].
+
+
+
 ## Z-Culling
 
 Visibility determination can be performed using the z-buffer algorithm: 
@@ -29,6 +33,9 @@ for (each pixel in polygon's projection)
 
 As this algorithm must examine every triangle in the input scene, z-buffering can consume a significant fraction of graphics processing. One way to avoid needlessly processing invisible portions of the scene is to use an occlusion culling algorithm to discard invisible polygons early in the graphics pipeline [6].
 
+Consideration should also be given as to when z-testing or occlusion culling is performed. If this is one of the final steps of the pipeline, then other graphics processing, like shading or texture mapping, will have wasted computation time on invisible portions of the scene [6].
+
+
 
 [1] Gamasutra, [Occlusion culling algorithms](http://www.gamasutra.com/view/feature/131801/occlusion_culling_algorithms.php), accessed on 5th Febuary 2019.
 
@@ -41,3 +48,5 @@ As this algorithm must examine every triangle in the input scene, z-buffering ca
 [5] geeksforgeeks, [Z-Buffer or Depth-Buffer method](https://www.geeksforgeeks.org/z-buffer-depth-buffer-method/), accessed on 8th February 2019.
 
 [6] Coorg, Satyan, and Seth Teller. ["Real-time occlusion culling for models with large occluders."](https://www.cs.princeton.edu/courses/archive/spring01/cs598b/papers/coorg97.pdf) *Proceedings of the 1997 symposium on Interactive 3D graphics*. ACM, 1997.
+
+[7] Hudson, Tom, et al. ["Accelerated occlusion culling using shadow frusta."](https://wwwx.cs.unc.edu/~geom/papers/documents/technicalreports/tr96052.pdf) *Proceedings of the thirteenth annual symposium on Computational geometry*. ACM, 1997.
