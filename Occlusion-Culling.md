@@ -24,7 +24,8 @@ for (each pixel in polygon's projection)
         c(i, j) = color;
     }
 }
-``` [5]
+```
+[5]
 
 As this algorithm must examine every triangle in the input scene, z-buffering can consume a significant fraction of graphics processing. One way to avoid needlessly processing invisible portions of the scene is to use an occlusion culling algorithm to discard invisible polygons early in the graphics pipeline [6].
 
