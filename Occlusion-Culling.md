@@ -1,11 +1,42 @@
 Occlusion culling is a method of optimisation where the scene does not render in images that cannot be seen by the camera. An example of this is if the camera is looking at a cup against a wall, the area of the wall which has been blocked by the cup would not be rendered. This reduces the number of objects drawn in a scene and is very popular for mobile devices [1,3], more on [[Mobile device optimisation]] here.
+
 Modern graphics engines will draw objects which are furthest from the camera first and then work its way towards the camera location drawing closer objects over further away objects, this is called overdraw [4]. Unity and Unreal offer the ability for occlusion culling with some manual setup[2,4]. Note that occlusion culling is similar but not the same as frustum culling, which deals with objects out of the cameras viewing arc.
 
+## Z-Culling
 
-[1] Gamasutra, [Occlusion culling algorithms](http://www.gamasutra.com/view/feature/131801/occlusion_culling_algorithms.php), Accessed on 05 Febuary 2019.
+Visibility determination can be performed using the z-buffer algorithm: 
 
-[2] Unreal Engine documentation, [Visibility culling](https://docs.unrealengine.com/en-us/Engine/Rendering/VisibilityCulling), Accessed on 05 Febuary 2019.
+'''
+First of all, initialize the depth of each pixel.
+i.e,  d(i, j) = infinite (max length)
+Initialize the color value for each pixel 
+as c(i, j) = background color
+for each polygon, do the following steps :
 
-[3] Arm,[What is occlusion culling](https://developer.arm.com/graphics/resources/faqs) Accessed 6th February
+for (each pixel in polygon's projection)
+{
+    find depth i.e, z of polygon
+    at (x, y) corresponding to pixel (i, j)
+    
+    if (z < d(i, j))
+    {
+        d(i, j) = z;
+        c(i, j) = color;
+    }
+}
+''' [5]
 
-[4] Unity, [Occlusion Culling](https://docs.unity3d.com/Manual/OcclusionCulling.html) Accessed 6th February
+As this algorithm must examine every triangle in the input scene, z-buffering can consume a significant fraction of graphics processing. One way to avoid needlessly processing invisible portions of the scene is to use an occlusion culling algorithm to discard invisible polygons early in the graphics pipeline [6].
+
+
+[1] Gamasutra, [Occlusion culling algorithms](http://www.gamasutra.com/view/feature/131801/occlusion_culling_algorithms.php), accessed on 5th Febuary 2019.
+
+[2] Unreal Engine documentation, [Visibility culling](https://docs.unrealengine.com/en-us/Engine/Rendering/VisibilityCulling), accessed on 5th Febuary 2019.
+
+[3] Arm, [What is occlusion culling](https://developer.arm.com/graphics/resources/faqs), accessed on 6th February 2019.
+
+[4] Unity, [Occlusion Culling](https://docs.unity3d.com/Manual/OcclusionCulling.html), accessed on 6th February 2019.
+
+[5] geeksforgeeks, [Z-Buffer or Depth-Buffer method](https://www.geeksforgeeks.org/z-buffer-depth-buffer-method/), accessed on 8th February 2019.
+
+[6] Coorg, Satyan, and Seth Teller. ["Real-time occlusion culling for models with large occluders."](https://www.cs.princeton.edu/courses/archive/spring01/cs598b/papers/coorg97.pdf) *Proceedings of the 1997 symposium on Interactive 3D graphics*. ACM, 1997.
