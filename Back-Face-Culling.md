@@ -1,6 +1,6 @@
 Back Face culling is the process of determining which parts of the polygon in the scene are facing towards the camera origin. The faces of the polygon which are not facing the cameras origin location do not need to be rendered. These polygons can be'culled', thus saving computation time and memory traffic. Since we know half of the faces of a shape face away from the camera, this reduces the load amount of objects by roughly 50% and can improve performance in real-world applications up to 20%[3]. Using backface culling does have its limitations the author of [3] fails to mention. Firstly, for backface culling to work as intended we must assume that the object to be culled must be opaque[5]. Second, and perhaps the most difficult to check is the object must not have any holes [5] otherwise we may cull some of the polygons that do need to be rendered.
 
-This approach is often used alongside other visibility culling techniques like [[Occlusion Culling]], to decrease the necessary number of polygons sent to the 
+This approach is often used alongside other visibility culling techniques like [[Occlusion Culling]], to reduce the amount of geometry that is required to be rendered [6].
 
 The effects of backface culling on the Frames Per Second (FPS) can be seen in the images below.
 
@@ -16,5 +16,6 @@ As you can see the FPS of the object in the second image is higher than the firs
 [2]http://glasnost.itcarlow.ie/~powerk/GeneralGraphicsNotes/HSR/backfaceculling.html
 [3]https://www.gamasutra.com/view/feature/3366/a_compact_method_for_backface_.php?print=1
 [4]https://engineering.riotgames.com/news/profiling-measurement-and-analysis  
-[5] J. F. Blinn, “Backface culling snags (rendering algorithm),” IEEE Computer
-Graphics and Applications, vol. 13, no. 6, pp. 94–97, 1993.
+[5] Blinn, James F. ["Backface culling snags (rendering algorithm)."](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=252595) *IEEE Computer Graphics and Applications* 13.6 (1993): 94-97.
+
+[6] Andújar, Carlos, et al. ["Integrating Occlusion Culling and Levels of Detail through Hardly‐Visible Sets."](https://www.researchgate.net/profile/Jihad_El-Sana/publication/220943595_Integrating_Occlusion_Culling_with_View-Dependent_Rendering/links/0deec51685aa58d44f000000/Integrating-Occlusion-Culling-with-View-Dependent-Rendering.pdf) *Computer Graphics Forum*. Vol. 19. No. 3. Oxford, UK and Boston, USA: Blackwell Publishers Ltd, 2000.
