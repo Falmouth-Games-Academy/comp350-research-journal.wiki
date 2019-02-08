@@ -4,7 +4,9 @@ Modern graphics engines will draw objects which are furthest from the camera fir
 
 Occlusion culling requires two steps. First, for a given viewpoint, we must select a small set of good occluders to use. Second, given good occluders, we must use them to cull away occluded portions of the scene [7].
 
+![Visibility culling techniques](https://www.researchgate.net/profile/Yiorgos_Chrysanthou/publication/2440562/figure/fig1/AS:279806554984453@1443722489691/Three-types-of-visibility-culling-techniques-1-View-Frustum-Culling-2-back-face.png "Visibility culling techniques") [8]
 
+Also see [[Back Face Culling]].
 
 ## Z-Culling
 
@@ -50,3 +52,5 @@ Consideration should also be given as to when z-testing or occlusion culling is 
 [6] Coorg, Satyan, and Seth Teller. ["Real-time occlusion culling for models with large occluders."](https://www.cs.princeton.edu/courses/archive/spring01/cs598b/papers/coorg97.pdf) *Proceedings of the 1997 symposium on Interactive 3D graphics*. ACM, 1997.
 
 [7] Hudson, Tom, et al. ["Accelerated occlusion culling using shadow frusta."](https://wwwx.cs.unc.edu/~geom/papers/documents/technicalreports/tr96052.pdf) *Proceedings of the thirteenth annual symposium on Computational geometry*. ACM, 1997.
+
+[8] Cohen-Or, Daniel, et al. ["A survey of visibility for walkthrough applications."](https://www.researchgate.net/publication/2440562_A_Survey_of_Visibility_for_Walkthrough_Applications) *IEEE Transactions on Visualization and Computer Graphics* 9.3 (2003): 412-431.
