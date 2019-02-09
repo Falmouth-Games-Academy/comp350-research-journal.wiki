@@ -17,6 +17,13 @@ void Node::Update()
 ```
 In this section of code, FT_PROFILE_FN creates an object that measures the time when it is created and then when it falls out of scope [4]. Instrumenting a program can sometimes cause performance differences, which can lead to inaccurate data or heisenbugs [1]. 
 
+## Profiling in Unreal Engine
+
+Profiling in Unreal Engine is done separately for the CPU and GPU.
+
+The GPU profiler is useful for artists optimisation. Typing ProfileGPU into the console shows what is causing a GPU bottleneck e.g. static lights or shadows. Which can then be optimised accordingly to get rid of the bottleneck[5].
+
+The CPU profiler is incredibly useful for designers and artists as well as programmers. The CPU profiler checks for draw calls created by 3D objects, this is what designers and artists should keep an eye on. Where as programmers can concentrate on the game stats such as Blueprint time and tick time[6].
 
 ## References 
 [1] https://en.wikipedia.org/wiki/Profiling_(computer_programming)
@@ -26,3 +33,7 @@ In this section of code, FT_PROFILE_FN creates an object that measures the time 
 [3] https://stackify.com/what-is-code-profiling/
 
 [4] https://engineering.riotgames.com/news/profiling-measurement-and-analysis
+
+[5] https://docs.unrealengine.com/en-US/Engine/Performance/GPU
+
+[6] https://docs.unrealengine.com/en-us/Engine/Performance/CPU
