@@ -1,19 +1,19 @@
 Generally, the *efficiency* of an algorithm can be gauged by how long it takes to run as a function of the size of the input [1]. This can be used as a measure when optimising. Big O Notation, is used to describe the [[Time Complexity]] for a program. Both [[Time Complexity]] and [[Space Complexity]] are functions of the size of the problem to be solved[2]. W. Kuo and M. J. Zuo [2] believe that while [[Space Complexity]] is of concern, it is often not as important as the [[Time Complexity]].
 
-| Notation | Name |
-|----------|------|
-|*O*(1)    |Constant|
-|*O*(log(*n*))|Logarithmic|
-|*O*(log(log(*n*))|Double logarithmic (iterative logarithmic)|
-|*o*(*n*)|Sublinear|
-|*O*(*n*)|Linear|
-|*O*(*n* log(*n*))|Loglinear, Linearithmic, Quasilinear, or Supralinear|
-|*O*(*n*^2)|Quadratic|
-|*O*(*n*^3)|Cubic|
-|*O*(*n*^*c*)|Polynomial (different class for each *c* > 1)|
-|*O*(*c*^*n*)|Exponential (different class for each *c* > 1)|
-|*O*(*n*!)|Factorial|
-|*O*(*n*^*n*)|Oh shit| [1]
+| Notation | Name | Example |
+|----------|------|---------|
+|*O*(1)    |Constant||
+|*O*(log(*n*))|Logarithmic||
+|*O*(log(log(*n*))|Double logarithmic (iterative logarithmic)||
+|*o*(*n*)|Sublinear||
+|*O*(*n*)|Linear||
+|*O*(*n* log(*n*))|Loglinear, Linearithmic, Quasilinear, or Supralinear|Merge sort / heap sort|
+|*O*(*n*^2)|Quadratic|Bubble sort / insertion sort|
+|*O*(*n*^3)|Cubic||
+|*O*(*n*^*c*)|Polynomial (different class for each *c* > 1)||
+|*O*(*c*^*n*)|Exponential (different class for each *c* > 1)||
+|*O*(*n*!)|Factorial|||
+|*O*(*n*^*n*)|Oh shit|| [1] [4]
 
 
 ![Big O cheat sheet](https://ih1.redbubble.net/image.256104184.9408/flat,1000x1000,075,f.jpg "Big O cheat sheet")
@@ -25,3 +25,5 @@ Generally, the *efficiency* of an algorithm can be gauged by how long it takes t
 [2] W. Kuo and M. J. Zuo, [Optimal reliability modeling: principles and applications.](https://books.google.co.uk/books?hl=en&lr=&id=vdZ4Bm-LnHMC&oi=fnd&pg=PR5&dq=Optimal+reliability+modeling:+principles+and+applications&ots=dnumi_syk0&sig=R5z90TwE7ueO37jLOpkP9wCrtvA#v=onepage&q=Optimal%20reliability%20modeling%3A%20principles%20and%20applications&f=false) John Wiley & Sons, 2003 , p. 62.
 
 [3] http://bigocheatsheet.com/
+
+[4] Brilliant - [Choosing a Sorting Algorithm](https://brilliant.org/wiki/sorting-algorithms/#choosing-a-sorting-algorithm), accessed on 9th Febuary 2019.
