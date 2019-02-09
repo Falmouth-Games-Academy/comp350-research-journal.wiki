@@ -20,6 +20,9 @@ In this section of code, FT_PROFILE_FN creates an object that measures the time 
 
 ## References 
 [1] https://en.wikipedia.org/wiki/Profiling_(computer_programming)
+
 [2] https://docs.unity3d.com/Manual/BestPracticeUnderstandingPerformanceInUnity1.html
+
 [3] https://stackify.com/what-is-code-profiling/
+
 [4] https://engineering.riotgames.com/news/profiling-measurement-and-analysis
