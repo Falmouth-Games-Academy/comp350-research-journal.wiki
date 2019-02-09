@@ -4,13 +4,13 @@
 
 Donald E. Knuth [7]
 
-This statement is often misquoted and misinterpreted. In particular the clause *"premature optimization is the root of all evil"* has led many software engineers to believe that optimisation is unimportant. Software developers must reject this prevailing attitude that performance is not important. Once they decide that writing efficient software is worthwhile, the next step is to learn how high-level language compilers and interpreters process those high-level constructs; once the engineer understands this process, choosing appropriate high-level constructs will become second nature and won't incur additional development cost [].
+This statement is often misquoted and misinterpreted. In particular the clause *"premature optimization is the root of all evil"* has led many software engineers to believe that optimisation is unimportant. Software developers must reject this prevailing attitude that performance is not important. Once they decide that writing efficient software is worthwhile, the next step is to learn how high-level language compilers and interpreters process those high-level constructs; once the engineer understands this process, choosing appropriate high-level constructs will become second nature and won't incur additional development cost [8].
 
 ## Profiling
 
 In computing, profiling is a form of analysis that measures different aspects of a program, such as, the frequency and duration of function calls, the usage of particular instructions, [[Time complexity]] or [[Space Complexity]] [1]. Profiling a program to find it's hotspots is the necessary first step in optimising the performance of the program [2].
 
-Profiling is achieved using a profiler, a tool which tracks lots of information about a program that is useful for improving the efficiency and performance of the code [3].
+*The Pareto Principle* [9, 10], also known as the 80/20 rule, suggests that the majority (80%) of the execution time will be taken by a small (20%) portion of the code. However, this will most probably be spread throughout the source code and not easy to modify [8]. Only by profiling can these portions be made apparent. Profiling is achieved using a profiler, a tool which tracks lots of information about a program that is useful for improving the efficiency and performance of the code [3].
 
 ## Instrumented Profilers
 Instrumented profilers require the programmers to add instructions to sections of the program they would like to measure. The profiler will measure the time it takes to do sections that have been marked. 
@@ -51,3 +51,7 @@ The CPU profiler is incredibly useful for designers and artists as well as progr
 [7] Knuth, Donald E. ["Structured Programming with go to Statements."](http://cowboyprogramming.com/files/p261-knuth.pdf) *ACM Computing Surveys (CSUR)* 6.4 (1974): 261-301.
 
 [8] Hyde, Randall. *"The fallacy of premature optimization."* [Ubiquity](http://delivery.acm.org/10.1145/1520000/1513451/v10i3_hyde.pdf?ip=86.153.15.167&id=1513451&acc=OPEN&key=4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E6D218144511F3437&__acm__=1549741127_e97f90b01ccedc499fdb43bdc6bf2768) 2009.February (2009): 1.
+
+[9] Sanders, Robert. ["The Pareto principle: its use and abuse."](https://www.emeraldinsight.com/doi/abs/10.1108/eb024706) *Journal of Services Marketing* 1.2 (1987): 37-40.
+
+[10] Juran, Joseph, and A. Blanton Godfrey. ["Quality handbook."](https://s3.amazonaws.com/academia.edu.documents/38161019/juran.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1549746208&Signature=1TqgmazgT3ULpfZIyp7Sv6WDAVI%3D&response-content-disposition=inline%3B%20filename%3DJuran.pdf) *Republished McGraw-Hill* (1999): 173-178.
