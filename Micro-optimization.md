@@ -19,6 +19,8 @@ However, in applications where small sections of code can be run hundreds of tho
 
 Micro-optimisations can also help compensate for floating point number evaluation shortfalls. In particular, by decomposing the operations into their constituent integer micro-operations, eliminating redundant shift operations, blocking together common computations, and scheduling the entire operation for better hardware utilization [3].
 
+However, [4].
+
 
 ## References
 [1] https://www.codeproject.com/Articles/825636/The-Importance-of-Useless-Micro-optimization
@@ -26,3 +28,5 @@ Micro-optimisations can also help compensate for floating point number evaluatio
 [2] https://stackoverflow.com/questions/3470990/is-micro-optimization-worth-the-time
 
 [3] Dally, William J. [*Micro-optimization of floating-point operations*.](https://apps.dtic.mil/dtic/tr/fulltext/u2/a202001.pdf) Vol. 17. No. 2. ACM, 1989.
+
+[4] Hyde, Randall. ["The fallacy of premature optimization."](http://delivery.acm.org/10.1145/1520000/1513451/v10i3_hyde.pdf?ip=86.153.15.167&id=1513451&acc=OPEN&key=4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E6D218144511F3437&__acm__=1549741127_e97f90b01ccedc499fdb43bdc6bf2768) *Ubiquity* 2009.February (2009): 1.
