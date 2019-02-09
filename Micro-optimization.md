@@ -17,8 +17,12 @@ From these threads, we can conclude that optimizations that save small fractions
 
 However, in applications where small sections of code can be run hundreds of thousands of times in a second, such as a web-server, these optimizations can really add up and save a lot of time. This will then, in turn, free up more time for the processor to perform more operations. In the context of a web-server, this is important as the server will be able to send more data to more users each second.
 
+Micro-optimisations can also help compensate for floating point number evaluation shortfalls. In particular, by decomposing the operations into their constituent integer micro-operations, eliminating redundant shift operations, blocking together common computations, and scheduling the entire operation for better hardware utilization [3].
+
 
 ## References
 [1] https://www.codeproject.com/Articles/825636/The-Importance-of-Useless-Micro-optimization
 
 [2] https://stackoverflow.com/questions/3470990/is-micro-optimization-worth-the-time
+
+[3] Dally, William J. [*Micro-optimization of floating-point operations*.](https://apps.dtic.mil/dtic/tr/fulltext/u2/a202001.pdf) Vol. 17. No. 2. ACM, 1989.
