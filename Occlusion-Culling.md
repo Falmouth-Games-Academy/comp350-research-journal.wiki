@@ -8,6 +8,13 @@ Occlusion culling requires two steps. First, for a given viewpoint, we must sele
 
 Also see [[Back Face Culling]].
 
+## Different ways to use occlusion culling 
+When using occlusion culling there are several ways that developers can use culling that will benefit them and the game platform they are using. One of the ways is to get assistance from the GPU, more specifically using ‘depth buffer reprojection’. The idea with this technique is to use the depth buffer from the previous frame and reproject it to match the current frame. The main drawbacks with this method are that it’s not always a concrete approach and can affect the game especially when there are fast moving objects or the camera changes abruptly which brings down the efficiency of the culling process.
+Another way is top delegate everything to the GPU. This means making the GPU as independent from the CPU, making the GPU handle the culling and rendering without the CPU. This method provides good results, both for dynamic and static geometry with minimal lag. But on the negative side, this technique requires modern hardware with some serious computing ability, which is why you would see it being used for games that are made for a top-level piece of kit.
+
+Another technique would be to use a precomputed way, which is used most commonly for mobile phones as they don’t have the computing power compared to a gaming PC or even a console, which makes real-time occlusion culling look comfortable. On certain devices UE4 doesn’t use the GPU or the CPU at all, instead it falls back to an older technique using ‘precomputed visibility volumes’, where the scene is divided into several cells, and a set of visible geometry is calculated offline beforehand for each one. The culling is then performed at run time by checking the location of which cell the player is inside and then retrieving the list of non-occluded meshes. The major disadvantage of this technique is that to doesn’t work well with large levels/maps, the larger the map, the more cells are needed which has a major impact on performance. [12]
+
+
 ## Z-Culling
 
 Visibility determination can be performed using the z-buffer algorithm: 
@@ -60,3 +67,5 @@ Consideration should also be given as to when z-testing or occlusion culling is 
 [10]https://interplayoflight.wordpress.com/2017/11/15/experiments-in-gpu-based-occlusion-culling/
 
 [11]https://bazhenovc.github.io/blog/post/gpu-driven-occlusion-culling-slides-lif/
+
+[12]https://www.gamesindustry.biz/articles/2016-12-07-overview-on-popular-occlusion-culling-techniques
