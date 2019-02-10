@@ -13,6 +13,7 @@ The first rule of optimisation is to do less work - Gareth Lewis
 * [[Object pooling]]
 * [[Occlusion Culling]]
 * [[Back-Face Culling]]
+* [[Frustum Culling]]
 * [[Mobile device optimisation]]
 * [[Measuring Performance]]
 * [[Draw call batching]]
