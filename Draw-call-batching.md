@@ -8,4 +8,5 @@ Static batching is an optimisation that reduces draw calls for static game objec
 
 ## References
 [1] https://docs.unity3d.com/Manual/DrawCallBatching.html
+
 [2] https://www.unity3dtips.com/unity-batching-dynamic-vs-static/
