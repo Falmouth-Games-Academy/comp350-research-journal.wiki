@@ -33,7 +33,7 @@ for (each pixel in polygon's projection)
 ```
 [5]
 
-As this algorithm must examine every triangle in the input scene, z-buffering can consume a significant fraction of graphics processing. One way to avoid needlessly processing invisible portions of the scene is to use an occlusion culling algorithm to discard invisible polygons early in the graphics pipeline [6].
+As this algorithm must examine every triangle in the input scene, z-buffering can consume a significant fraction of graphics processing. One way to avoid needlessly processing invisible portions of the scene is to use an occlusion culling algorithm to discard invisible polygons early in the graphics pipeline [6]. The graphics pipeline of Unity follows the structure suggested by [6]. In Unity, only objects that are visible get sent to the render[9]. From this, we can assume that in Unity Occlusion culling is done on the CPU, not the GPU.
 
 Consideration should also be given as to when z-testing or occlusion culling is performed. If this is one of the final steps of the pipeline, then other graphics processing, like shading or texture mapping, will have wasted computation time on invisible portions of the scene [6].
 
@@ -54,3 +54,5 @@ Consideration should also be given as to when z-testing or occlusion culling is 
 [7] Hudson, Tom, et al. ["Accelerated occlusion culling using shadow frusta."](https://wwwx.cs.unc.edu/~geom/papers/documents/technicalreports/tr96052.pdf) *Proceedings of the thirteenth annual symposium on Computational geometry*. ACM, 1997.
 
 [8] Cohen-Or, Daniel, et al. ["A survey of visibility for walkthrough applications."](https://www.researchgate.net/publication/2440562_A_Survey_of_Visibility_for_Walkthrough_Applications) *IEEE Transactions on Visualization and Computer Graphics* 9.3 (2003): 412-431.
+
+[9]https://docs.unity3d.com/Manual/OcclusionCulling.html
