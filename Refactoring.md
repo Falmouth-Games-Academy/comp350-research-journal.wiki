@@ -83,7 +83,7 @@ string exampleFunction(int example)
 }
 ```
 
-## Performance
+## Switch vs if/else performance
 
 Benchmark tests between switch and if statements can be found to be 25% faster [3]. Typically, a compiler deals with switch statements by building a jump table in the assembly code and using that to determine the appropriate route instead of using comparators like if/else [4]. However, for small cases this may be less efficient than the compare and jump branch table approach of if/else interpreted by a compiler.
 
