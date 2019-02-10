@@ -14,7 +14,7 @@ There are several reasons why compression is of importance when handling audio f
 ## Texture Compression in Unreal Engine
 Unreal engine uses lossy compression for textures. In fact it already has a set number of default texture compression's built in. AppCombat if turned on (it can only be used for PC) gathers system information of the computer it's being run on and compresses the textures as best to fit the PCs system.
 
-You can also do this manually through [your_game]\Config\DefaultDeviceProfiles.ini and then go into the Engine\Config\ folder. Here you can change MinLODSize, MaxLODSize, LODBias, MinMagFilter, MipFilter and MipGenSettings.
+You can also do this manually through [your_game]\Config\DefaultDeviceProfiles.ini and then go into the Engine\Config\ folder. Here you can change MinLODSize, MaxLODSize, LODBias, MinMagFilter, MipFilter and MipGenSettings[11].
 
 * MinLODSize = The minimum mip (maximum intensity projection) size that will be rendered
 * MaxLODSize = The opposite of MinLODSize
@@ -42,3 +42,5 @@ Journal of Theoretical & Applied Information Technology, vol. 15, 2010.
 [9] [CD Vs. DVD Storage Capacity](https://www.techwalla.com/articles/cd-vs-dvd-storage-capacity)
 
 [10] [Sony Releases Quad-Layer 128 GB BD-R XL Media](https://www.anandtech.com/show/13575/sony-releases-128-gb-bdr-xl-media)
+
+[11] [UE4 texture support and settings](https://docs.unrealengine.com/en-us/Engine/Content/Types/Textures/SupportAndSettings)
