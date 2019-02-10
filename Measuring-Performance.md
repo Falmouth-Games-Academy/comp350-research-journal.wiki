@@ -10,6 +10,11 @@ uses the better it's performance.
 Time Complexity is often more valued than Space Complexity. Daniel R.Page[3] suggests that this is because we can re-use memory, however we cannot re-use time. However Dhavel Dave[4] argues that it often depends on the goals and the data the system/algorithm has to handle.
 
 Both of these ways of measuring performance use [[Big O notation]] to denote how efficient an algorithm is.
+
+## When to measure?
+
+When considering the fitness score of a complex system, we must decide what to measure and when. [[Profiling]] to discover where the majority of the computation time is being spent according to *The Pareto principle* (see [[Profiling]]), requires measuring the performance of specific expensive subsystems, whereas measuring performance to optimise towards particular constraints, such as [[Mobile device optimisation]], will require a more broad measuring procedure to fit size or performance requirements. Approaches such as average-best-of, and best-so-far [5] are invaluable to differentiate between priorities when measuring performance.
+
 ## References
 [1] https://engineering.riotgames.com/news/profiling-measurement-and-analysis
 
@@ -18,3 +23,5 @@ Both of these ways of measuring performance use [[Big O notation]] to denote how
 [3] https://www.quora.com/Why-is-time-complexity-discussed-more-frequently-than-space-complexity
 
 [4] https://www.quora.com/What-matters-a-lot-space-complexity-or-time-complexity-Is-it-good-thing-that-minimizing-time-complexity-by-increasing-space-complexity
+
+[5] Ben-Romdhane, Hajer, Enrique Alba, and Saoussen Krichen. ["Best practices in measuring algorithm performance for dynamic optimization problems."](https://pdfs.semanticscholar.org/daa5/6b189b8484e3e136bfb38b2efadb70736ca3.pdf) *Soft Computing* 17.6 (2013): 1005-1017.
