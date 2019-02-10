@@ -11,6 +11,15 @@ One common area where compression is used widely is with image storage. More spe
 ## Audio Compression
 There are several reasons why compression is of importance when handling audio files. Firstly, audio files can be very large meaning they can greatly increase the required disk space for a project. Secondly, they often need to be played at a moments notice during gameplay. It is probably best that the larger background music files be compressed and shorter clips such as voice lines, be kept native. Doing it this way means that they don't have to be decompressed at runtime thus reducing negative hits to performance. Games created within Unity on mobile devices can only decompress one audio stream at a time, and trying to decompress multiple files at one time can be extremely taxing[4]
 
+## Texture Compression in Unreal Engine
+Unreal engine uses lossy compression for textures. In fact it already has a set number of default texture compression's built in. AppCombat if turned on (it can only be used for PC) gathers system information of the computer it's being run on and compresses the textures as best to fit the PCs system.
+
+You can also do this manually through [your_game]\Config\DefaultDeviceProfiles.ini and then go into the Engine\Config\ folder. Here you can change MinLODSize, MaxLODSize, LODBias, MinMagFilter, MipFilter and MipGenSettings.
+
+* MinLODSize = The minimum mip (maximum intensity projection) size that will be rendered
+* MaxLODSize = The opposite of MinLODSize
+* LODBias = This is the allowed offset within MinLODSize and MaxLODSize
+
 # References 
 [1] O. A. Mahdi, M. A. Mohammed, and A. J. Mohamed, “Implementing a novel approach an convert audio compression to text coding via hybrid technique,” International Journal of Computer Science Issues (IJCSI), vol. 9, no. 6, p. 53, 2012.
 
