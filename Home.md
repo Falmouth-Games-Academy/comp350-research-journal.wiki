@@ -10,6 +10,7 @@ The first rule of optimisation is to do less work - Gareth Lewis
 * [[Compression]]
 * [[Data structure use cases]]
 * [[Draw call batching]]
+* [[Dynamic Optimisation]]
 * [[Frustum Culling]]
 * [[Measuring Performance]]
 * [[Micro optimization]]
