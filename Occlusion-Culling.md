@@ -33,7 +33,7 @@ for (each pixel in polygon's projection)
 ```
 [5]
 
-As this algorithm must examine every triangle in the input scene, z-buffering can consume a significant fraction of graphics processing. One way to avoid needlessly processing invisible portions of the scene is to use an occlusion culling algorithm to discard invisible polygons early in the graphics pipeline [6]. The graphics pipeline of Unity follows the structure suggested by [6]. In Unity, only objects that are visible get sent to the render[9]. From this, we can assume that in Unity Occlusion culling is done on the CPU, not the GPU.
+As this algorithm must examine every triangle in the input scene, z-buffering can consume a significant fraction of graphics processing. One way to avoid needlessly processing invisible portions of the scene is to use an occlusion culling algorithm to discard invisible polygons early in the graphics pipeline [6]. The graphics pipeline of Unity follows the structure suggested by [6]. In Unity, only objects that are visible get sent to the render[9]. From this, we can assume that in Unity Occlusion culling is done on the CPU, not the GPU. The problem with CPU based occlusion culling is CPUs cannot do rasterisation as fast as GPUs[10] however, the common issue with GPU based occlusion culling is syncing the data from the GPU back to the CPU[10]. A development blog by Bazhenovc[11] details a way to overcome this by using a method called reprojection. Reprojection uses depth buffer values from previous frames to cull objects from the current frame[11]. However, this can create visual errors when trying to render a fast moving camera. 
 
 Consideration should also be given as to when z-testing or occlusion culling is performed. If this is one of the final steps of the pipeline, then other graphics processing, like shading or texture mapping, will have wasted computation time on invisible portions of the scene [6].
 
@@ -56,3 +56,7 @@ Consideration should also be given as to when z-testing or occlusion culling is 
 [8] Cohen-Or, Daniel, et al. ["A survey of visibility for walkthrough applications."](https://www.researchgate.net/publication/2440562_A_Survey_of_Visibility_for_Walkthrough_Applications) *IEEE Transactions on Visualization and Computer Graphics* 9.3 (2003): 412-431.
 
 [9]https://docs.unity3d.com/Manual/OcclusionCulling.html
+
+[10]https://interplayoflight.wordpress.com/2017/11/15/experiments-in-gpu-based-occlusion-culling/
+
+[11]https://bazhenovc.github.io/blog/post/gpu-driven-occlusion-culling-slides-lif/
