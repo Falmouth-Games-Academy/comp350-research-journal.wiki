@@ -1,4 +1,4 @@
-To draw a game object the engine issues a draw call to the graphics API. Draw calls are expensive performance wise, the fewer calls the better, which is where batching comes into play. There are two types of batching, dynamic batching (used for small moving objects), and static batching (used for static objects which are not moving).
+To draw a game object the engine issues a draw call to the graphics API. Draw calls are expensive performance wise, the fewer calls the better, which is where batching comes into play. There are two types of batching, dynamic batching (used for small moving objects), and static batching (used for objects which are not moving).
 
 ## Dynamic batching
 Dynamic batching is...
