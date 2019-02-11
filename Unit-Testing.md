@@ -11,4 +11,4 @@ When implementing Unit tests for a program a common metric to use is code covera
 
 [1] D. Huizinga and A. Kolawa, Automated defect prevention: best practices in software management. John Wiley & Sons, 2007, pp.75.  
 [2]http://realsearchgroup.org/SEMaterials/tutorials/eclemma/  
-[3]
+[3]https://stackoverflow.com/questions/90002/what-is-a-reasonable-code-coverage-for-unit-tests-and-why (User Gishu)
