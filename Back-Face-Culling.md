@@ -12,13 +12,25 @@ This is the same graphical object after Back Face Culling.
 
 As you can see the FPS of the object in the second image is higher than the first, illustrating the efficacy of Back Face Culling. The above example uses FPS to measure the performance of the demo, Tony Albrecht [4] recommends using ms per frame instead, read more at [[Measuring Performance]]. 
 
+With most game engines backface culling is conducted by default. Both the Unreal and Unity game engines have backface culling enabled but provide options to turn it off. [8][9]  For unreal this comes in the form of a “Two Sided” Boolean. The image below shows why in some cases developers will want to disable backface culling, specifically in the case of semi-transparent objects. Having the backfaces visible in this case can make more sense but will decrease performance.
+
+![TwoSided](https://imgur.com/DFKrHpg "semi-transparent objects")
+
 Back face culling, used in conjunction with [Occlusion Culling](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Occlusion-Culling) and [[View Frustum Culling (VFC)]] can result in the most effective way to determine how many objects should be rendered on a screen. [7]
 
 [1]https://en.wikipedia.org/wiki/Back-face_culling
+
 [2]http://glasnost.itcarlow.ie/~powerk/GeneralGraphicsNotes/HSR/backfaceculling.html
+
 [3]https://www.gamasutra.com/view/feature/3366/a_compact_method_for_backface_.php?print=1
+
 [4]https://engineering.riotgames.com/news/profiling-measurement-and-analysis  
+
 [5] Blinn, James F. ["Backface culling snags (rendering algorithm)."](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=252595) *IEEE Computer Graphics and Applications* 13.6 (1993): 94-97.
 
 [6] Andújar, Carlos, et al. ["Integrating Occlusion Culling and Levels of Detail through Hardly‐Visible Sets."](https://www.researchgate.net/profile/Jihad_El-Sana/publication/220943595_Integrating_Occlusion_Culling_with_View-Dependent_Rendering/links/0deec51685aa58d44f000000/Integrating-Occlusion-Culling-with-View-Dependent-Rendering.pdf) *Computer Graphics Forum*. Vol. 19. No. 3. Oxford, UK and Boston, USA: Blackwell Publishers Ltd, 2000.
 [7] https://www.researchgate.net/figure/Three-types-of-visibility-culling-techniques-1-View-Frustum-Culling-2-back-face_fig1_2440562
+
+[8] https://docs.unrealengine.com/en-us/Resources/ContentExamples/MaterialProperties/1_4
+
+[9] https://docs.unity3d.com/Manual/SL-CullAndDepth.html
