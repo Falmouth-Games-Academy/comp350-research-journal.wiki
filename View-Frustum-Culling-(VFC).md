@@ -13,6 +13,8 @@ As you can see the OBB bounding box is a much better approximation of the shape 
 
 Another Approach is SSE (Streaming SIMD Extensions) [5]. SSE includes in its architecture eight 128 bit registers and set of instructions to perform any operations on them. With this approach, 4 different objects are assessed at once, meaning that, theoretically this will give a 4x increase in performance, However, it appears that SSE actually gives a 3x increase [1].As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1]. If we then split this task across multiple cores using multithreading we can actually achieve up to roughly an 8x increase in performance [1].
 
+### Origins of VFC
+
 ### Why is Frustum Culling important?
 Frustum culling's importance has grown in recent years as large open world games have grown in prominence. This is because more assets are required to create these bigger worlds, which can often massively decrease the performance of the game. The best way to avoid the massive rendering overheads of the larger worlds is to simply avoid rendering anything outside of the player's view. However, it should be noted that things that are concealed from the player, but that are still in the frustum will still be rendered [4]. 
 
