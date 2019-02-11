@@ -3,8 +3,8 @@ Unit testing is a method by which individual sets of source code are programmed 
 
 When implementing Unit tests for a program a common metric to use is code coverage (sometimes referred to as test coverage), code coverage is usually measured as a percentage. As the code coverage rises you can assume the chances of bugs in a system to reduce [2] however, it is often emphasised that high code coverage does not always mean good quality testing [3].
 
-A common problem with unit testing many sources like to list is that of integration[4]. To be more specific they claim that Unit testing will not report any errors that may occur from the integration of two modules[4]. T .Xie et all [5] 
-use the term 'differential' unit testing which refers to unit tests that can include one or more classes this style of testing could be used to solve the problem highlighted in [4]. Shubham Nigam [6] provides an image of the test cycle of a piece of software see figure 1. In Figure 1, integration testing and unit testing are two separate stages, which would suggest the proposed method by  T .Xie et all [5] is actually the combining of two existing methods. 
+A common problem with unit testing many sources like to list is that of integration[4]. To be more specific they claim that Unit testing will not report any errors that may occur from the integration of two modules[4]. T .Xie et al [5] 
+use the term 'differential' unit testing which refers to unit tests that can include one or more classes, this style of testing could be used to solve the problem highlighted in [4]. Shubham Nigam [6] provides an image of the test cycle of a piece of software see figure 1. In Figure 1, integration testing and unit testing are two separate stages, which would suggest the proposed method by  T .Xie et al [5] is actually the combining of two existing methods. 
 
 [[https://qph.fs.quoracdn.net/main-qimg-7df3438d1a84af7874ddcab5e6cc3e77]]
 Figure 1
