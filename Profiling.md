@@ -43,7 +43,7 @@ In computing a bottleneck occurs when the performance of software is limited by 
 For example, an application could be memory intensive while barely using the CPU. To balance this the program can be changed so that more calculations are done on the fly rather than collecting the data from memory.
 Potential bottlenecks can be located using profiling techniques.
 
-When making software for specific hardware it is important to understand the strengths and weaknesses of the hardware in order to avoid running into bottlenecks. To make the most out of a  strong GPU more work can be allocated to it.
+When making software for specific hardware it is important to understand the strengths and weaknesses of the hardware in order to avoid running into bottlenecks. To make the most out of a  strong GPU more work should be allocated to it.
 
 ## References 
 [1] https://en.wikipedia.org/wiki/Profiling_(computer_programming)
