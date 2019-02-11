@@ -23,7 +23,7 @@ Study and research into User view and culling has been going on since the beginn
 
 
 ### Why is VFC important?
-Frustum culling's importance has grown in recent years as large open world games have grown in prominence. This is because more assets are required to create these bigger worlds, which can often massively decrease the performance of the game. The best way to avoid the massive rendering overheads of the larger worlds is to simply avoid rendering anything outside of the player's view. However, it should be noted that things that are concealed from the player, but that are still in the frustum will still be rendered [4]. 
+Frustum culling's importance has grown in recent years as large open world games have grown in prominence. This is because more assets are required to create these bigger worlds, which can often massively decrease the performance of the game. The best way to avoid the massive rendering overheads of the larger worlds is to simply avoid rendering anything outside of the player's view. However, it should be noted that things that are concealed from the player, but that are still in the frustum will still be rendered [4]. This is where techniques like [[Occlusion Culling]] and [[Back Face Culling]] further reduce the rendering overheads.
 
 
 [1] https://www.gamedev.net/articles/programming/general-and-gameplay-programming/frustum-culling-r4613/
