@@ -1,20 +1,27 @@
 # Compression
 
-In the field of computer science, compression is the act of encoding data so that the data can still be represented in fewer bits than before[1]. Compression usually comes in one of two flavours, *Lossy* or *Lossless*. Lossy compression reduces bits by the removal of information that is deemed "less important" [2]. Lossless compression works by identifying statistically redundant data and removing it[1]. 
+In the field of computer science, compression is the act of encoding data so that the data can still be represented in fewer bits than before [1]. Compression usually comes in one of two flavours, *Lossy* or *Lossless*. Lossy compression reduces bits by the removal of information that is deemed "less important" [2]. Lossless compression works by identifying statistically redundant data and removing it [1]. 
 
 ## The Importance of Compression
-File size affects how quickly a game can load and how much lag there is, which are two large components of what makes up a game's playability. It also determines how long a game will take to download [5], and amount of space it will take up on physical media such as a disc. In the past the main factor of game size was the physical amount of space that the physical media could hold, with SNES cartridges able to hold 6MB games [8], 700MB on CD-ROMs, 4.7GB on DVDs and Blu-rays going up to 128GB for the quad layer variety [10]. Although physical media remains popular amongst console gamers [7], and remains a factor in game compression, there is a trend towards digital media [6], making download time a larger concern. This is especially prevalent in the PC game market where a survey would suggest that 71% of the market opt for digital downloads over physical disks[7].
+File size affects how quickly a game can load and how much lag there is, which are two large components of what makes up a game's playability. It also determines how long a game will take to download [5], and amount of space it will take up on physical media such as a disc. In the past the main factor of game size was the physical amount of space that the physical media could hold, with SNES cartridges able to hold 6MB games [8], 700MB on CD-ROMs, 4.7GB on DVDs and Blu-rays going up to 128GB for the quad layer variety [10]. Although physical media remains popular amongst console gamers [7], and remains a factor in game compression, there is a trend towards digital media [6], making download time a larger concern. This is especially prevalent in the PC game market where a survey would suggest that 71% of the market opt for digital downloads over physical disks [7].
 
 ## Image Compression
-One common area where compression is used widely is with image storage. More specifically images stored and shared on the web. *J. H. Pujar and L. M. Kadlaskar*[2] state compressing images can reduce the cost of storage and transmission. While compression may save money, using lossy compression methods on data such as images may create some backlash from users[3].
+One common area where compression is used widely is with image storage. More specifically images stored and shared on the web. *J. H. Pujar and L. M. Kadlaskar* [2] state compressing images can reduce the cost of storage and transmission. While compression may save money, using lossy compression methods on data such as images may create some backlash from users [3].
 
 ## Audio Compression
-There are several reasons why compression is of importance when handling audio files. Firstly, audio files can be very large meaning they can greatly increase the required disk space for a project. Secondly, they often need to be played at a moments notice during gameplay. It is probably best that the larger background music files be compressed and shorter clips such as voice lines, be kept native. Doing it this way means that they don't have to be decompressed at runtime thus reducing negative hits to performance. Games created within Unity on mobile devices can only decompress one audio stream at a time, and trying to decompress multiple files at one time can be extremely taxing[4]
+There are several reasons why compression is of importance when handling audio files. Firstly, audio files can be very large meaning they can greatly increase the required disk space for a project. Secondly, they often need to be played at a moments notice during gameplay. It is probably best that the larger background music files be compressed and shorter clips such as voice lines, be kept native. Doing it this way means that they don't have to be decompressed at runtime thus reducing negative hits to performance. Games created within Unity on mobile devices can only decompress one audio stream at a time, and trying to decompress multiple files at one time can be extremely taxing [4].
+
+With regards to audio, lossy files can reduce the bitrate and frequency range, the recording [17], which will reduce the quality of the audio with the benefit of smaller files. While this is not recommended for professional settings, if the quality of the audio is not important, it is a good way of greatly reducing the file size [12]. Lossy files tend to remove the high frequencies first since they are out of the general human range of hearing of around 15 - 20,000 Hz [14]. This removal of details that most human ears won't miss are knows as psychoacoustics [17]. Despite the goal being to remove details which can't be perceived, there is an argument that the removal of these frequencies reduces the overtones from the audio [13], this is more apparent in music tracks rather than games, where audio isn't the only focus of the user. Artifacts of compression for audio is considered to be found at bitrates lower than 128kbps, although rates lower than this may be acceptable for spoken words. Lower rates than this are not recommended for music [13].
+
+Lossless files for audio allow for smaller files, where the files can be returned to their original size. These formats include FLAC, ALAC and WMA lossless [12, 16]. Converting a lossy compressed audio file to a lossless file does not garner any benefit since the compression has already been done and the lost artefacts cannot be retrieved once removed, and this will just result in a higher file size [15].
+
+PCM, AIFF and WAV are the uncompressed form of audio files [12], and so will take up a lot of space, which is not good for space optimisation. However, since artefacts are lost once they have been removed [15], it could be worth storing an uncompressed version of audio files in the project repository so that the quality can be improved if necessary, provided repository space isn't at a premium.
+
 
 ## Texture Compression in Unreal Engine
 Unreal engine uses lossy compression for textures. In fact it already has a set number of default texture compression's built in. AppCombat if turned on (it can only be used for PC) gathers system information of the computer it's being run on and compresses the textures as best to fit the PCs system.
 
-You can also do this manually through [your_game]\Config\DefaultDeviceProfiles.ini and then go into the Engine\Config\ folder. Here you can change MinLODSize, MaxLODSize, LODBias, MinMagFilter, MipFilter and MipGenSettings[11].
+You can also do this manually through [your_game]\Config\DefaultDeviceProfiles.ini and then go into the Engine\Config\ folder. Here you can change MinLODSize, MaxLODSize, LODBias, MinMagFilter, MipFilter and MipGenSettings [11].
 
 * MinLODSize = The minimum mip (maximum intensity projection) size that will be rendered
 * MaxLODSize = The opposite of MinLODSize
@@ -44,3 +51,15 @@ Journal of Theoretical & Applied Information Technology, vol. 15, 2010.
 [10] [Sony Releases Quad-Layer 128 GB BD-R XL Media](https://www.anandtech.com/show/13575/sony-releases-128-gb-bdr-xl-media)
 
 [11] [UE4 texture support and settings](https://docs.unrealengine.com/en-us/Engine/Content/Types/Textures/SupportAndSettings)
+
+[12] [Audio Codecs: What They Are and Why They Matter](https://www.tomsguide.com/us/what-are-audio-codecs,review-4469.html)
+
+[13] [Understanding Audio Data Compression](https://www.uaudio.com/blog/understanding-audio-data-compression/)
+
+[14] [Frequency Range Of Human Hearing](https://hypertextbook.com/facts/2003/ChrisDAmbrose.shtml)
+
+[15] [What Makes an Audio Format Lossless?](https://www.lifewire.com/what-makes-an-audio-format-lossless-2438560)
+
+[16] [What Makes an Audio Format Lossy?](https://www.lifewire.com/what-makes-an-audio-format-lossy-2438561)
+
+[17] [How Does Audio Compression Work, and What Is “Lossless” Audio?](https://www.maketecheasier.com/audio-compression-and-lossless-audio/)
