@@ -1,8 +1,10 @@
 # Definition
-Unit testing is a method by which individual sets of source code are programmed to perform within a controlled environment. The environment is set up so that bugs are easily reproducible and performance changes cannot be attributed to external factors. The aim of these tests is to determine whether the source code sets are fit for use[1]. 
+Unit testing is a method by which individual sets of source code are programmed to perform within a controlled environment. The environment is set up so that bugs are easily reproducible and performance changes cannot be attributed to external factors. The aim of these tests is to determine whether the source code sets are fit for use[1]. There are two main unit testing approaches Automated and Manual[4]. 
 
 When implementing Unit tests for a program a common metric to use is code coverage (sometimes referred to as test coverage), code coverage is usually measured as a percentage. As the code coverage rises you can assume the chances of bugs in a system to reduce [2] however, it is often emphasised that high code coverage does not always mean good quality testing [3].
 
+A common problem with unit testing many sources like to list is that of integration[4]. To be more specific they claim that Unit testing will not report any errors that may occur from the integration of two modules[4]. T .Xie et all [5] 
+use the term 'differential' unit testing which refers to unit tests that can include one or more classes this style of testing could be used to solve the problem highlighted in [4]. 
 
 # Resources
 
@@ -11,4 +13,6 @@ When implementing Unit tests for a program a common metric to use is code covera
 
 [1] D. Huizinga and A. Kolawa, Automated defect prevention: best practices in software management. John Wiley & Sons, 2007, pp.75.  
 [2]http://realsearchgroup.org/SEMaterials/tutorials/eclemma/  
-[3]https://stackoverflow.com/questions/90002/what-is-a-reasonable-code-coverage-for-unit-tests-and-why (User Gishu)
+[3]https://stackoverflow.com/questions/90002/what-is-a-reasonable-code-coverage-for-unit-tests-and-why (User Gishu)  
+[4]https://www.guru99.com/unit-testing-guide.html#2
+[5] T. Xie, K. Taneja, S. Kale, and D. Marinov, “Towards a framework for differential unit testing of object-oriented programs,” in Automation of Software Test, 2007. AST’07. Second International Workshop on. IEEE, 2007, pp. 5–5.
