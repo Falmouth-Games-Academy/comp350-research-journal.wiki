@@ -10,7 +10,10 @@ In mathematical terms, a multiobjective optimisation can be formulated as:
 
 
 
-[1] Kaisa Miettinen (1999). Nonlinear Multiobjective Optimization. Springer. ISBN 978-0-7923-8278-2.
-[2] Marler, R. T. and Arora, J. S. 2004. Survey of multi-objective optimization methods for engineering. Structural and Multidisciplinary Optimization 26, 369 - 395. 
+[1] Miettinen, Kaisa. [*Nonlinear multiobjective optimization.*](http://www.mcda-school18.tuc.gr/Slides/Miettinen2018.pdf) Vol. 12. Springer Science & Business Media, 2012.
+
+[2] Marler, R. Timothy, and Jasbir S. Arora. ["Survey of multi-objective optimization methods for engineering."](https://www.researchgate.net/profile/Jasbir_Arora4/publication/225153273_Survey_of_Multi-Objective_Optimization_Methods_for_Engineering/links/5462358d0cf2c0c6aec1ab30/Survey-of-Multi-Objective-Optimization-Methods-for-Engineering.pdf) *Structural and multidisciplinary optimization* 26.6 (2004): 369-395.
+
 [3] Proximedia. "Pareto Front". www.cenaero.be. Retrieved 2018-10-08.
-[4] Zitzler, E., Laumanns, M., and Bleuler, S. 2004. A Tutorial on Evolutionary Multiobjective Optimization in Metaheuristics for Multiobjective Optimization, X. Gandibleux et al. eds., Springer-Verlag, Berlin, pp. 3 - 37.
+
+[4] Zitzler, Eckart, Marco Laumanns, and Stefan Bleuler. ["A tutorial on evolutionary multiobjective optimization."](http://www.cs.tufts.edu/comp/150GA/handouts/zitzler04.pdf) *Metaheuristics for multiobjective optimisation*. Springer, Berlin, Heidelberg, 2004. 3-37.
