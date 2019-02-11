@@ -9,7 +9,7 @@ Post-mortems are usually written a few months after the release of the game to g
 
 # A comparison of post-mortems
 
-GamaSutra has a good number of heartfelt post mortem written by the developers themselves [2]. While the majority are honest and transparent, some can read proud and boastful. Despite this, it is possible to infer development or technical optimisation decisions that have been made. 
+GamaSutra has a good number of heartfelt post mortem written by the developers themselves [2]. While the majority are honest and transparent, some can read proud and boastful. Despite this, it is possible to infer development or technical optimisation decisions that have been made. It is also apparent that many of the games referenced below are relatively old (by the fast paced nature of the games industry), but the sentiments and approaches to development are relevant regardless of the software version or RAM requirements. The reasoning of professional developers when evaluating optimisation under industry pressures is an invaluable insight into lessons learned from experience. Both good and bad.
 
 ### Everybody overscopes
 
