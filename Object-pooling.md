@@ -10,7 +10,7 @@ Retrieving objects from persistent storage is a time-consuming process that can 
 # Unity Object Pooling
 A user on the stack overflow thread [3] called 'Fattie' claims that pooling was made redundant in Unity since an update to the engine in 2014. Unity users in a separate thread [4] point out that even with the update, there is still memory being allocated/deallocated even if it is done more efficiently. The contributors of [4] still recommend using the pooling design pattern in a situation where there are many objects being spawned and destroyed.
 
-Should be used on mobile because mobile phones are bad at allocating/deallocating memory see [[Mobile device optimisation]] for more.
+This design pattern should be used on mobile because mobile phones are bad at allocating/deallocating memory see [[Mobile device optimisation]] for more.
 
 
 
