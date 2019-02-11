@@ -1,5 +1,7 @@
 Dynamic optimisation is when a game changes its graphical settings depending on recorded frame times during the runtime of the game [1, 2]. By recognising dips in framerate, a game would be able to drop the quality in order to achieve the set target framerate [1]. The aim of dynamic optimisation is partly to allow for a game to adapt to the system it is running on, reducing the need for the user to manually tweak settings in order to get the desired performance [2].
 
+This kind of technology is especially important in games such as  Forza as the gameplay can go from relatively light when just cruising around to extremely taxing during a race with up to twenty cars and a lot of environmental models and details to render, so having a system that will dynamically change settings such as the resolution, LOD(Level of detail), and draw distance as these settings have the biggest draw on rendering hardware, although most sources have stated that while the technology is a good idea, it doesn't really work in practice[2]
+
 [1] https://www.overclock3d.net/reviews/software/forza_horizon_4_pc_performance_review/14
 
 [2] [Forza Motorsport 6: Apex Brings Revolutionary “Dynamic Optimization” To PC](https://www.gamerevolution.com/features/12507-forza-motorsport-6-apex-brings-revolutionary-dynamic-optimization-to-pc)
