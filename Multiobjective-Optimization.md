@@ -2,7 +2,9 @@ Multiobjective optimization is an area of multiple criteria decision making, tha
 
 Generally, there does not involve a single solution that will optimise each problem at the same time. Instead, there exists a set of Pareto optimal solutions. Which is a state of allocation of resources from which it is impossible to reallocate resources to one criterion without making another criterion worse off [3]. A solution is called nondominated, Pareto optimal, Pareto efficient or non-inferior, that is if none of the objectives can be improved in value without degrading another value[4].
 
+In mathematical terms, a multiobjective optimization can be formulated as: 
 ![5](https://wikimedia.org/api/rest_v1/media/math/render/svg/393b58e3367e9cd70537afb7964c5bcd3eda1fc0)
+
 
 
 
