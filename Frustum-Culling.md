@@ -9,7 +9,7 @@ Frustum Culling can be peformed in several different ways but all methods requir
 
 ![Frustum culling](http://www.wizards-laboratory.com/articles/bounding_primitives.png)
 
-As you can see
+As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1].
 
 
 [1] https://www.gamedev.net/articles/programming/general-and-gameplay-programming/frustum-culling-r4613/
