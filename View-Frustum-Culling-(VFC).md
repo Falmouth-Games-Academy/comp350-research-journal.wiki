@@ -16,10 +16,10 @@ Frustum Culling can be performed in several different ways but all methods requi
 
 As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1].
 
-Another Approach is SSE (Streaming SIMD Extensions) [5]. SSE includes in its architecture eight 128 bit registers and set of instructions to perform any operations on them. With this approach, 4 different objects are assessed at once, meaning that, theoretically this will give a 4x increase in performance, However, it appears that SSE actually gives a 3x increase [1].As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1]. If we then split this task across multiple cores using multithreading we can actually achieve up to roughly an 8x increase in performance [1].
+Another Approach is SSE (Streaming SIMD Extensions) [5]. SSE includes in its architecture eight 128 bit registers and set of instructions to perform any operations on them. With this approach, 4 different objects are assessed at once, meaning that, theoretically this will give a 4x increase in performance, However, it appears that SSE actually gives a 3x increase [1].As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1]. If we then split this task across multiple cores using multi-threading we can actually achieve up to roughly an 8x increase in performance [1].
 
 ### Origins of VFC
-Study and research into User view and culling has been going on since the beginning of computer graphics and video games, it has been argued that the first development of an optimized VFC method was in 1976 by J. H. Clark [6]. It came around as requirements for games were increasing while the hardware at the time could not support it.
+Study and research into User view and culling has been going on since the beginning of computer graphics and video games, it has been argued that the first development of an optimized VFC method was in 1976 by J. H. Clark [6] using a scene hierarchy. Mel Slater and Yiorgos Chrysanthou [8] have developed a VFC probabilistic caching scheme which is significantly faster but in some cases produces unacceptable errors.
 
 
 ### Why is VFC important?
@@ -39,4 +39,7 @@ Frustum culling's importance has grown in recent years as large open world games
 [6] Sunar, M.S., Zin, A.M. and Sembok, T.M., 2008. Improved View Frustum Culling Technique for Real-Time Virtual Heritage Application. IJVR, 7(3), pp.43-48.
 
 [7] Assarsson, U. and Moller, T., 2000. Optimized view frustum culling algorithms for bounding boxes. Journal of graphics tools, 5(1), pp.9-22.
+
+[8] Mel Slater and Yiorgos Chrysanthou. View Volume Culling Using a Probabilistic Caching Scheme. In Proceedings of the ACM Symposium on Virtual Reality Software and Technology, pages 71-78, 1997.
+
 
