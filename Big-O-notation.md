@@ -1,4 +1,4 @@
-Generally, the *efficiency* of an algorithm can be gauged by how long it takes to run as a function of the size of the input [1]. This can be used as a measure when optimising. Big O Notation, is used to describe the [[Time Complexity]] for a program. Both [[Time Complexity]] and [[Space Complexity]] are functions of the size of the problem to be solved[2]. W. Kuo and M. J. Zuo [2] believe that while [[Space Complexity]] is of concern, it is often not as important as the [[Time Complexity]].
+Generally, the *efficiency* of an algorithm can be gauged by how long it takes to run as a function of the size of the input [1]. This can be used as a measure when optimising. Big O Notation (The capital O also known  as *Landau's Symbol*) sometimes called *asymptotic analysis* is used to describe the [[Time Complexity]] for a program. Both [[Time Complexity]] and [[Space Complexity]] are functions of the size of the problem to be solved[2]. W. Kuo and M. J. Zuo [2] believe that while [[Space Complexity]] is of concern, it is often not as important as the [[Time Complexity]]. Big O notation ranks an algorithms efficiency, it does this with regard to "O" and "n" examples below. O refers to the order of the function and it's growth rate and n is the length of the array to be sorted [3].
 
 | Notation | Name | Example |
 |----------|------|---------|
@@ -24,6 +24,9 @@ Generally, the *efficiency* of an algorithm can be gauged by how long it takes t
 
 [2] W. Kuo and M. J. Zuo, [Optimal reliability modeling: principles and applications.](https://books.google.co.uk/books?hl=en&lr=&id=vdZ4Bm-LnHMC&oi=fnd&pg=PR5&dq=Optimal+reliability+modeling:+principles+and+applications&ots=dnumi_syk0&sig=R5z90TwE7ueO37jLOpkP9wCrtvA#v=onepage&q=Optimal%20reliability%20modeling%3A%20principles%20and%20applications&f=false) John Wiley & Sons, 2003 , p. 62.
 
-[3] http://bigocheatsheet.com/
+[3] https://medium.freecodecamp.org/all-you-need-to-know-about-big-o-notation-to-crack-your-next-coding-interview-9d575e7eec4
 
-[4] Brilliant - [Choosing a Sorting Algorithm](https://brilliant.org/wiki/sorting-algorithms/#choosing-a-sorting-algorithm), accessed on 9th Febuary 2019.
+[4] http://bigocheatsheet.com/
+
+[5] Brilliant - [Choosing a Sorting Algorithm](https://brilliant.org/wiki/sorting-algorithms/#choosing-a-sorting-algorithm), accessed on 9th Febuary 2019.
+
