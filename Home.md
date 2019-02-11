@@ -8,7 +8,6 @@ The first rule of optimisation is to do less work - Gareth Lewis
 * [[Back-Face Culling]]
 * [[Big O notation]]
 * [[Compression]]
-* [[Data structure use cases]]
 * [[Draw call batching]]
 * [[Dynamic Optimisation]]
 * [[Frustum Culling]]
