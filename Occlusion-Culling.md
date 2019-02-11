@@ -45,6 +45,7 @@ As this algorithm must examine every triangle in the input scene, z-buffering ca
 
 Consideration should also be given as to when z-testing or occlusion culling is performed. If this is one of the final steps of the pipeline, then other graphics processing, like shading or texture mapping, will have wasted computation time on invisible portions of the scene [6].
 
+Quake uses a novel rendering solution, changing the rendering of different viewpoints of different rooms to a clipping problem of potentially visable sets(other rooms) [13].
 
 
 [1] Gamasutra, [Occlusion culling algorithms](http://www.gamasutra.com/view/feature/131801/occlusion_culling_algorithms.php), accessed on 5th Febuary 2019.
@@ -70,3 +71,5 @@ Consideration should also be given as to when z-testing or occlusion culling is 
 [11]https://bazhenovc.github.io/blog/post/gpu-driven-occlusion-culling-slides-lif/
 
 [12]https://www.gamesindustry.biz/articles/2016-12-07-overview-on-popular-occlusion-culling-techniques
+
+[13] Excerpt: [Quake Postmortem - Optimizing Level Viewing](https://www.youtube.com/watch?v=1AUxDCHaw84), accessed 11th Febuary 2019.
