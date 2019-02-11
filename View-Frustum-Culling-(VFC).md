@@ -10,12 +10,17 @@ Frustum culling is the process of removing objects which are outside the cameras
 In this image, you can see that the green and yellow images are loaded, while the red images do not get loaded after being culled using viewing frustum techniques. [2] The red objects are not rendered due to more of the shape being outside the arc than in.
 The green sphere, although not visible to the camera, is still loaded in which results in unnecessary CPU memory being taken up. This can be rectified by using Frustum culling in conjunction with something like [Occlusion culling](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Occlusion-Culling) and [Back Face Culling](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Back-Face-Culling).
 
+## Methods of Frustum Culling
+
+### AABB & OBB methods
+
 Frustum Culling can be performed in several different ways but all methods require an approximation of the object in world space. That is to say, a sphere or cube can be used to approximate whether a shape is in the camera's frustum or not. There are different kinds of boxes: world axis aligned (AABB) and aligned according to the local object's axis (OBB) as well as spherical primitives [1][3].
 
 ![Frustum culling](http://www.wizards-laboratory.com/articles/bounding_primitives.png)
 
 As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1].
 
+### Streaming SIMD Extensions (SSE)
 Another Approach is SSE (Streaming SIMD Extensions) [5]. SSE includes in its architecture eight 128 bit registers and set of instructions to perform any operations on them. With this approach, 4 different objects are assessed at once, meaning that, theoretically this will give a 4x increase in performance, However, it appears that SSE actually gives a 3x increase [1]. As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1]. If we then split this task across multiple cores using multi-threading we can actually achieve up to roughly an 8x increase in performance [1].
 
 ### Origins of VFC
