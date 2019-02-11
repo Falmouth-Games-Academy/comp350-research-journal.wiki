@@ -10,7 +10,7 @@ The first rule of optimisation is to do less work - Gareth Lewis
 * [[Compression]]
 * [[Draw call batching]]
 * [[Dynamic Optimisation]]
-* [[Frustum Culling]]
+* [[View Frustum Culling (VFC)]]
 * [[Measuring Performance]]
 * [[Micro optimization]]
 * [[Mobile device optimisation]]
