@@ -11,17 +11,27 @@ Post-mortems are usually written a few months after the release of the game to g
 
 GamaSutra has a good number of heartfelt post mortem written by the developers themselves [2]. While the majority are honest and transparent, some can read proud and boastful. Despite this, it is possible to infer development or technical optimisation decisions that have been made. 
 
+### Everybody overscopes
+
 With many games striving to exceed the current hardware standards, visual prowess is a usual starting point. However, new and advanced technologies are often poorly documented and unoptimised. Sometimes with a long planned development cycle, the target hardware is not even a consumer standard yet. *Black & White* required 64MB of RAM at a time where 32MB was commonplace [12]. Developers can choose to wait for the standard to rise or more often will be forced to change their design. Deus Ex originally planned to build large, outdoor areas mimicking real sections of New York [3], but this was unfeasible given the then standard renderers available. Thief, chose to write a custom renderer, but suffered when the developer who wrote the renderer left the company [6]. Any further optimisations were extremely risky to carry out. Maintainability and reliability versus using cutting edge optimised software seems to be a prevalent choice for many developers.
 
+### Third party middleware
+
 However, using third party solutions can also be risky. Rainbow Six developers chose to license their rendering software and networking technology [13]. Only to find that the required interface code between the licensed Java and their own C++ code to be larger than the entire networking library! The renderer was also packaged as an unalterable black box, so they had to stop using both mid development. The synergy between all software aspects significantly speeds up development time. Conider that the tools used to create Diablo II did not operate within the game engine, so changes to lighting and animations had to suffer a full build in order to be viewed [5]. Deus Ex found that, although using Unreal Engine may have saved considerable engine development time, they did not understand the code as well as would have had they created it themselves [3]. Ultimately this led to them shipping the game with Direct3D performance issues. A tricky problem to fix without changing Unreal Engine itself.
+
+### Time to work faster
 
 Common across many post mortems is the theme of needing more time. Baldurs Gate II [7] sensibly invoked asset size restrictions on audio, animation, and characters per area. However, a realatively inexperienced development team of designers and artists would sometimes break these restrictions. leading to frantic optimisation late in development. Similarly, Myth: The Fallen Lords [8] struggled with large textures and animation files. These were cached to help memory usage, but again blame running out of time as to why they could not ultimately fix the problem. Interestingly, with small teams and indie ventures where a set release date is not a factor, the opposite may be true. Armadillo Run [11] blames premature optimisation for spoiling workflow at crucial stages, but ackowledges the need to write correct optimised code as a standard at the time.
 
 Regarding time constraints, sometimes the most sensible idea with solving a problem is to just drop the feature entirely. Similar to Deus Ex and their large outside areas [3], Myth developers chose to completely remove 3D particle effects that were found to slow the framerate [8], and Unreal Tournament dropped from 16 256*256 textures per player to 3 or 4 for memory consideration [14]. Optimisations should be seen as any measures taken to 'do less work', not specifically within code. Design choices such as System Shock 2 [4] choosing to reuse technology from Thief: The Dark Project [6], also include optimisation in terms of reusing assets. An understandable design choice if there are a limited number of designers [4]. Interestingly because of this, Thief and System Shock 2 (two very different games) used the same executable and simply chose a different object hierarchy and data set at run time.
 
+### Cutting edge vs usability
+
 Ultimately, with the new technology that games developers are required to use to stay current, documentation and tools can be sparse. Despite being established, System Shock 2 developers found that The Dark Engine lacked many tools needed for debugging and analysis [4]. Even the Unreal Engine veterans that developed Unreal Tournament chose to use a modular code structure for ease of use. With platform specific code in seperate libraries, and each subsystem connected through clearly defined interface [14]. Their requirement for ease of use and maintainability exceeding the value of a few frames that may have been achieved through optimising over an increased development time.
 
 The choice to be made as whether to license existing technology or develop the system themselves, is a careful balance between time constraints, and the potential for a more optimised sytem. System Shock 2 developers chose to alter their design to the technology rather than building tech to fit the design [4]. Ultimately, sharing an adaptable system with Thief was revealed to be advantageous as there grew a support network between the two development teams. The Dark Engine used chose an easier to use data driven approach involving an intuitive file structure and hierarchy that did not require recompilation when changing assets and encouraged off the shelf tools for constructing and viewing resources [6]. The developers were able to restrict the potential overscoping on run time expense that an open source engine may leave possible, by using custom built C++ psuedo scripts to limit access into the code [6]. It is worth noting that this was before Quake and Unreal Engine popularised this approach.
+
+### Tools help
 
 With larger games requiring larger teams, the potential for unoptimised systems increases. The Witcher 3 developers handled this in a particularly interesting way. By converting all level data that potentially needs to be optimised (such as LODs that need fixing) into a database, they use SQL commands to query for potential problems. An example of a real command that they use is:
 ```
@@ -37,7 +47,7 @@ This tool helped to find a chicken bucket with 1,500,000 triangles, and a shadow
 
 ![Exposed Chicken bucket = 1,500,000 triangles](https://lh3.googleusercontent.com/CWeuU0vVZP0-OX6tL95QWhAN-ptBoDUSi_VxDcbMZGA4BFqAYd3z-smhH9V0rpfMMDTfGQ=s152 "Exposed Chicken bucket = 1,500,000 triangles")
 
-
+### References
 
 [1] http://lvictorino.com/blog/write-post-mortems.html
 
