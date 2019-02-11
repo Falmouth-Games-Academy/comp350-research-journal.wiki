@@ -14,17 +14,17 @@ As you can see the FPS of the object in the second image is higher than the firs
 
 With most game engines backface culling is conducted by default. Both the Unreal and Unity game engines have backface culling enabled but provide options to turn it off. [8][9]  For unreal this comes in the form of a “Two Sided” Boolean. The image below shows why in some cases developers will want to disable backface culling, specifically in the case of semi-transparent objects. Having the backfaces visible in this case can make more sense but will decrease performance.
 
-![TwoSided](https://imgur.com/DFKrHpg "semi-transparent objects")
+![TwoSided](https://i.imgur.com/DFKrHpg.png "semi-transparent objects")
 
 Back face culling, used in conjunction with [Occlusion Culling](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Occlusion-Culling) and [[View Frustum Culling (VFC)]] can result in the most effective way to determine how many objects should be rendered on a screen. [7]
 
-[1]https://en.wikipedia.org/wiki/Back-face_culling
+[1] https://en.wikipedia.org/wiki/Back-face_culling
 
-[2]http://glasnost.itcarlow.ie/~powerk/GeneralGraphicsNotes/HSR/backfaceculling.html
+[2] http://glasnost.itcarlow.ie/~powerk/GeneralGraphicsNotes/HSR/backfaceculling.html
 
-[3]https://www.gamasutra.com/view/feature/3366/a_compact_method_for_backface_.php?print=1
+[3] https://www.gamasutra.com/view/feature/3366/a_compact_method_for_backface_.php?print=1
 
-[4]https://engineering.riotgames.com/news/profiling-measurement-and-analysis  
+[4] https://engineering.riotgames.com/news/profiling-measurement-and-analysis  
 
 [5] Blinn, James F. ["Backface culling snags (rendering algorithm)."](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=252595) *IEEE Computer Graphics and Applications* 13.6 (1993): 94-97.
 
