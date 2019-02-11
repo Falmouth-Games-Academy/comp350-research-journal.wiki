@@ -11,7 +11,8 @@ Frustum Culling can be performed in several different ways but all methods requi
 
 As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1].
 
-Another Approach is SSE (Streaming SIMD Extensions). SSE includes in its architecture eight 128 bit registers and set of instructions to perform any operations on them. With this approach, 4 different objects are assessed at once, meaning that, theoretically this will give a 4x increase in performance, However, it appears that SSE actually gives a 3x increase [1].
+Another Approach is SSE (Streaming SIMD Extensions). SSE includes in its architecture eight 128 bit registers and set of instructions to perform any operations on them. With this approach, 4 different objects are assessed at once, meaning that, theoretically this will give a 4x increase in performance, However, it appears that SSE actually gives a 3x increase [1].As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1]. If we then split this task across multiple cores using multithreading we can actually achieve up to roughly an 8x increase in performance [1].
+
 
 
 [1] https://www.gamedev.net/articles/programming/general-and-gameplay-programming/frustum-culling-r4613/
