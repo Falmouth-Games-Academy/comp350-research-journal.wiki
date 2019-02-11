@@ -16,5 +16,6 @@ Another Approach is SSE (Streaming SIMD Extensions). SSE includes in its archite
 
 
 [1] https://www.gamedev.net/articles/programming/general-and-gameplay-programming/frustum-culling-r4613/
+
 [2] http://www.lighthouse3d.com/tutorials/view-frustum-culling/
 
