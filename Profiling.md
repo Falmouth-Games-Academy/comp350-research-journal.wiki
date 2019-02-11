@@ -37,6 +37,12 @@ The CPU profiler is incredibly useful for designers and artists as well as progr
 
 It is also possible to use the visual studio profiler with Unreal Engine 4. To do this, you need to open your projects visual studio solution and run the editor through there. Doing it this way will also allow you to profile the editor itself. This does also mean your profiler data will include any of the editors function calls as well, making it hard to view game specific data. To profile just your game: change your solution configuration to the debugGame solution, profiling this should give you an accurate profile of your game.
 
+## Bottlenecks
+In computing a bottleneck occurs when the performance of software is limited by a specific component. This often happens when the software relies too heavily on said component. 
+For example, an application could be memory intensive while barely using the CPU. To balance this the program can be changed so that more calculations are done on the fly rather than collecting the data from memory.
+Potential bottlenecks can be located using profiling techniques.
+
+
 ## References 
 [1] https://en.wikipedia.org/wiki/Profiling_(computer_programming)
 
