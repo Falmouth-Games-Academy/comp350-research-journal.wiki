@@ -4,7 +4,7 @@ Object pooling is a design pattern which aims to reduce the expense caused by th
 
 The pooling design pattern is often used as a way to combat the poor performance that can occur from rapid memory allocation and deallocation[2]. Allocating all of the objects before gameplay starts and removing them when all of the gameplay is over removes the potential for lag spikes caused by memory allocation/deallocation. 
 
-Retrieving objects from persistent storage is a time consuming process that can dramatically reduce system performance. It can often be better to keep a copy of all persistent objects in memory. But in systems which have large numbers of persistent objects, this scenario may exceed the memory limitation. Hence, the primary goal of object pooling is to improve the performance by keeping a limited number of objects with more access probabilities in memory [5].
+Retrieving objects from persistent storage is a time-consuming process that can dramatically reduce system performance. It can often be better to keep a copy of all persistent objects in memory. But in systems which have large numbers of persistent objects, this scenario may exceed the memory limitation. Hence, the primary goal of object pooling is to improve the performance by keeping a limited number of objects with more access probabilities in memory [5]. With this in mind, regularly [[Profiling]] your program to check the amount of memory used does not exceed memory requirements. [[Profiling]] will also help to identify when deciding if Object pooling is valid with the CPU/Memory tradeoff. This should especially be of consideration when dealing with [[Mobile device optimisation]] as RAM is limited.
 
 
 # Unity Object Pooling
