@@ -9,6 +9,8 @@ Frustum Culling can be peformed in several different ways but all methods requir
 
 ![Frustum culling](http://www.wizards-laboratory.com/articles/bounding_primitives.png)
 
+As you can see
+
 
 [1] https://www.gamedev.net/articles/programming/general-and-gameplay-programming/frustum-culling-r4613/
 [2] http://www.lighthouse3d.com/tutorials/view-frustum-culling/
