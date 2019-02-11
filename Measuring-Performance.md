@@ -2,14 +2,13 @@
 Frames Per Second (FPS) is very often used to measure the performance of a game. While FPS is a good indicator of performance, it is inconsistent when making comparisons. A much more accurate way of measuring overall performance is milliseconds(ms) per frame. For example, if a game is running at 60fps (16.666ms per frame), and after some optimisation, it is now running at 80fps (12.5ms per frame), that is a mere 4.166ms per frame improvement. On the other hand, if a game is running at 20fps (50ms per frame), and is now running at 40fps (25ms per frame), that is a 25ms per frame boost! [1]. Unfortunately, out of the box games rarely provide a settings option to measure the time taken to complete a frame. FPS counters, on the other hand, are found in most modern games. Profilers can be used to measure both the FPS and the ms per frame, see [[Profiling]] for more details.
 
 ## Performance of Algorithms
-To measure the performance of an algorithm the amount of time it takes to complete from start to finish ([[Time Complexity]]) is often used[2]. This will show how fast the algorithm is and can be compared to other algorithms that achieve the same outcome. The less time taken the better the performance of the algorithm.
+To measure the performance of an algorithm the amount of time it takes to complete from start to finish ([[Time Complexity]]) is often used[2]. This will show how fast the algorithm is and can be compared to other algorithms that achieve the same outcome. The less time the algorithm has taken, the better.
 
-[[Space Complexity]] can also be used to measure the performance of an algorithm[2]. The less the memory that an algorithm 
-uses the better it's performance. 
+[[Space Complexity]] can also be used to measure the performance of an algorithm[2]. The less the memory that an algorithm uses the better it's performance. 
 
-Time Complexity is often more valued than Space Complexity. Daniel R.Page[3] suggests that this is because we can re-use memory, however we cannot re-use time. However Dhavel Dave[4] argues that it often depends on the goals and the data the system/algorithm has to handle.
+Time Complexity is often more valued than Space Complexity. Daniel R.Page[3] suggests that this is because we can re-use memory, however, we cannot re-use time. Dhavel Dave[4] offers a different opinion, he argues that it depends on the goals and the data the system/algorithm has to handle.
 
-Both of these ways of measuring performance use [[Big O notation]] to denote how efficient an algorithm is.
+Both of [[Time Complexity]] and [[Space Complexity]] are ways of measuring performance and both use [[Big O notation]] to denote how efficient the algorithm is when the input scale.
 
 ## When to measure?
 
