@@ -41,10 +41,10 @@ Frustum culling's importance has grown in recent years as large open world games
 
 [5] https://www.intel.co.uk/content/www/uk/en/support/articles/000005779/processors.html
 
-[6] Sunar, M.S., Zin, A.M. and Sembok, T.M., 2008. Improved View Frustum Culling Technique for Real-Time Virtual Heritage Application. IJVR, 7(3), pp.43-48.
+[6] Sunar, Mohd Shahrizal, Abdullah Mohd Zin, and Tengku MT Sembok. ["Improved View Frustum Culling Technique for Real-Time Virtual Heritage Application."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.145.691&rep=rep1&type=pdf) IJVR 7.3 (2008): 43-48.
 
-[7] Assarsson, U. and Moller, T., 2000. Optimized view frustum culling algorithms for bounding boxes. Journal of graphics tools, 5(1), pp.9-22.
+[7] Assarsson, Ulf, and Tomas Moller. ["Optimized view frustum culling algorithms for bounding boxes."](https://www.researchgate.net/profile/Ulf_Assarsson/publication/2614905_Optimized_View_Frustum_Culling_Algorithms_for_AABBs_and_OBBs/links/55f6cf0908aec948c462f514/Optimized-View-Frustum-Culling-Algorithms-for-AABBs-and-OBBs.pdf) *Journal of graphics tools* 5.1 (2000): 9-22.
 
-[8] Mel Slater and Yiorgos Chrysanthou. View Volume Culling Using a Probabilistic Caching Scheme. In Proceedings of the ACM Symposium on Virtual Reality Software and Technology, pages 71-78, 1997.
+[8] Slater, Mel, and Yiorgos Chrysanthou. ["View volume culling using a probabilistic caching scheme."](http://www.academia.edu/download/46463900/View_Volume_Culling_Using_a_Probabilisti20160614-8954-y1btyl.pdf) *Proceedings of the ACM symposium on Virtual reality software and technology*. ACM, 1997.
 
 
