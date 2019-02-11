@@ -47,7 +47,7 @@ transparent textures
 Per device settings
 
 ## Battery Considerations
-Due to mobile devices operating off of batteries, considerations must also be made for this as excessive use of operations or running very taxing applications can have an adverse effect on battery life, so this must be also be taken into consideration when creating programs. Applications have been created that make use of voltage sensors and existing knowledge of how the batteries discharge have been created so that individual components such as the CPU and GPU can be adjusted accordingly.   
+Due to mobile devices operating off of batteries, considerations must also be made for this as excessive use of operations or running very taxing applications can have an adverse effect on battery life, so this must be also be taken into consideration when creating programs. Applications have been created that make use of voltage sensors and existing knowledge of how the batteries discharge have been created so that individual components such as the CPU and GPU can be adjusted accordingly[5].   
 
 
 [1]https://www.quora.com/Are-smartphone-processors-finally-comparable-to-PC-processors-in-terms-of-performance
