@@ -35,7 +35,7 @@ The GPU profiler is useful for artists optimisation. Typing ProfileGPU into the 
 
 The CPU profiler is incredibly useful for designers and artists as well as programmers. The CPU profiler checks for draw calls created by 3D objects, this is what designers and artists should keep an eye on. Whereas programmers can concentrate on the game stats such as Blueprint time and tick time[6].
 
-It is also possible to use the visual studio profiler with Unreal Engine 4. To do this, you need to open your projects visual studio solution and run the editor through there. Doing it this way will also allow you to profile the editor itself. This does also mean your profiler data will include any of the editors function calls as well, making it hard to view game specific data. If you would like to profile just your game, in visual studios change your solution configuration to the debugGame solution, profiling this should give you an accurate profile of your game.
+It is also possible to use the visual studio profiler with Unreal Engine 4. To do this, you need to open your projects visual studio solution and run the editor through there. Doing it this way will also allow you to profile the editor itself. This does also mean your profiler data will include any of the editors function calls as well, making it hard to view game specific data. To profile just your game: change your solution configuration to the debugGame solution, profiling this should give you an accurate profile of your game.
 
 ## References 
 [1] https://en.wikipedia.org/wiki/Profiling_(computer_programming)
