@@ -45,7 +45,7 @@ When optimising and debugging the developers can get vertex counts and bounding 
 
 This tool helped to find a chicken bucket with 1,500,000 triangles, and a shadow casting light that was 4,000 metres in diameter!
 
-![Exposed Chicken bucket = 1,500,000 triangles](https://lh3.googleusercontent.com/CWeuU0vVZP0-OX6tL95QWhAN-ptBoDUSi_VxDcbMZGA4BFqAYd3z-smhH9V0rpfMMDTfGQ=s152 "Exposed Chicken bucket = 1,500,000 triangles")
+![Exposed Chicken bucket = 1,500,000 triangles](https://i.gyazo.com/c327990d393803836f04d602d4e3f6c1.png "Exposed Chicken bucket = 1,500,000 triangles")
 
 ### References
 
