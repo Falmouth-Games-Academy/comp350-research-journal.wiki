@@ -1,3 +1,8 @@
+### What is a frustrum?
+
+A frustum consists of six planes, where two are parallel to each other. For orthogonal viewing the frustum is a box, and in the case of perspective viewing, the frustum is a truncated pyramid [7].
+![Frustum](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/1200px-ViewFrustum.svg.png)
+
 Frustum culling is the process of removing objects which are outside the cameras viewing arc, this reduces the number of polygons and objects present in a scene; speeding up load times and minimising CPU traffic [1]
 
 ![Frustum culling](http://www.lighthouse3d.com/wp-content/uploads/2011/04/culling.gif)
@@ -14,8 +19,10 @@ As you can see the OBB bounding box is a much better approximation of the shape 
 Another Approach is SSE (Streaming SIMD Extensions) [5]. SSE includes in its architecture eight 128 bit registers and set of instructions to perform any operations on them. With this approach, 4 different objects are assessed at once, meaning that, theoretically this will give a 4x increase in performance, However, it appears that SSE actually gives a 3x increase [1].As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1]. If we then split this task across multiple cores using multithreading we can actually achieve up to roughly an 8x increase in performance [1].
 
 ### Origins of VFC
+Study and research into User view and culling has been going on since the beginning of computer graphics and video games, it has been argued that the first development of an optimized VFC method was in 1976 by J. H. Clark [6]. It came around as requirements for games were increasing while the hardware at the time could not support it.
 
-### Why is Frustum Culling important?
+
+### Why is VFC important?
 Frustum culling's importance has grown in recent years as large open world games have grown in prominence. This is because more assets are required to create these bigger worlds, which can often massively decrease the performance of the game. The best way to avoid the massive rendering overheads of the larger worlds is to simply avoid rendering anything outside of the player's view. However, it should be noted that things that are concealed from the player, but that are still in the frustum will still be rendered [4]. 
 
 
@@ -28,4 +35,8 @@ Frustum culling's importance has grown in recent years as large open world games
 [4] https://www.oreilly.com/library/view/unity-ios-essentials/9781849691826/ch02s04.html
 
 [5] https://www.intel.co.uk/content/www/uk/en/support/articles/000005779/processors.html
+
+[6] Sunar, M.S., Zin, A.M. and Sembok, T.M., 2008. Improved View Frustum Culling Technique for Real-Time Virtual Heritage Application. IJVR, 7(3), pp.43-48.
+
+[7] Assarsson, U. and Moller, T., 2000. Optimized view frustum culling algorithms for bounding boxes. Journal of graphics tools, 5(1), pp.9-22.
 
