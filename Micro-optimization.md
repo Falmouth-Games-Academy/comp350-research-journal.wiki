@@ -21,7 +21,7 @@ However, in applications where small sections of code can be run hundreds of tho
 
 Micro-optimisations can also help compensate for floating point number evaluation shortfalls. In particular, by decomposing the operations into their constituent integer micro-operations, eliminating redundant shift operations, blocking together common computations, and scheduling the entire operation for better hardware utilization [3].
 
-However, the advantages of such incidental optimisations must always be balanced against the time taken to implement them [4].
+In all cases of micro-optimisation the advantages of such incidental improvements must be balanced against the cost and time taken to implement them [4].
 
 
 ## References
