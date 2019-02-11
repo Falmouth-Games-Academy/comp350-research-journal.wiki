@@ -16,8 +16,8 @@ Figure 1
 
 
 [1] D. Huizinga and A. Kolawa, Automated defect prevention: best practices in software management. John Wiley & Sons, 2007, pp.75.  
-[2]http://realsearchgroup.org/SEMaterials/tutorials/eclemma/  
-[3]https://stackoverflow.com/questions/90002/what-is-a-reasonable-code-coverage-for-unit-tests-and-why (User Gishu)  
-[4]https://www.guru99.com/unit-testing-guide.html#2
-[5] T. Xie, K. Taneja, S. Kale, and D. Marinov, “Towards a framework for differential unit testing of object-oriented programs,” in Automation of Software Test, 2007. AST’07. Second International Workshop on. IEEE, 2007, pp. 5–5.  
-[6]https://www.quora.com/What-are-the-disadvantages-of-unit-testing
+[2] http://realsearchgroup.org/SEMaterials/tutorials/eclemma/  
+[3] https://stackoverflow.com/questions/90002/what-is-a-reasonable-code-coverage-for-unit-tests-and-why (User Gishu)  
+[4] https://www.guru99.com/unit-testing-guide.html#2  
+[5] Xie, Tao, et al. ["Towards a framework for differential unit testing of object-oriented programs."](https://www.researchgate.net/profile/Tao_Xie13/publication/4272478_Towards_a_Framework_for_Differential_Unit_Testing_of_Object-Oriented_Programs/links/547c6fe50cf293e2da2dd6ab.pdf) *Automation of Software Test, 2007. AST'07. Second International Workshop on*. IEEE, 2007.  
+[6] https://www.quora.com/What-are-the-disadvantages-of-unit-testing
