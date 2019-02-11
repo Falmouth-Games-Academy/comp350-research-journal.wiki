@@ -12,7 +12,7 @@ This is the same graphical object after Back Face Culling.
 
 As you can see the FPS of the object in the second image is higher than the first, illustrating the efficacy of Back Face Culling. The above example uses FPS to measure the performance of the demo, Tony Albrecht [4] recommends using ms per frame instead, read more at [[Measuring Performance]]. 
 
-Back face culling, used in conjunction with [Occlusion Culling](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Occlusion-Culling) and Frustum culling can result in the most effective way to determine how many objects should be rendered on a screen. [7]
+Back face culling, used in conjunction with [Occlusion Culling](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Occlusion-Culling) and [[View Frustum Culling (VFC)]] can result in the most effective way to determine how many objects should be rendered on a screen. [7]
 
 [1]https://en.wikipedia.org/wiki/Back-face_culling
 [2]http://glasnost.itcarlow.ie/~powerk/GeneralGraphicsNotes/HSR/backfaceculling.html
