@@ -1,6 +1,6 @@
 ### What is a frustrum?
 
-A frustum consists of six planes, where two are parallel to each other. For orthogonal viewing the frustum is a box, and in the case of perspective viewing, as seen below, the frustum is a truncated pyramid [7].
+A frustum consists of six planes, where two are parallel to each other. For orthogonal viewing, the frustum is a box and in the case of perspective viewing, as seen below, the frustum is a truncated pyramid [7].
 ![Frustum](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/1200px-ViewFrustum.svg.png)
 
 Frustum culling is the process of removing objects which are outside the cameras viewing arc, this reduces the number of polygons and objects present in a scene; speeding up load times and minimising CPU traffic [1]
@@ -16,7 +16,7 @@ Frustum Culling can be performed in several different ways but all methods requi
 
 As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1].
 
-Another Approach is SSE (Streaming SIMD Extensions) [5]. SSE includes in its architecture eight 128 bit registers and set of instructions to perform any operations on them. With this approach, 4 different objects are assessed at once, meaning that, theoretically this will give a 4x increase in performance, However, it appears that SSE actually gives a 3x increase [1].As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1]. If we then split this task across multiple cores using multi-threading we can actually achieve up to roughly an 8x increase in performance [1].
+Another Approach is SSE (Streaming SIMD Extensions) [5]. SSE includes in its architecture eight 128 bit registers and set of instructions to perform any operations on them. With this approach, 4 different objects are assessed at once, meaning that, theoretically this will give a 4x increase in performance, However, it appears that SSE actually gives a 3x increase [1]. As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [1]. If we then split this task across multiple cores using multi-threading we can actually achieve up to roughly an 8x increase in performance [1].
 
 ### Origins of VFC
 Study and research into User view and culling has been going on since the beginning of computer graphics and video games, it has been argued that the first development of an optimized VFC method was in 1976 by J. H. Clark [6] using a scene hierarchy. Mel Slater and Yiorgos Chrysanthou [8] have developed a VFC probabilistic caching scheme which is significantly faster but in some cases produces unacceptable errors.
