@@ -1,6 +1,6 @@
 ### What is a frustrum?
 
-A frustum consists of six planes, where two are parallel to each other. For orthogonal viewing the frustum is a box, and in the case of perspective viewing, the frustum is a truncated pyramid [7].
+A frustum consists of six planes, where two are parallel to each other. For orthogonal viewing the frustum is a box, and in the case of perspective viewing, as seen below, the frustum is a truncated pyramid [7].
 ![Frustum](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/1200px-ViewFrustum.svg.png)
 
 Frustum culling is the process of removing objects which are outside the cameras viewing arc, this reduces the number of polygons and objects present in a scene; speeding up load times and minimising CPU traffic [1]
