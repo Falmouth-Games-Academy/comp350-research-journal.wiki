@@ -8,7 +8,7 @@ Mobile devices can reach performance bottlenecks due to memory, computational po
 
 Any software designed for use by a mobile device should be wary of dynamic memory allocation. This includes particle effects, and asset instantiation. [[Object pooling]] should be used to create any required memory areas at the start of the program.
 
-## rendering
+## Rendering
 
 ### UE4 tri count
 
