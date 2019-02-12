@@ -11,7 +11,7 @@ Smells can occur throughout all of source code both in and out of classes. They 
 
 * Comments - Maybe not explaining the "what" and maybe the "why" instead, maybe the code can be refactored so they aren't even needed.
 
-* Duplicated Code - Duplicated code should just never be used, ever.
+* Duplicated Code - Duplicated code should ideally be kept to a minimum. Duplication typically occurs when multiple programmers are working on different parts of the same program [[7]](https://refactoring.guru/smells/duplicate-code ). This can lead to similar looking code and as a result waste time and resources, even more so in bigger projects. Another example of duplication is when parts of the code look different but perform the same job, e.g. different variable names and addition/removal of code. 
 
 * Dead Code - if it isn't being used, it doesn't need to be there!
 
