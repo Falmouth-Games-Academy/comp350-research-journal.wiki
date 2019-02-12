@@ -1,5 +1,5 @@
 # Definition
-Unit testing is a method by which individual sets of source code are programmed to perform within a controlled environment. The environment is set up so that bugs are easily reproducible and performance changes cannot be attributed to external factors. The aim of these tests is to determine whether the source code sets are fit for use [[1]](https://www.researchgate.net/publication/4377732_Automated_Defect_Prevention_Best_Practices_in_Software_Management). There are two main unit testing approaches Automated and Manual [[4]](https://www.guru99.com/unit-testing-guide.html#2). 
+Unit testing is a method by which individual sets of source code are programmed to perform within a controlled environment. The environment is set up so that bugs are easily reproducible and performance changes cannot be attributed to external factors. The aim of these tests is to determine whether the source code sets are fit for use [[1]](https://www.researchgate.net/publication/4377732_Automated_Defect_Prevention_Best_Practices_in_Software_Management). There are two main unit testing approaches Automated and Manual [[4]](https://www.guru99.com/unit-testing-guide.html#2). Unit testing isn't that useful in games according to [[7]](https://grumpygamer.com/unit_testing_games) who claims that most of the bugs from his his experience come from game logic being wrong and says that doing unit tests is hard to test this because failure states are hard to identify this way.
 
 When implementing Unit tests for a program, a common metric to use is code coverage (sometimes referred to as test coverage); code coverage is usually measured as a percentage. As the code coverage rises, you can assume the chances of bugs in a system to reduce [[2]](http://realsearchgroup.org/SEMaterials/tutorials/eclemma/). However, it is often emphasised that high code coverage does not always mean good quality testing [[3]](https://stackoverflow.com/questions/90002/what-is-a-reasonable-code-coverage-for-unit-tests-and-why (User Gishu)).
 
@@ -23,3 +23,5 @@ Figure 1
 [5] Xie, Tao, et al. ["Towards a framework for differential unit testing of object-oriented programs."](https://www.researchgate.net/profile/Tao_Xie13/publication/4272478_Towards_a_Framework_for_Differential_Unit_Testing_of_Object-Oriented_Programs/links/547c6fe50cf293e2da2dd6ab.pdf) *Automation of Software Test, 2007. AST'07. Second International Workshop on*. IEEE, 2007.  
 
 [6] https://www.quora.com/What-are-the-disadvantages-of-unit-testing
+
+[7] https://grumpygamer.com/unit_testing_games
