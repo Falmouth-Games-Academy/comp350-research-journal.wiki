@@ -9,7 +9,7 @@ Locating code smells provide a good indication on if and where the refactoring o
 ## Occurrences 
 Smells can occur throughout all of source code both in and out of classes. They stem from poorly written comments to classes that have grown too large [[3]](https://blog.codinghorror.com/code-smells/). A small selection of coding smells is as follows: [[4]](https://sourcemaking.com/refactoring/smells)
 
-* Comments - Maybe not explaining the "what" and maybe the "why" instead, maybe the code can be refactored so they aren't even needed.
+* Comments - Maybe not explaining the "what" and maybe the "why" instead, maybe the code can be refactored so they aren't even needed. What is obvious to one programmer may not be as clear to another. 
 
 * Duplicated Code - Duplicated code should ideally be kept to a minimum. Duplication typically occurs when multiple programmers are working on different parts of the same program [[7]](https://refactoring.guru/smells/duplicate-code ). This can lead to similar looking code and as a result waste time and resources, even more so in bigger projects. Another example of duplication is when parts of the code look different but perform the same job, e.g. different variable names and addition/removal of code. 
 
