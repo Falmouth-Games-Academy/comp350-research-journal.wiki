@@ -48,3 +48,4 @@ All the smells in this group contribute to excessive coupling between classes or
 [2] CodeSmell https://martinfowler.com/bliki/CodeSmell.html     
 [3] Code Smells https://sourcemaking.com/refactoring/smells     
 [4] https://blog.codinghorror.com/code-smells/
+[5] https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Code-Smell
