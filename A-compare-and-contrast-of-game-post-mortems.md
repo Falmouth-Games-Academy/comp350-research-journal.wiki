@@ -49,6 +49,10 @@ Developers used this tool to find a chicken bucket with 1,500,000 triangles and 
 
 Another good example of good tools aiding development was The Chinese Room's Amnesia: A Machine for Pigs [[15]](http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php). During the development of this game the  HPL2 engine [[16]](https://wiki.frictionalgames.com/hpl2/start) was easily modifiable by TCR's programmer to create plugins and change the engine to help the team work to their full potential[[15]](http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php). 
 
+### Communication is Key
+
+One of the primary successes for The Chinese Room's Amnesia: A Machine for Pigs was the solid inter team communication. The core development team's ability to work well together with minimal man-management required was one of the most obvious successes of the development, and without doubt influenced the quality and cohesiveness of the final product. Multiple members of the team had previously worked together on past projects such as the Half-Life 2 mod Off Limits, which meant there was an established rapport between them. It was then very simple for the more junior staff to find their own suitable fit within the team[[15]](http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php).
+
 ### References
 
 [1] http://lvictorino.com/blog/write-post-mortems.html
