@@ -8,6 +8,9 @@ Occlusion culling requires two steps. First, for a given viewpoint, we must sele
 
 ![Differences between Frustum Culling and Occlusion Culling](https://66.media.tumblr.com/2ed58f4e212197f03ab9f107252ecbf4/tumblr_inline_oqh1i08n6s1tm46jo_500.gif) 
 
+## Differences between Occlusion Culling and Frustum Culling
+Occlusion culling is different from Frustum culling, Frustum culling only disables the renders for objects that are outside the cameras viewing area but does not disable anything hidden from view by overdraw. Whereas Occlusion culling disables the rendering of when they are not currently seen by the camera because they are obscured (occluded) by other objects. Because of their differences they can be used in conjunction with each other, so in Unity when you use Occlusion culling you will still benefit from Frustum Culling. [[4]] Unity, [Occlusion Culling](https://docs.unity3d.com/Manual/OcclusionCulling.html)
+
 Also see [[Back Face Culling]] & [[View Frustum Culling (VFC)]].
 
 ## Different ways to use occlusion culling 
