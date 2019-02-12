@@ -47,6 +47,8 @@ Developers used this tool to find a chicken bucket with 1,500,000 triangles and 
 
 ![Exposed Chicken bucket = 1,500,000 triangles](https://i.gyazo.com/c327990d393803836f04d602d4e3f6c1.png "Exposed Chicken bucket = 1,500,000 triangles")
 
+Another good example of good tools aiding development was The Chinese Room's Amnesia: A Machine for Pigs [15](http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php). During the development of this game the  HPL2 engine
+
 ### References
 
 [1] http://lvictorino.com/blog/write-post-mortems.html
@@ -76,5 +78,7 @@ Developers used this tool to find a chicken bucket with 1,500,000 triangles and 
 [14] Gamasutra, [Postmortem: Epic Games' Unreal Tournament](http://www.gamasutra.com/view/feature/131569/postmortem_epic_games_unreal_.php), accessed 11th February 2019.
 
 [15] Gamasutra, [Postmortem: The Chinese Room's Amnesia: A Machine for Pigs](http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php), accessed 12th February 2019
+
+[16] [HLP2 Engine Documentation](https://wiki.frictionalgames.com/hpl2/start)
 
 * [[Home]]
