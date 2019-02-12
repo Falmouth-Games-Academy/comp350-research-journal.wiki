@@ -1,8 +1,9 @@
 # Identifying Code Smells
 ## What is Code Smell?
-Code Smell is described by Martin Fowler as a surface indication that usually corresponds to a deeper problem in the system. The term was first coined by Kent Beck in Martin Fowlers book "Refactoring: improving the design of existing code" [[1]](https://www.amazon.co.uk/Refactoring-Improving-Design-Existing-Technology/dp/0201485672) [[2]](https://martinfowler.com/bliki/CodeSmell.html). Code smells are usually not bugs and do not prevent the program from running instead they indicate a weakness that might slow down development or increase failures in the future.
+Code Smell is described by Martin Fowler as a surface indication that usually corresponds to a deeper problem in the system. The term was first coined by Kent Beck in Martin Fowler's book "Refactoring: improving the design of existing code" [[1]](https://www.amazon.co.uk/Refactoring-Improving-Design-Existing-Technology/dp/0201485672) [[2]](https://martinfowler.com/bliki/CodeSmell.html). 
 
-This why it is extremely important to identify code smells early in your projects and fix them because the bigger your project is going to get the more work you will have to do in the future. Fixing code smells is about optimising your development. The more code smells your code contains the more time will be wasted working around these structural issues.
+## Why are they important to identify?
+Code smells are usually not bugs and do not prevent the program from running. Instead, they indicate a weakness that might slow down development or increase failures in the future. This why it is extremely important to identify code smells early in your projects and fix them because the bigger your project is going to get, the more work you will have to do in the future. Fixing code smells is about optimising your development. The more code smells your code contains, the more time will be wasted working around these structural issues.
 
 ## Types of Code Smells [[3]](https://sourcemaking.com/refactoring/smells)
 See [Refactoring](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Refactoring) for solutions to some of these problems with your code.
