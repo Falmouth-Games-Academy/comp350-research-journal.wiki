@@ -8,6 +8,9 @@ Corrective testing is used when there are no new changes made to the product, th
 ### Retest all
 The retest-all technique is time-consuming because it requires reusing all tests which result in the execution of avoidable cases. This method should only be used if a lot of the code is changed, it is very inefficient if only a small part of the code has been changed as it involves testing all aspects of an application. [4]
 
+### Selective
+Selective testing is used to analyze the impact of new code added to the existing code of the software. 
+This technique reduces the retesting and effort cost by utilising a subset of the current experiments. For example, a test unit will be re-run if there is a change implemented into the program entities such as functions and variables. [3]
 
 Regression test selection
 
