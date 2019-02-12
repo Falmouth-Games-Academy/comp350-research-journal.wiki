@@ -1,21 +1,18 @@
 # Definition
-Unit testing is a method by which individual sets of source code are programmed to perform within a controlled environment. The environment is set up so that bugs are easily reproducible and performance changes cannot be attributed to external factors. The aim of these tests is to determine whether the source code sets are fit for use[1]. There are two main unit testing approaches Automated and Manual[4]. 
+Unit testing is a method by which individual sets of source code are programmed to perform within a controlled environment. The environment is set up so that bugs are easily reproducible and performance changes cannot be attributed to external factors. The aim of these tests is to determine whether the source code sets are fit for use [[1]](https://www.researchgate.net/publication/4377732_Automated_Defect_Prevention_Best_Practices_in_Software_Management). There are two main unit testing approaches Automated and Manual [[4]](https://www.guru99.com/unit-testing-guide.html#2). 
 
-When implementing Unit tests for a program a common metric to use is code coverage (sometimes referred to as test coverage), code coverage is usually measured as a percentage. As the code coverage rises you can assume the chances of bugs in a system to reduce [2] however, it is often emphasised that high code coverage does not always mean good quality testing [3].
+When implementing Unit tests for a program a common metric to use is code coverage (sometimes referred to as test coverage), code coverage is usually measured as a percentage. As the code coverage rises you can assume the chances of bugs in a system to reduce [[2]](http://realsearchgroup.org/SEMaterials/tutorials/eclemma/) however, it is often emphasised that high code coverage does not always mean good quality testing [[3]](https://stackoverflow.com/questions/90002/what-is-a-reasonable-code-coverage-for-unit-tests-and-why (User Gishu)).
 
-A common problem with unit testing many sources like to list is that of integration[4]. To be more specific they claim that Unit testing will not report any errors that may occur from the integration of two modules[4]. T .Xie et al [5] 
-use the term 'differential' unit testing which refers to unit tests that can include one or more classes, this style of testing could be used to solve the problem highlighted in [4]. Shubham Nigam [6] provides an image of the test cycle of a piece of software see figure 1. In Figure 1, integration testing and unit testing are two separate stages, which would suggest the proposed method by  T .Xie et al [5] is actually the combining of two existing methods. 
+A common problem with unit testing many sources like to list is that of integration [[4]](https://www.guru99.com/unit-testing-guide.html#2). To be more specific, they claim that Unit testing will not report any errors that may occur from the integration of two modules [[4]](https://www.guru99.com/unit-testing-guide.html#2). T .Xie et al [[5]](https://www.researchgate.net/profile/Tao_Xie13/publication/4272478_Towards_a_Framework_for_Differential_Unit_Testing_of_Object-Oriented_Programs/links/547c6fe50cf293e2da2dd6ab.pdf) 
+use the term 'differential' unit testing, which refers to unit tests that can include one or more classes. This style of testing could be used to solve the problem highlighted in [[4]](https://www.guru99.com/unit-testing-guide.html#2). Shubham Nigam [[6]](https://www.quora.com/What-are-the-disadvantages-of-unit-testing) provides an image of the test cycle of a piece of software see figure 1. In Figure 1, integration testing and unit testing are two separate stages, which would suggest the proposed method by  T .Xie et al [[5]](https://www.researchgate.net/profile/Tao_Xie13/publication/4272478_Towards_a_Framework_for_Differential_Unit_Testing_of_Object-Oriented_Programs/links/547c6fe50cf293e2da2dd6ab.pdf) is actually the combining of two existing methods. 
 
 ![Figure 1](https://qph.fs.quoracdn.net/main-qimg-7df3438d1a84af7874ddcab5e6cc3e77 "Figure 1")
 
 Figure 1
 
-# Resources
+## Resources
 
-
-
-
-[1] D. Huizinga and A. Kolawa, Automated defect prevention: best practices in software management. John Wiley & Sons, 2007, pp.75.  
+[1] D. Huizinga and A. Kolawa, [Automated defect prevention: best practices in software management](https://www.researchgate.net/publication/4377732_Automated_Defect_Prevention_Best_Practices_in_Software_Management). John Wiley & Sons, 2007, pp.75.  
 
 [2] http://realsearchgroup.org/SEMaterials/tutorials/eclemma/  
 
