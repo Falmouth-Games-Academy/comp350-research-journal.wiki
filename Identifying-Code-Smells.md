@@ -10,7 +10,7 @@ See [Refactoring](https://github.com/Falmouth-Games-Academy/comp350-research-jou
 
 ### Bloaters
 Any code, methods, and classes that have increased in size to the point of being hard to work with.
-* Long Method ()
+* Long Method
 * Large Class
 * Primitive Obsession
 * Long Parameter List
