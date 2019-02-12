@@ -14,4 +14,5 @@ Code Smells are not usually bugs, however they do indicate weakness in the desig
 
 ### References
 [1]https://en.wikipedia.org/wiki/Code_smell
+
 [2]https://sourcemaking.com/refactoring/smells
