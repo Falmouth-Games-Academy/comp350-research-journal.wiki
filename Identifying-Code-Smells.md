@@ -10,10 +10,10 @@ See [Refactoring](https://github.com/Falmouth-Games-Academy/comp350-research-jou
 
 ### Bloaters
 Any code, methods, and classes that have increased in size to the point of being hard to work with.
-* Long Method
-* Large Class
-* Primitive Obsession
-* Long Parameter List
+* Long Method - A shorter method is easier to read, understand and troubleshoot. Refactor long methods into smaller ones if possible [4].
+* Large Class - Smaller classes are easier to read, troubleshoot and understand. Does the class contain too many responsibilities? 
+* Primitive Obsession - Don't use primitive data type variables as a substitute for a class. If the data type is mildly complex write a class for it.
+* Long Parameter List - The more parameters a methods ha, the more complex it is.
 * Data Clumps
 ### Object-Orientation Abusers
 Smells that do not fit Object-Oriented programming principles.
@@ -47,3 +47,4 @@ All the smells in this group contribute to excessive coupling between classes or
 [1] Fowler, Martin. Refactoring: improving the design of existing code. Addison-Wesley Professional, 2018.  
 [2] CodeSmell https://martinfowler.com/bliki/CodeSmell.html  
 [3] Code Smells https://sourcemaking.com/refactoring/smells
+[4]https://blog.codinghorror.com/code-smells/
