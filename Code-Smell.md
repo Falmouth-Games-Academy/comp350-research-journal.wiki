@@ -19,7 +19,7 @@ Smells can occur throughout all of source code both in and out of classes. They 
 
 * **Long functions** - Could be split into smaller more maintainable functions. This often goes unnoticed until the codebase turns into a large and unreadable block. 
 
-Some tips to avoid this include [[9]](https://refactoring.guru/smells/long-method):
+Some tips to avoid long functions include [[9]](https://refactoring.guru/smells/long-method):
 
 To reduce the length of a method body, use [Extract Method](https://refactoring.guru/extract-method).
 
