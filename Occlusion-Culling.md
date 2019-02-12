@@ -6,7 +6,7 @@ Occlusion culling requires two steps. First, for a given viewpoint, we must sele
 
 ![Visibility culling techniques](https://www.researchgate.net/profile/Yiorgos_Chrysanthou/publication/2440562/figure/fig1/AS:279806554984453@1443722489691/Three-types-of-visibility-culling-techniques-1-View-Frustum-Culling-2-back-face.png "Visibility culling techniques") [[8]](https://www.researchgate.net/publication/2440562_A_Survey_of_Visibility_for_Walkthrough_Applications).
 
-Also see [[Back Face Culling]].
+Also see [[Back Face Culling]] & [[View Frustum Culling (VFC)]].
 
 ## Different ways to use occlusion culling 
 When using occlusion culling there are several ways that developers can use culling that will benefit them and the game platform they are using. One of the ways is to get assistance from the GPU, more specifically using ‘depth buffer reprojection’. The idea with this technique is to use the depth buffer from the previous frame and reproject it to match the current frame. The main drawbacks with this method are that it’s not always a concrete approach and can affect the game especially when there are fast moving objects or the camera changes abruptly which brings down the efficiency of the culling process.
