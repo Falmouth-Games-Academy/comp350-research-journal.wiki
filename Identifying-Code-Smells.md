@@ -44,7 +44,7 @@ All the smells in this group contribute to excessive coupling between classes or
 
 
 # References 
-[1] Fowler, Martin. Refactoring: improving the design of existing code. Addison-Wesley Professional, 2018.  
-[2] CodeSmell https://martinfowler.com/bliki/CodeSmell.html  
-[3] Code Smells https://sourcemaking.com/refactoring/smells
-[4]https://blog.codinghorror.com/code-smells/
+[1] Fowler, Martin. [Refactoring: improving the design of existing code.](https://www.amazon.co.uk/Refactoring-Improving-Design-Existing-Technology/dp/0201485672) Addison-Wesley Professional, 2018.     
+[2] CodeSmell https://martinfowler.com/bliki/CodeSmell.html     
+[3] Code Smells https://sourcemaking.com/refactoring/smells     
+[4] https://blog.codinghorror.com/code-smells/
