@@ -22,6 +22,8 @@ As you can see the OBB bounding box is a much better approximation of the shape 
 
 ### Discrete Orientation Polytope (k-DOP) & Bounding Volume Hierarchy Trees
 
+![K-DOP](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/1a178bd8-b246-42a0-82f3-2ae30827891a_scaled.jpg)
+
 k-DOPs are a convex polytope whose facets are determined by halfspaces whose outward normals come from a small fixed set of k orientations [9]. They are the most accurate bounding boxes as they are created around the meshes they represent. They can then be assigned a bounding volume hierarchy tree (BV-Tree), the update cost of which directly influenced speed of collision detection [10]. Many ways to increase the speed iof which have been researched as shown by J.T Klosowski et al [9] &  W. Zhao et al [10].
 
 ### Streaming SIMD Extensions (SSE)
