@@ -8,9 +8,11 @@ Smells can occur throughout all of source code, both in and out of classes, stem
 
 * Comments - Maybe not explaining the "what" and maybe the "why" instead, maybe the code can be refactored so they aren't even needed.
 
-* Duplicated Code - Duplicated code should never be used.
+* Duplicated Code - Duplicated code should just never be used, ever.
 
-* 
+* Dead Code - if it isn't being used, it doesn't need to be there!
+
+* Inconsistent Naming Convention - a standard set of terms should be used in your code to ensure that it can be interpreted clearly and easily. 
 
 
 
