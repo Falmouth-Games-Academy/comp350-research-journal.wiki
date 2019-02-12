@@ -19,9 +19,9 @@ However, in applications where small sections of code can be run hundreds of tho
 
 ### Floating point arithmetic
 
-Micro-optimisations can also help compensate for floating point number evaluation shortfalls. In particular, by decomposing the operations into their constituent integer micro-operations, eliminating redundant shift operations, blocking together common computations, and scheduling the entire operation for better hardware utilization [3].
+Micro-optimisations can also help compensate for floating point number evaluation shortfalls. In particular, by decomposing the operations into their constituent integer micro-operations, eliminating redundant shift operations, blocking together common computations, and scheduling the entire operation for better hardware utilization [[3]](https://apps.dtic.mil/dtic/tr/fulltext/u2/a202001.pdf).
 
-In all cases of micro-optimisation the advantages of such incidental improvements must be balanced against the cost and time taken to implement them [4].
+In all cases of micro-optimisation the advantages of such incidental improvements must be balanced against the cost and time taken to implement them [[4]](http://delivery.acm.org/10.1145/1520000/1513451/v10i3_hyde.pdf?ip=86.153.15.167&id=1513451&acc=OPEN&key=4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E6D218144511F3437&__acm__=1549741127_e97f90b01ccedc499fdb43bdc6bf2768).
 
 
 ## References
