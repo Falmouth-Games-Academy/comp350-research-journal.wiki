@@ -6,7 +6,7 @@ Mobile devices can reach performance bottlenecks due to memory, computational po
 
 ## Memory
 
-Any software designed for use by a mobile device should be wary of dynamic memory allocation. This includes particle effects, and asset instantiation. [[Object pooling]] should be used to create any required memory areas at the start of the program.
+Any software designed for use by a mobile device should be wary of dynamic memory allocation. This includes particle effects, and asset instantiation. [[Object pooling]] should be used to create any required memory areas at the start of the program. With optimisation for mobile devices, you must consider that the hardware and software of each device can vary greatly. Know your device, research the hardware limitations, is switching rendertargets too expensive? Is the GPU powerful enough to offload depth testing and alpha blending to [9]?. Consider using [[Dynamic Optimisation]] to adjust to the device's current state or configuration, and don't be afraid to trust the editor. Both Unreal Engine and Unity have settings specific for mobile development [9].
 
 ## Rendering
 
@@ -46,3 +46,4 @@ Another consideration with mobile phones is that they can be damaged due to over
 
 [8] KatsBits, [Make Better Textures, The 'Power Of Two' Rule & Proper Image Dimensions](https://www.katsbits.com/tutorials/textures/make-better-textures-correct-size-and-power-of-two.php), accessed on 11th February 2019.
 
+[9] GDC Booth Presentation: Epic Games - [optimizing AAA games for mobile platforms](https://www.youtube.com/watch?v=PIUsgL6rcwI), accessed on 11th February 2019.
