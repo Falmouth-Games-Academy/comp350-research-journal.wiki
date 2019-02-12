@@ -5,6 +5,7 @@ Code Smells are not usually bugs, although they do increase the risk of the code
 
 Locating code smells provide a good indication on if and where the refactoring of source code is required. Having knowledge of what code smells are is useful for any programmer as it makes spotting them much easier [[2]](http://wiki.c2.com/?CodeSmell). One of the pleasant qualities of code smells is that they are often easy to find even for the inexperienced, although some knowledge of the code is required [[5]](https://martinfowler.com/bliki/CodeSmell.html).
 
+*For information on identifying code smells, see [Identifying Code Smells](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Identifying-Code-Smells).*
 
 ## Occurrences 
 Smells can occur throughout all of source code both in and out of classes. They stem from poorly written comments to classes that have grown too large [[3]](https://blog.codinghorror.com/code-smells/). A small selection of coding smells is as follows: [[4]](https://sourcemaking.com/refactoring/smells)
@@ -28,8 +29,6 @@ If local variables and parameters interfere with extracting a method, use [Repla
 If none of the previous recipes help, try moving the entire method to a separate object via [Replace Method with Method Object](https://refactoring.guru/replace-method-with-method-object).
 
 Conditional operators and loops are a good clue that code can be moved to a separate method. For conditionals, use [Decompose Conditional](https://refactoring.guru/decompose-conditional). If loops are in the way, try [Extract Method](https://refactoring.guru/extract-method).
-
-*For more information on idenfying code smells, see [Identifying Code Smells](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Identifying-Code-Smells).*
 
 ## References
 [1] https://en.wikipedia.org/wiki/Code_smell     
