@@ -10,7 +10,7 @@ Looking at dynamic optimisation algorithms more generally we can describe them a
 ### Discrete vs Continuous time
 For this type of dynamic optimisation you must first define the variables that will affect the agent's decisions. These variables are then used in relation to the time taken and the time left for the periods.
 
-Discrete optimisations use variables that are restricted[[5]](https://neos-guide.org/content/discrete-optimization) and are obtained through counting [[6]](http://www.henry.k12.ga.us/ugh/apstat/chapternotes/7supplement.html). For example an integer is limited to being whole numbers, such as the number of cars sold.
+Discrete optimisations use variables that are restricted [[5]](https://neos-guide.org/content/discrete-optimization) and are obtained through counting [[6]](http://www.henry.k12.ga.us/ugh/apstat/chapternotes/7supplement.html). For example an integer is limited to being whole numbers, such as the number of cars sold.
 
 Continuous optimisations use variables that are obtained by measuring [[6]](http://www.henry.k12.ga.us/ugh/apstat/chapternotes/7supplement.html). Such as the distance a car travels.
 ### Deterministic vs Stochastic Case
