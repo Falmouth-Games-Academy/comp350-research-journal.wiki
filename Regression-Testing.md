@@ -24,7 +24,7 @@ Regression test selection
 
 Test case prioritization (General prioritization and version specific prioritization)
 
-Hybrid
+Hybrid [[2]](https://en.wikipedia.org/wiki/Regression_testing)
 
 ## 3 Main software Regression
 
@@ -34,7 +34,6 @@ Remote - This is when a problem is found within a different software than the up
 
 Unmasked - When the problem was already there but it had no effect before an update. [[7]](https://airbrake.io/blog/what-is/regression-testing)
 
-[[2]](https://en.wikipedia.org/wiki/Regression_testing)
 
 [1] - https://searchsoftwarequality.techtarget.com/definition/regression-testing
 
