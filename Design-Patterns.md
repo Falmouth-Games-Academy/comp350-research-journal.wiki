@@ -43,12 +43,12 @@ Inside out
 
 
 
-[1] Alexander, Christopher (1977). A Pattern Language: Towns, Buildings, Construction. Oxford University Press. ISBN 0-19-501919-9.
+[1] Alexander, Christopher (1977). [A Pattern Language: Towns, Buildings, Construction.](http://ocw.knu.edu.tw/sysdata/doc/1/1b24102d69091f2d/pdf.pdf) Oxford University Press. ISBN 0-19-501919-9.
 
 [2] Gamma, Helm, Johnson & Vlissides (1994). Design Patterns (the Gang of Four book). Addison-Wesley. ISBN 0-201-63361-2. (Note: there is debate about whether the "Gang of Four" book actually contains any patterns in the Alexandrian's sense.)
 
-[3] Budgen, D. (2003). Software design. Harlow, Eng.: Addison-Wesley. p. 225. ISBN 0-201-72219-4.
+[3] Budgen, D. (2003). [Software design.](http://www.dim.uchile.cl/~juaperez/beto/otro.bueno.pdf) Harlow, Eng.: Addison-Wesley. p. 225. ISBN 0-201-72219-4.
 
-[4] Scott W. Ambler (1998). Process patterns: building large-scale systems using object technology. Cambridge, UK: Cambridge University Press. p. 4. ISBN 0-521-64568-9.
+[4] Scott W. Ambler (1998). [Process patterns: building large-scale systems using object technology.](http://www.engr.sjsu.edu/fayad/current.courses/cmpe203-fall2013/docs/Lecture-B5/XXX-processPatterns.pdf) Cambridge, UK: Cambridge University Press. p. 4. ISBN 0-521-64568-9.
 
-[5] Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides. 1995. Design Patterns: Elements of Reusable Object-Oriented Software. Addison-Wesley Longman Publishing Co., Inc., Boston, MA, USA.
+[5] Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides. 1995. [Design Patterns: Elements of Reusable Object-Oriented Software.](http://asi.insa-rouen.fr/enseignement/siteUV/genie_logiciel/supports/ressources/exemples_de_la_vie_reelle_pour_illustrer_pattern.pdf) Addison-Wesley Longman Publishing Co., Inc., Boston, MA, USA.
