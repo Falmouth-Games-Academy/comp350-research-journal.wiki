@@ -49,6 +49,10 @@ Per device settings
 ## Battery Considerations
 Due to mobile devices operating off of batteries, considerations must also be made for this as excessive use of operations or running very taxing applications can have an adverse effect on battery life, so this must be also be taken into consideration when creating programs. Applications have been created that make use of voltage sensors and existing knowledge of how the batteries discharge have been created so that individual components such as the CPU and GPU can be adjusted accordingly [[5]](https://pdfs.semanticscholar.org/f93f/0947880466ba2548e570a746a49febc9cbaf.pdf).   
 
+## Overheating
+Another consideration with mobile phones is that they can be damaged due to overheating. Overheating can occur when the CPU and GPU and running at full capacity for long periods of time. When developing for mobile devices this should be taken into consideration and the software should be optimised to keep temperatures reasonable. Some mobile devices will throttle the processing speeds to avoid overheating. [[6]](https://www.androidpit.com/phone-overheating)
+
+
 ## References
 
 [1] https://www.quora.com/Are-smartphone-processors-finally-comparable-to-PC-processors-in-terms-of-performance
@@ -60,3 +64,5 @@ Due to mobile devices operating off of batteries, considerations must also be ma
 [4] https://www.apple.com/newsroom/2018/10/new-ipad-pro-with-all-screen-design-is-most-advanced-powerful-ipad-ever/
 
 [5] https://pdfs.semanticscholar.org/f93f/0947880466ba2548e570a746a49febc9cbaf.pdf
+
+[6] https://www.androidpit.com/phone-overheating
