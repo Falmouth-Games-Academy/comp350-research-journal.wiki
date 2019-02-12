@@ -28,6 +28,33 @@ Quadratic Time complexity has a growth size of 0(n^2). If the input size is 2 th
 
 ## Polynomial Time
 
+An algorithm is said to be solvable in polynomial time if the number of steps required to finish for any given input is 0(n^k). These algorithms are said to be quite fast however the processing time increases rapidly as the input grows and therefore should be avoided unless specifically required [5].
+
+## Logarithmic Time
+
+An algorithm which features a logarithmic time complexity usually means that each operation divides the problem in half every time. And example of this is if you were to open a phone book from the middle you will know that if the name you are looking for is alphabetically bigger then you continue to look right, otherwise look left. This is known as O(n log n).
+
+## Linearithmic
+
+This is known to be slightly slower than a linear algorithm but still much better than a quadratic one and takes up time at a rate of O(n log n).
+
+## Exponential Time
+
+A exponential algorithm runs at base 2 and running time doubles every time as the input size grows. This is represented as O(2^n).
+
+## Factorial Time
+
+Factorial multiplication of all positive numbers less than itself, for example:
+
+```5! = 5 x 4 x 3 x 2 x 1 = 120```
+
+This grows incredibly quickly:
+
+```20! = 2,432,902,008,176,640,000```[4]
+
+This is represented as O(n!).
+
+
 ## References
 
 [1] https://www.techopedia.com/definition/22573/time-complexity
@@ -37,3 +64,5 @@ Quadratic Time complexity has a growth size of 0(n^2). If the input size is 2 th
 [3] Levitin, A., 2012. [Introduction to the design & analysis of algorithms](http://dspace.fue.edu.eg/xmlui/bitstream/handle/123456789/3675/10572.pdf?sequence=1), Boston: Pearson,.
 
 [4] https://adrianmejia.com/blog/2018/04/05/most-popular-algorithms-time-complexity-every-programmer-should-know-free-online-tutorial-course/
+
+[5] http://mathworld.wolfram.com/PolynomialTime.html
