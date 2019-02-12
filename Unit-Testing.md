@@ -11,6 +11,10 @@ When implementing Unit tests for a program, a common metric to use is code cover
 A common problem with unit testing many sources like to list is that of integration [[4]](https://www.guru99.com/unit-testing-guide.html#2). To be more specific, they claim that Unit testing will not report any errors that may occur from the integration of two modules [[4]](https://www.guru99.com/unit-testing-guide.html#2). T .Xie et al [[5]](https://www.researchgate.net/profile/Tao_Xie13/publication/4272478_Towards_a_Framework_for_Differential_Unit_Testing_of_Object-Oriented_Programs/links/547c6fe50cf293e2da2dd6ab.pdf) 
 use the term 'differential' unit testing, which refers to unit tests that can include one or more classes. This style of testing could be used to solve the problem highlighted in [[4]](https://www.guru99.com/unit-testing-guide.html#2). Shubham Nigam [[6]](https://www.quora.com/What-are-the-disadvantages-of-unit-testing) provides an image of the test cycle of a piece of software (see figure 1). In Figure 1, integration testing and unit testing are two separate stages, which would suggest the proposed method by  T .Xie et al [[5]](https://www.researchgate.net/profile/Tao_Xie13/publication/4272478_Towards_a_Framework_for_Differential_Unit_Testing_of_Object-Oriented_Programs/links/547c6fe50cf293e2da2dd6ab.pdf) is actually the combining of two existing methods. 
 
+Another issue with Unit Tests that is highlighted by Morgan Cheng [[9]](https://www.quora.com/What-are-some-problems-encountered-while-writing-unit-tests) is that the amount of tests that must be performed increases with the size of the code base. This results in test cases running for large amounts of time which becomes tedious for continuous integration.
+
+A blog by Svitla Team[[10]](https://svitla.com/blog/unit-testing) argues however, that for each hour spent on unit testing saves ten hours of troubleshooting later in the project. Which helps to justify the time spent on creating and executing Unit tests.
+
 ![Figure 1](https://qph.fs.quoracdn.net/main-qimg-7df3438d1a84af7874ddcab5e6cc3e77 "Figure 1")
 
 Figure 1
@@ -32,3 +36,7 @@ Figure 1
 [7] https://grumpygamer.com/unit_testing_games
 
 [8] https://dzone.com/articles/5-reasons-why-manual-testing-is-still-very-importa
+
+[9] https://www.quora.com/What-are-some-problems-encountered-while-writing-unit-tests
+
+[10] https://svitla.com/blog/unit-testing
