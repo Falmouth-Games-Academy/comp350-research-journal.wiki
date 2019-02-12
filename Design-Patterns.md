@@ -15,7 +15,7 @@ This is very similar to [[accidental complexity]] for example a developer making
 
 ## Examples
 
-## Software Design
+### Software Design
 
 Abstraction Inversion 
 Ambiguous Viewpoint
