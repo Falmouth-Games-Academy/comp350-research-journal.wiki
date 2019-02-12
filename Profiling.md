@@ -44,7 +44,7 @@ For example, an application could be memory intensive while barely using the CPU
 
 When making software for specific hardware it is important to understand the strengths and weaknesses of the hardware in order to avoid running into bottlenecks. To make the most out of a strong GPU more work should be allocated to it.
 
-If we look at video games we find that some games are more CPU intensive while others are GPU intensive. According to WePC [12] the games that are more CPU heavy are the ones that have high FPS with low resolution graphics such as: Cities: Skylines, Minecraft and Civilization V. While on the otherside we have the GPU heavy games which show higher frame rates when running on a higher quality graphics card such as: The Witcher 3, Metro: Last Light and Borderlands 2. The CPU intensive games given as an example require many more calculations for the gameplay. The GPU games are much more focused on shaders and impressive graphics.
+If we look at video games we find that some games are more CPU intensive while others are GPU intensive. According to WePC [12] the games that are more CPU heavy are the ones that have high FPS with low resolution graphics such as: Cities: Skylines, Minecraft and Civilization V. While on the otherside we have the GPU heavy games which show higher frame rates when running on a higher quality graphics card such as: The Witcher 3, Metro: Last Light and Borderlands 2. The CPU intensive games given as an example require many more calculations for the gameplay. The GPU games are more focused on shaders and impressive graphics.
 
 ## References 
 [1] https://en.wikipedia.org/wiki/Profiling_(computer_programming)
