@@ -30,7 +30,7 @@ Hybrid [[2]](https://en.wikipedia.org/wiki/Regression_testing)
 
 Local - This is when a problem is found within the program that was updated.
 
-Remote - This is when a problem is found within a different software than the updated one.
+Remote - This is when a problem is found within different software than the one updated one.
 
 Unmasked - When the problem was already there but it had no effect before an update. [[7]](https://airbrake.io/blog/what-is/regression-testing)
 
