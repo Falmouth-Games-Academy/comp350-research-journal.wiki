@@ -10,10 +10,9 @@ Any software designed for use by a mobile device should be wary of dynamic memor
 
 ## Rendering
 
-### UE4 tri count
+### Mesh triangle count
 
-There are certain restrictions on the mesh types supported on mobile platforms due to the hardware.
-All mesh types can have up to 65k vertices due to the lack of 32-bit index support on mobile hardware. Skeletal Meshes can have up to 75 bones. Even in the editor.
+There are certain restrictions on the mesh types supported on mobile platforms due to the hardware. All mesh types can have up to 65,000 vertices due to the lack of 32-bit index support on mobile hardware. Skeletal Meshes can have up to 75 bones [10]. The rendering errors that will occur from exceeding these limits are usefully visible when in the editor as long as a mobile target is specified.
 
 ### Power of Two Textures
 
@@ -47,3 +46,5 @@ Another consideration with mobile phones is that they can be damaged due to over
 [8] KatsBits, [Make Better Textures, The 'Power Of Two' Rule & Proper Image Dimensions](https://www.katsbits.com/tutorials/textures/make-better-textures-correct-size-and-power-of-two.php), accessed on 11th February 2019.
 
 [9] GDC Booth Presentation: Epic Games - [optimizing AAA games for mobile platforms](https://www.youtube.com/watch?v=PIUsgL6rcwI), accessed on 11th February 2019.
+
+[10] Unreal Engine, [Performance Guidelines for Mobile Devices](https://docs.unrealengine.com/en-us/Platforms/Mobile/Performance), accessed on 11th February 2019.
