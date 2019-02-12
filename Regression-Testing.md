@@ -2,7 +2,12 @@ Regression testing is making sure the new changes you've made to a program still
 
 Techniques used for regression testing are : 
 
-Retest all
+## Corrective
+Corrective testing is used when there are no new changes made to the product, the already existing test cases can be reused to conduct desired tests [3]
+
+## Retest all
+The retest-all technique is time-consuming because it requires reusing all tests which result in the execution of avoidable cases. This method should only be used if a lot of the code is changed, it is very inefficient if only a small part of the code has been changed as it involves testing all aspects of an application. [4]
+
 
 Regression test selection
 
@@ -15,5 +20,11 @@ Hybrid
 [1] - https://searchsoftwarequality.techtarget.com/definition/regression-testing
 
 [2] - https://en.wikipedia.org/wiki/Regression_testing
+
+[3] - https://www.testbytes.net/blog/types-of-regression-testing/
+
+[4] - https://reqtest.com/testing-blog/regression-testing-types-techniques-tools/
+
+
 
 💯 
