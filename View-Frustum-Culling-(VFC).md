@@ -2,8 +2,6 @@
 
 A frustum consists of six planes, where two are parallel to each other. For orthogonal viewing, the frustum is a box and in the case of perspective viewing, as seen below, the frustum is a truncated pyramid [[7]](https://www.researchgate.net/profile/Ulf_Assarsson/publication/2614905_Optimized_View_Frustum_Culling_Algorithms_for_AABBs_and_OBBs/links/55f6cf0908aec948c462f514/Optimized-View-Frustum-Culling-Algorithms-for-AABBs-and-OBBs.pdf).
 
-![HZD Gif](https://i.kinja-img.com/gawker-media/image/upload/s--O05ZIUpU--/c_scale,fl_progressive,q_80,w_800/ucoln8kedwfglsrlxvm5.mp4)
-
 ![Frustum](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/ViewFrustum.svg/1200px-ViewFrustum.svg.png)
 
 Frustum culling is the process of removing objects which are outside the cameras viewing arc, this reduces the number of polygons and objects present in a scene; speeding up load times and minimising CPU traffic [[1]](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/frustum-culling-r4613/).
