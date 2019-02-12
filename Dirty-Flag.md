@@ -8,16 +8,18 @@ There are a few ways we could approach this problem, most obviously being to cac
 
 <img src="http://gameprogrammingpatterns.com/images/dirty-flag-update-bad.png" width="600">
 
-By simply moving four objects we have had to perform ten world calculations, which results in six useless calculations which are never used by the renderer, the parrots position was calculated four times but only rendered once which could clearly create performance issue. 
+By simply moving four objects we have had to perform ten world calculations, which results in six useless calculations which are never used by the renderer, the parrots position was calculated four times but only rendered once which could clearly create performance issue [3]. 
 
 # The Solution
 
-In order to resolve this problem we need to stop recalculating after every single movement, so we can simple add a flag to each and every object which represents the two states; "Set" and "Cleared".
+In order to resolve this problem we need to stop recalculating after every single movement, so we can simple add a flag to each and every object which represents the two states; "Set" and "Cleared" [2].
 
-When an object is moved we would set its flag to the "Set" state, then when we need to check the position of the object we check the flag. If the flag is set then we recalculate the objects position based on how its moved and then set the flag to cleared. The sole purpose of the flag is to show whether an objects position is up to date. Due to the involvement of caching this is the out of date data is commonly referred to as dirty which is where the dirty flag name comes from, some sources refer to this flag as a bit and therefore it can also be known as Dirty Bit.
+When an object is moved we would set its flag to the "Set" state, then when we need to check the position of the object we check the flag. If the flag is set then we recalculate the objects position based on how its moved and then set the flag to cleared. The sole purpose of the flag is to show whether an objects position is up to date. Due to the involvement of caching this is the out of date data is commonly referred to as dirty which is where the dirty flag name comes from. Flag and Bit are synonymous in programming and therefore are interchangeable meaning you may also find sources referring to this as Dirty Bit [3].
 
 
 # References
 [1] [[https://www.haroldserrano.com/blog/the-purpose-of-a-scenograph-in-a-game-engine]]
 
 [2] [[https://gpgroup13.wordpress.com/a-dirty-flag-tutorial/]]
+
+[3] [[http://gameprogrammingpatterns.com/dirty-flag.html]]
