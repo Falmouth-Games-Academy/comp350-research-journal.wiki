@@ -10,6 +10,7 @@ Welcome to the comp350-research-journal wiki for optimisation!
 * [[Big O notation]]
 * [[Code Smell]]
 * [[Compression]]
+* [[Design Patterns]]
 * [[Dirty Flag]]
 * [[Draw call batching]]
 * [[Dynamic Optimisation]]
