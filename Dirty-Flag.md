@@ -14,6 +14,8 @@ By simply moving four objects we have had to perform ten world calculations, whi
 
 In order to resolve this problem we need to stop recalculating after every single movement, so we can simple add a flag to each and every object which represents the two states; "Set" and "Cleared".
 
+When an object is moved we would set its flag to the "Set" state, then when we need to check the position of the object we check the flag. If the flag is set then we recalculate the objects position based on how its moved and then set the flag to cleared. The sole purpose of the flag is to show whether an objects position is up to date. Due to the involvement of caching this is the out of date data is commonly referred to as dirty which is where the dirty flag name comes from, some sources refer to this flag as a bit and therefore it can also be known as Dirty Bit.
+
 
 # References
 [1] [[https://www.haroldserrano.com/blog/the-purpose-of-a-scenograph-in-a-game-engine]]
