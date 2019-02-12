@@ -1,7 +1,9 @@
 # Overview
-Code Smell are characteristics of the source code of a program that can lead to the discovery of a deeper problem. Determining whether or not a program has "smelly code" is subjective and can vary due to a number of things including; he language the program is written in and the developer writing it. [[1]](https://en.wikipedia.org/wiki/Code_smell)
+Code Smell are characteristics of the source code of a program that can lead to the discovery of a deeper problem. Determining whether or not a program has "smelly code" is subjective and can vary due to a number of things including; the language the program is written in and the developer writing it. [[1]](https://en.wikipedia.org/wiki/Code_smell)
 
-Code Smells are not usually bugs although they do increase the risk of the code developing bugs and failures. They can indicate weakness in the design that may cause problems down the line in the development cycle [[1]](https://en.wikipedia.org/wiki/Code_smell) Finding code smells provide a good indication on if and where the refactoring of source code is required. Having knowledge of what are code smells is useful for any programmer as it makes spotting them much easier. [[2]](http://wiki.c2.com/?CodeSmell)
+Code Smells are not usually bugs although they do increase the risk of the code developing bugs and failures. They can indicate weakness in the design that may cause problems down the line in the development cycle. [[1]](https://en.wikipedia.org/wiki/Code_smell) 
+Finding code smells provide a good indication on if and where the refactoring of source code is required. Having knowledge of what are code smells is useful for any programmer as it makes spotting them much easier. [[2]](http://wiki.c2.com/?CodeSmell) One of the pleasant qualities of code smells is that are often easy to find even for the inexperienced although some knowledge of the code is requried. [[5]](https://martinfowler.com/bliki/CodeSmell.html)
+
 
 # Occurrences 
 Smells can occur throughout all of source code both in and out of classes. They stem from poorly written comments to classes that have grown too large. [[3]](https://blog.codinghorror.com/code-smells/) A small selection of coding smells is as follows [[4]](https://sourcemaking.com/refactoring/smells).
@@ -16,15 +18,9 @@ Smells can occur throughout all of source code both in and out of classes. They 
 
 
 
-
-
-
-
-
-
-
 ### References
-* [1]https://en.wikipedia.org/wiki/Code_smell
-* [2]http://wiki.c2.com/?CodeSmell
-* [3]https://blog.codinghorror.com/code-smells/
-* [4]https://sourcemaking.com/refactoring/smells
+* [1] https://en.wikipedia.org/wiki/Code_smell
+* [2] http://wiki.c2.com/?CodeSmell
+* [3] https://blog.codinghorror.com/code-smells/
+* [4] https://sourcemaking.com/refactoring/smells
+* [5] https://martinfowler.com/bliki/CodeSmell.html
