@@ -6,7 +6,7 @@ Finding code smells provide a good indication on if and where the refactoring of
 
 
 # Occurrences 
-Smells can occur throughout all of source code both in and out of classes. They stem from poorly written comments to classes that have grown too large. [[3]](https://blog.codinghorror.com/code-smells/) A small selection of coding smells is as follows [[4]](https://sourcemaking.com/refactoring/smells).
+Smells can occur throughout all of source code both in and out of classes. They stem from poorly written comments to classes that have grown too large. [[3]](https://blog.codinghorror.com/code-smells/) A small selection of coding smells is as follows: [[4]](https://sourcemaking.com/refactoring/smells)
 
 * Comments - Maybe not explaining the "what" and maybe the "why" instead, maybe the code can be refactored so they aren't even needed.
 
@@ -16,6 +16,7 @@ Smells can occur throughout all of source code both in and out of classes. They 
 
 * Inconsistent Naming Convention - a standard set of terms should be used in your code to ensure that it can be interpreted clearly and easily. 
 
+* Long functions - Could be split into smaller more maintainable functions.
 
 
 ### References
