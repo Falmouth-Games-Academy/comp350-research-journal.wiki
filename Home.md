@@ -10,6 +10,7 @@ Welcome to the comp350-research-journal wiki for optimisation!
 * [[Compression]]
 * [[Draw call batching]]
 * [[Dynamic Optimisation]]
+* [[Identifying-Code-Smells]]
 * [[Measuring Performance]]
 * [[Micro optimization]]
 * [[Mobile device optimisation]]
