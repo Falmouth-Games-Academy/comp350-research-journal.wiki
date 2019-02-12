@@ -9,17 +9,27 @@ Locating code smells provide a good indication on if and where the refactoring o
 ## Occurrences 
 Smells can occur throughout all of source code both in and out of classes. They stem from poorly written comments to classes that have grown too large [[3]](https://blog.codinghorror.com/code-smells/). A small selection of coding smells is as follows: [[4]](https://sourcemaking.com/refactoring/smells)
 
-* Comments - Maybe not explaining the "what" and maybe the "why" instead, maybe the code can be refactored so they aren't even needed. What is obvious to one programmer may not be as clear to another. 
+* **Comments** - Maybe not explaining the "what" and maybe the "why" instead, maybe the code can be refactored so they aren't even needed. What is obvious to one programmer may not be as clear to another. 
 
-* Duplicated Code - Duplicated code should ideally be kept to a minimum. Duplication typically occurs when multiple programmers are working on different parts of the same program [[7]](https://refactoring.guru/smells/duplicate-code ). This can lead to similar looking code and as a result waste time and resources, even more so in bigger projects. Another example of duplication is when parts of the code look different but perform the same job, e.g. different variable names and addition/removal of code. 
+* **Duplicated Code** - Duplicated code should ideally be kept to a minimum. Duplication typically occurs when multiple programmers are working on different parts of the same program [[7]](https://refactoring.guru/smells/duplicate-code ). This can lead to similar looking code and as a result waste time and resources, even more so in bigger projects. Another example of duplication is when parts of the code look different but perform the same job, e.g. different variable names and addition/removal of code. 
 
-* Dead Code - if it isn't being used, it doesn't need to be there! Dead code is a section of code in a program that gets executed but never used, effectively wasting computation time and memory. Such examples include: unused variables, dead functions and unreachable statements [[8]](https://www.aivosto.com/articles/deadcode.html). Dead code usually happens as a result of code changing (obsolete functions, replaced constants, etc.) and reusage (copying old code in new foundation) as programs are often maintained, fixed and developed further [[8]](https://www.aivosto.com/articles/deadcode.html).
+* **Dead Code** - if it isn't being used, it doesn't need to be there! Dead code is a section of code in a program that gets executed but never used, effectively wasting computation time and memory. Such examples include: unused variables, dead functions and unreachable statements [[8]](https://www.aivosto.com/articles/deadcode.html). Dead code usually happens as a result of code changing (obsolete functions, replaced constants, etc.) and reusing (copying old code in new foundation) as programs are often maintained, fixed and developed further [[8]](https://www.aivosto.com/articles/deadcode.html).
 
-* Inconsistent Naming Convention - a standard set of terms should be used in your code to ensure that it can be interpreted clearly and easily. 
+* **Inconsistent Naming Convention** - a standard set of terms should be used in your code to ensure that it can be interpreted clearly and easily. 
 
-* Long functions - Could be split into smaller more maintainable functions.
+* **Long functions** - Could be split into smaller more maintainable functions. This often goes unnoticed until the codebase turns into a large and unreadable block. 
 
-For more information on this, see [Identifying Code Smells](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Identifying-Code-Smells).
+Some tips to avoid this include [[9]](https://refactoring.guru/smells/long-method):
+
+To reduce the length of a method body, use [Extract Method](https://refactoring.guru/extract-method).
+
+If local variables and parameters interfere with extracting a method, use [Replace Temp with Query](https://refactoring.guru/replace-temp-with-query), [Introduce Parameter Object](https://refactoring.guru/introduce-parameter-object) or [Preserve Whole Object](https://refactoring.guru/preserve-whole-object).
+
+If none of the previous recipes help, try moving the entire method to a separate object via [Replace Method with Method Object](https://refactoring.guru/replace-method-with-method-object).
+
+Conditional operators and loops are a good clue that code can be moved to a separate method. For conditionals, use [Decompose Conditional](https://refactoring.guru/decompose-conditional). If loops are in the way, try [Extract Method](https://refactoring.guru/extract-method).
+
+*For more information on idenfying code smells, see [Identifying Code Smells](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Identifying-Code-Smells).*
 
 ## References
 [1] https://en.wikipedia.org/wiki/Code_smell     
