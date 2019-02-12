@@ -2,7 +2,7 @@ Welcome to the comp350-research-journal wiki for optimisation!
 
 # Optimisation
 
-The first rule of optimisation is to do less work - Gareth Lewis
+**"_The first rule of optimisation is to do less work_"** - _Gareth Lewis_
 
 * [[A compare and contrast of game post mortems]]
 * [[Back-Face Culling]]
