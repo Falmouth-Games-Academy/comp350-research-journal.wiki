@@ -10,7 +10,7 @@ Essential complexity is a measurement developed by Thomas McCabe to see how well
 
 Another example of essential complexity is the "Hello World" program at present time would take around 10 seconds to write and compile now. But in the 1960s the compile time would take a lot longer due to technology but the code would not be that much different [5].
 
-Another example by Jon Harrop [4] was that over 40 developers were needed to do this project and it took 15 years whereas he
+Another example by Jon Harrop [4] was that over 40 developers were needed to do this project and it took 15 years whereas he made it in 3 moths using F# and his version was a lot better [5].
 [1] https://www.nutshell.com/blog/accidental-complexity-software-design/
 
 [2] Brooks, Frederick P.. “No Silver Bullet Essence and Accidents of Software Engineering.” Computer 20 (1986): 10-19.
@@ -20,4 +20,5 @@ Another example by Jon Harrop [4] was that over 40 developers were needed to do 
 [4] http://flyingfrogblog.blogspot.com/2015/11/c-vs-c-performance-deleted.html
 
 [5] https://medium.com/background-thread/accidental-and-essential-complexity-programming-word-of-the-day-b4db4d2600d4
+
 * [[Home]]
