@@ -2,7 +2,7 @@ Generally, the *efficiency* of an algorithm can be gauged by how long it takes t
 
 | Notation | Name | Example |
 |----------|------|---------|
-|*O*(1)    |Constant|Check if binary number is odd or even|
+|*O*(1)    |Constant|Find if binary number is odd or even|
 |*O*(log(*n*))|Logarithmic|Find item in sorted array using binary search|
 |*O*(log(log(*n*))|Double logarithmic (iterative logarithmic)||
 |*o*(*n*)|Sublinear||
