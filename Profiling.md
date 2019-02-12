@@ -42,7 +42,9 @@ In computing a bottleneck occurs when the performance of software is limited by 
 
 For example, an application could be memory intensive while barely using the CPU. To balance this a trade-off can be made. The program can be changed so that more calculations are done on the fly rather than collecting the data from memory. Potential bottlenecks can be located using profiling techniques.
 
-When making software for specific hardware it is important to understand the strengths and weaknesses of the hardware in order to avoid running into bottlenecks. To make the most out of a  strong GPU more work should be allocated to it.
+When making software for specific hardware it is important to understand the strengths and weaknesses of the hardware in order to avoid running into bottlenecks. To make the most out of a strong GPU more work should be allocated to it.
+
+If we look at video games we find that some games are more CPU intensive while others are GPU intensive. According to WePC [12] the games that are more CPU heavy are the ones that have high FPS with low resolution graphics such as: Cities: Skylines, Minecraft and Civilization V. While on the otherside we have the GPU heavy games which show higher frame rates when running on a higher quality graphics card such as: The Witcher 3, Metro: Last Light and Borderlands 2. The CPU intensive games given as an example require many more calculations for the gameplay. The GPU games are much more focused on shaders and impressive graphics.
 
 ## References 
 [1] https://en.wikipedia.org/wiki/Profiling_(computer_programming)
@@ -66,3 +68,5 @@ When making software for specific hardware it is important to understand the str
 [10] Juran, Joseph, and A. Blanton Godfrey. ["Quality handbook."](https://s3.amazonaws.com/academia.edu.documents/38161019/juran.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1549746208&Signature=1TqgmazgT3ULpfZIyp7Sv6WDAVI%3D&response-content-disposition=inline%3B%20filename%3DJuran.pdf) *Republished McGraw-Hill* (1999): 173-178.
 
 [11] http://blog.logicalincrements.com/2017/09/what-cpu-gpu-computer-bottlenecks-how-to-detect-them/
+
+[12] https://www.wepc.com/tips/cpu-gpu-bottleneck/
