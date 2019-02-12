@@ -4,7 +4,7 @@
 
 _"Refactoring is the process of changing a software system in such a way that it does not alter the external behaviour of the code yet improves its internal structure."_ [[1]](https://www.amazon.com/Refactoring-Improving-Design-Existing-Code-dp-0201485672/dp/0201485672/ref=mt_hardcover?_encoding=UTF8&me=&qid=) The definition provided by E. Murphy-Hill et all [[2]](https://ieeexplore.ieee.org/document/6112738)  does not include the requirement that for something to be considered refactoring the codes internal structure must be improved. In most cases, it could be assumed refactoring may be done to improve the internal structure of the program. As the term improve is subjective individuals may find it hard to agree on what constitutes a code refactor and what does not.
 
-Refactoring code is an almost essential part of software development, this can be due to a number of reasons. Usually, code is refactored to improve its readability, but it can also be refactored to improve performance.
+Refactoring code is an almost essential part of software development, this can be due to a number of reasons. Usually, code is refactored to improve its readability, but it can also be refactored to improve performance. Code can also have to be refactored to save money and time in the future making it more maintainable. Repeating the same code is not good for maintainability so refactoring it can save you from this mistake lots of people make. It is a good standard in programming to make sure other developers would be able to jump into your project and be able to get straight to work so ensuring it is refactored to the highest standard is good [[7]]https://www.telerik.com/blogs/top-5-reasons-why-you-should-refactor-your-code
 
 ## Examples of Refactoring
 A rather simple example of refactoring code could be changing multiple if and else if statements into a switch case, or make a dictionary which could be
@@ -102,3 +102,5 @@ Regardless, unless dealing with extraordinarily large numbers of input variables
 [5] GeeksforGeeks - [switch vs if else](https://www.geeksforgeeks.org/switch-vs-else/), accessed on 10th Febuary 2019.
 
 [6] Stack Overflow - [What is the relative performance difference of if/else versus switch statement in Java?](https://stackoverflow.com/questions/2086529/what-is-the-relative-performance-difference-of-if-else-versus-switch-statement-i), accessed on 10th Febuary 2019.
+
+[7] https://www.telerik.com/blogs/top-5-reasons-why-you-should-refactor-your-code
