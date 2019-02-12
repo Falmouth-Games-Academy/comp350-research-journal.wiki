@@ -1,9 +1,9 @@
 ## Overview
 Code Smells are characteristics of the source code of a program that can lead to the discovery of a deeper problem. Determining whether or not a program has "smelly code" is subjective and can vary due to a number of things including; the language the program is written in and the developer writing it [[1]](https://en.wikipedia.org/wiki/Code_smell).
 
-Code Smells are not usually bugs although they do increase the risk of the code developing bugs and failures. They can indicate weakness in the design that may cause problems down the line in the development cycle [[1]](https://en.wikipedia.org/wiki/Code_smell). Code smells don’t always indicate a problem. Long methods aren’t always bad but required for the program to work in the correct way [[6]]( https://martinfowler.com/bliki/CodeSmell.html).
+Code Smells are not usually bugs, although they do increase the risk of the code developing bugs and failures. They can indicate weakness in the design that may cause problems down the line in the development cycle [[1]](https://en.wikipedia.org/wiki/Code_smell). Code smells don’t always indicate a problem. Long methods aren’t always bad but required for the program to work in the correct way [[6]]( https://martinfowler.com/bliki/CodeSmell.html).
 
-Locating code smells provide a good indication on if and where the refactoring of source code is required. Having knowledge of what are code smells is useful for any programmer as it makes spotting them much easier. [[2]](http://wiki.c2.com/?CodeSmell) One of the pleasant qualities of code smells is that are often easy to find even for the inexperienced although some knowledge of the code is required [[5]](https://martinfowler.com/bliki/CodeSmell.html) .
+Locating code smells provide a good indication on if and where the refactoring of source code is required. Having knowledge of what code smells are is useful for any programmer as it makes spotting them much easier. [[2]](http://wiki.c2.com/?CodeSmell) One of the pleasant qualities of code smells is that they are often easy to find even for the inexperienced, although some knowledge of the code is required [[5]](https://martinfowler.com/bliki/CodeSmell.html) .
 
 
 ## Occurrences 
