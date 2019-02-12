@@ -17,7 +17,7 @@ This is very similar to [[accidental complexity]] for example a developer making
 
 ### Software Design
 
-Abstraction Inversion 
+Abstraction Inversion - Not exposing implemented functionality required by callers of a function/method/constructor so that the calling code awkwardly re-implements the same functionality.
 
 Ambiguous Viewpoint
 
