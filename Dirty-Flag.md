@@ -14,6 +14,8 @@ By simply moving four objects we have had to perform ten world calculations, whi
 
 In order to resolve this problem we need to stop recalculating after every single movement, so we can simple add a flag to each and every object which represents the two states; "Set" and "Cleared".
 
+
+# References
 [1] [[https://www.haroldserrano.com/blog/the-purpose-of-a-scenograph-in-a-game-engine]]
 
 [2] [[https://gpgroup13.wordpress.com/a-dirty-flag-tutorial/]]
