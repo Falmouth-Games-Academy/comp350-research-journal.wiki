@@ -2,7 +2,7 @@ In the 1986 book "No Silver Bullet" by Fred Brooks [[2]](https://ieeexplore.ieee
 The two barriers that software engineers had to overcome were:
 accidental complexity and essential complexity [[1]](https://www.nutshell.com/blog/accidental-complexity-software-design/).
 
-Accidental complexity is when a developer unintentionally makes a problem for themselves as a result of trying to solve a problem(This type of problem can be fixed or improved by the developer)
+Accidental complexity is when a developer unintentionally makes a problem for themselves as a result of trying to solve a problem (This type of problem can be fixed or improved by the developer).
 
 Essential complexity on the other hand is some areas  of complexity that cannot be reduced, for example in Fred Brooks book [[2]](https://ieeexplore.ieee.org/document/1663532) he says that if a program needs to do 30 things then those 30 things are essential. 
 
