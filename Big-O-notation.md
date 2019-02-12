@@ -2,17 +2,17 @@ Generally, the *efficiency* of an algorithm can be gauged by how long it takes t
 
 | Notation | Name | Example |
 |----------|------|---------|
-|*O*(1)    |Constant||
-|*O*(log(*n*))|Logarithmic||
+|*O*(1)    |Constant|Check if binary number is odd or even|
+|*O*(log(*n*))|Logarithmic|Find item in sorted array using binary search|
 |*O*(log(log(*n*))|Double logarithmic (iterative logarithmic)||
 |*o*(*n*)|Sublinear||
-|*O*(*n*)|Linear||
+|*O*(*n*)|Linear|Find item in unsorted array|
 |*O*(*n* log(*n*))|Loglinear, Linearithmic, Quasilinear, or Supralinear|Merge sort / heap sort|
 |*O*(*n*^2)|Quadratic|Bubble sort / insertion sort|
 |*O*(*n*^3)|Cubic||
 |*O*(*n*^*c*)|Polynomial (different class for each *c* > 1)||
-|*O*(*c*^*n*)|Exponential (different class for each *c* > 1)||
-|*O*(*n*!)|Factorial|||
+|*O*(*c*^*n*)|Exponential (different class for each *c* > 1)|Travelling salesman problem using dynamic programming|
+|*O*(*n*!)|Factorial|Travelling salesman problem via brute force||
 |*O*(*n*^*n*)|Oh shit|| [1] [4]
 
 
