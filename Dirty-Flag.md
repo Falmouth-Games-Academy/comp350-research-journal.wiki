@@ -1,0 +1,1 @@
+[[http://gameprogrammingpatterns.com/dirty-flag.html]]
