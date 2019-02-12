@@ -1,6 +1,6 @@
 # Mobile optimisation
 
-When designing software for mobile devices, the comparatively limited hardware specification is a key consideration as opposed to the far greater capabilities of a modern desktop or gaming console. The hardware found in modern day desktops far exceeds that found in mobile devices[1, 2] even with the large advances made in mobile hardware. Other sources claim that mobile CPUs are approaching the speed of some gaming consoles CPUs[3] with Apples'new A12X Bionic chip leading the way. While the title of [3] may lead you to believe that Apples' newest "Console beating" CPUs are available for phones, Apples' press release [4] only contained a reference to the chip being available in the newest Ipad.
+When designing software for mobile devices, the comparatively limited hardware specification is a key consideration as opposed to the far greater capabilities of a modern desktop or gaming console. The hardware found in modern day desktops far exceeds that found in mobile devices [[1]](https://www.quora.com/Are-smartphone-processors-finally-comparable-to-PC-processors-in-terms-of-performance) [[2]](https://www.quora.com/How-do-modern-mobile-GPU-compare-to-desktop-ones) even with the large advances made in mobile hardware. Other sources claim that mobile CPUs are approaching the speed of some gaming consoles CPUs [[3]](https://www.howtogeek.com/393139/mobile-cpus-are-now-as-fast-as-your-desktop-pc/) with Apples'new A12X Bionic chip leading the way. While the title of [[3]](https://www.howtogeek.com/393139/mobile-cpus-are-now-as-fast-as-your-desktop-pc/) may lead you to believe that Apples' newest "Console beating" CPUs are available for phones, Apples' press release [[4]](https://www.apple.com/newsroom/2018/10/new-ipad-pro-with-all-screen-design-is-most-advanced-powerful-ipad-ever/) only contained a reference to the chip being available in the newest Ipad.
 
 Mobile devices can reach performance bottlenecks due to memory, computational power, and rendering process. To avoid these bottlenecks, an application may need to be optimised in design, limited in execution, or have some features removed entirely.
 
@@ -47,8 +47,9 @@ transparent textures
 Per device settings
 
 ## Battery Considerations
-Due to mobile devices operating off of batteries, considerations must also be made for this as excessive use of operations or running very taxing applications can have an adverse effect on battery life, so this must be also be taken into consideration when creating programs. Applications have been created that make use of voltage sensors and existing knowledge of how the batteries discharge have been created so that individual components such as the CPU and GPU can be adjusted accordingly[5].   
+Due to mobile devices operating off of batteries, considerations must also be made for this as excessive use of operations or running very taxing applications can have an adverse effect on battery life, so this must be also be taken into consideration when creating programs. Applications have been created that make use of voltage sensors and existing knowledge of how the batteries discharge have been created so that individual components such as the CPU and GPU can be adjusted accordingly [[5]](https://pdfs.semanticscholar.org/f93f/0947880466ba2548e570a746a49febc9cbaf.pdf).   
 
+## References
 
 [1]https://www.quora.com/Are-smartphone-processors-finally-comparable-to-PC-processors-in-terms-of-performance
 
