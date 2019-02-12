@@ -51,12 +51,12 @@ Due to mobile devices operating off of batteries, considerations must also be ma
 
 ## References
 
-[1]https://www.quora.com/Are-smartphone-processors-finally-comparable-to-PC-processors-in-terms-of-performance
+[1] https://www.quora.com/Are-smartphone-processors-finally-comparable-to-PC-processors-in-terms-of-performance
 
-[2]https://www.quora.com/How-do-modern-mobile-GPU-compare-to-desktop-ones
+[2] https://www.quora.com/How-do-modern-mobile-GPU-compare-to-desktop-ones
 
-[3]https://www.howtogeek.com/393139/mobile-cpus-are-now-as-fast-as-your-desktop-pc/
+[3] https://www.howtogeek.com/393139/mobile-cpus-are-now-as-fast-as-your-desktop-pc/
 
-[4]https://www.apple.com/newsroom/2018/10/new-ipad-pro-with-all-screen-design-is-most-advanced-powerful-ipad-ever/
+[4] https://www.apple.com/newsroom/2018/10/new-ipad-pro-with-all-screen-design-is-most-advanced-powerful-ipad-ever/
 
-[5]https://pdfs.semanticscholar.org/f93f/0947880466ba2548e570a746a49febc9cbaf.pdf
+[5] https://pdfs.semanticscholar.org/f93f/0947880466ba2548e570a746a49febc9cbaf.pdf
