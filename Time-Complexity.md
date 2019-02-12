@@ -12,7 +12,7 @@ To ensure that time complexity can be measured reliably without external factors
 
 # Time Complexities & Algorithms
 
-Knowing each of the following time complexities will help to asses whether code will scale effectively, it is also incredible useful to view different solutions to the same problem as you can better determine which one will perform better [4] To recap time complexity determines how well an algorithm performs regardless of the machine it is run on. 
+Knowing each of the following time complexities will help to asses whether code will scale effectively, it is also incredible useful to view different solutions to the same problem as you can better determine which one will perform better [4]. To recap time complexity determines how well an algorithm performs regardless of the machine it is run on. 
 
 
 
