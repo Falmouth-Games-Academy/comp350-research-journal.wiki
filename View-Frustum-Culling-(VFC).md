@@ -20,9 +20,9 @@ Frustum Culling can be performed in several different ways but all methods requi
 
 As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [[1]](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/frustum-culling-r4613/).
 
-### Discrete Orientation Polytope (k-DOP)
+### Discrete Orientation Polytope (k-DOP) & Bounding Volume Hierarchy Trees
 
-
+k-DOPs are a convex polytope whose facets are determined by halfspaces whose outward normals come from a small fixed set of k orientations [9]. They are the most accurate bounding boxes as they are created around the meshes they represent. They can then be assigned a bounding volume hierarchy tree (BV-Tree), the update cost of which directly influenced speed of collision detection [10]. Many ways to increase the speed iof which have been researched as shown by J.T Klosowski et al [9] &  W. Zhao et al [10].
 
 ### Streaming SIMD Extensions (SSE)
 Another Approach is SSE (Streaming SIMD Extensions) [[5]](https://www.intel.co.uk/content/www/uk/en/support/articles/000005779/processors.html). SSE includes in its architecture eight 128 bit registers and set of instructions to perform any operations on them. With this approach, 4 different objects are assessed at once, meaning that, theoretically this will give a 4x increase in performance, However, it appears that SSE actually gives a 3x increase [[1]](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/frustum-culling-r4613/). As you can see the OBB bounding box is a much better approximation of the shape and thus a more precise culling, but it also requires is also performs much worse than the AABB bounding box [[1]](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/frustum-culling-r4613/). If we then split this task across multiple cores using multi-threading we can actually achieve up to roughly an 8x increase in performance [[1]](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/frustum-culling-r4613/).
@@ -53,5 +53,7 @@ Frustum culling's importance has grown in recent years as large open world games
 [8] Slater, Mel, and Yiorgos Chrysanthou. ["View volume culling using a probabilistic caching scheme."](http://www.academia.edu/download/46463900/View_Volume_Culling_Using_a_Probabilisti20160614-8954-y1btyl.pdf) *Proceedings of the ACM symposium on Virtual reality software and technology*. ACM, 1997.
 
 [9] Klosowski, J.T., Held, M., Mitchell, J.S., Sowizral, H. and Zikan, K., 1998. Efficient collision detection using bounding volume hierarchies of k-DOPs. IEEE Transactions on Visualization & Computer Graphics, (1), pp.21-36.
+
+[10] Zhao, W. and Li, L., 2011, August. A New K-DOPs Collision Detection Algorithms Improved by GA. In International Conference on Wireless Communications and Applications (pp. 58-68). Springer, Berlin, Heidelberg.
 
 
