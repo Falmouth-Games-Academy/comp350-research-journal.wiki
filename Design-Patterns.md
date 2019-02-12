@@ -8,7 +8,7 @@ An anti-pattern is a common response to a problem that is ineffective and actual
 
 According to the authors of _Design Patterns_ there must be at least two key elements present to say for sure than anti-pattern is indeed an anti-pattern and not just a bad habit.
 
-1. "A commonly used process, structure, or pattern of action that despite initially appearing to be appropriate and effective response to a problem, has more bad consequences than good".
+1. "A commonly used process, structure, or pattern of action that despite initially appearing to be an appropriate and effective response to a problem, has more bad consequences than good".
 2. "Another solution exists that is documented, repeatable, and proven to be effective."
 
 This is very similar to [[accidental complexity]] for example a developer making a problem for themselves by using a commonly used process that seems appropriate.
