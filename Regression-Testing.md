@@ -12,6 +12,9 @@ The retest-all technique is time-consuming because it requires reusing all tests
 Selective testing is used to analyze the impact of new code added to the existing code of the software. 
 This technique reduces the retesting and effort cost by utilising a subset of the current experiments. For example, a test unit will be re-run if there is a change implemented into the program entities such as functions and variables. [3]
 
+### Progressive
+Progressive testing, also known as incremental testing, involves testing modules in an incremental order. This means we start by completely testing one module, then test this module and the next module together as one module, and so on. The purpose of this type of testing is to give feedback after implementing one new module. [5]
+
 Regression test selection
 
 Test case prioritization (General prioritization and version specific prioritization)
@@ -28,6 +31,7 @@ Hybrid
 
 [4] - https://reqtest.com/testing-blog/regression-testing-types-techniques-tools/
 
+[5] - http://www.softwaretestingandistqb.com/what-is-progressive-testing/
 
 
 💯 
