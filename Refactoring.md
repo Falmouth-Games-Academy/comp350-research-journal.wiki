@@ -2,9 +2,9 @@
 
 ## What is Refactoring?
 
-_"Refactoring is the process of changing a software system in such a way that it does not alter the external behaviour of the code yet improves its internal structure."_ [[1]](https://www.amazon.com/Refactoring-Improving-Design-Existing-Code-dp-0201485672/dp/0201485672/ref=mt_hardcover?_encoding=UTF8&me=&qid=) The definition provided by E. Murphy-Hill et all [2]  does not include the requirement that for something to be considered refactoring the codes internal structure must be improved. In most cases, it could be assumed refactoring may be done to improve the internal structure of the program. As the term improve is subjective individuals may find it hard to agree on what constitutes a code refactor and what does not.
+_"Refactoring is the process of changing a software system in such a way that it does not alter the external behaviour of the code yet improves its internal structure."_ [[1]](https://www.amazon.com/Refactoring-Improving-Design-Existing-Code-dp-0201485672/dp/0201485672/ref=mt_hardcover?_encoding=UTF8&me=&qid=) The definition provided by E. Murphy-Hill et all [[2]](https://ieeexplore.ieee.org/document/6112738)  does not include the requirement that for something to be considered refactoring the codes internal structure must be improved. In most cases, it could be assumed refactoring may be done to improve the internal structure of the program. As the term improve is subjective individuals may find it hard to agree on what constitutes a code refactor and what does not.
 
-Refactoring code is an almost essential part of software development, this can be due to a number of reasons. Usually code is refactored to improve it's readability, but it can also be refactored to improve performance.
+Refactoring code is an almost essential part of software development, this can be due to a number of reasons. Usually, code is refactored to improve its readability, but it can also be refactored to improve performance.
 
 ## Examples of Refactoring
 A rather simple example of refactoring code could be changing multiple if and else if statements into a switch case, or make a dictionary which could be
@@ -85,15 +85,15 @@ string exampleFunction(int example)
 
 ## Switch vs if/else performance
 
-Benchmark tests between switch and if statements can be found to be 25% faster [3]. Typically, a compiler deals with switch statements by building a jump table in the assembly code and using that to determine the appropriate route instead of using comparators like if/else [4]. However, for small cases this may be less efficient than the compare and jump branch table approach of if/else interpreted by a compiler.
+Benchmark tests between switch and if statements can be found to be 25% faster [[3]](http://www.blackwasp.co.uk/speedtestifelseswitch.aspx). Typically, a compiler deals with switch statements by building a jump table in the assembly code and using that to determine the appropriate route instead of using comparators like if/else [[4]](https://stackoverflow.com/questions/36650039/switch-vs-if-else-performance). However, for small cases, this may be less efficient than the compare and jump branch table approach of if/else interpreted by a compiler.
 
-Regardless, unless dealing with extraordinarily large numbers of input variables, this performance increase is so small that maintainability and readability should take precedence [5, 6]. While academically interesting, such micro optimisation is what Knuth refers to when stating *premature optimisation is the root of all evil* (see [[Profiling]]).
+Regardless, unless dealing with extraordinarily large numbers of input variables, this performance increase is so small that maintainability and readability should take precedence [[5]](https://www.geeksforgeeks.org/switch-vs-else/) [[6]](https://stackoverflow.com/questions/2086529/what-is-the-relative-performance-difference-of-if-else-versus-switch-statement-i). While academically interesting, such micro optimisation is what Knuth refers to when stating *premature optimisation is the root of all evil* (see [[Profiling]]).
 
 ## References
 
-[[1]](https://www.amazon.com/Refactoring-Improving-Design-Existing-Code-dp-0201485672/dp/0201485672/ref=mt_hardcover?_encoding=UTF8&me=&qid=) - Fowler, M., 2018. Refactoring: improving the design of existing code. Addison-Wesley Professional. 
+[1] Fowler, M., 2018. [Refactoring: improving the design of existing code.](https://www.amazon.co.uk/Refactoring-Improving-Design-Existing-Technology/dp/0201485672), Addison-Wesley Professional. 
 
-[2] E. Murphy-Hill, C. Parnin, and A. P. Black, “How we refactor, and how we know it,” IEEE Transactions on Software Engineering, vol. 38, no. 1, pp. 5–18, 2012.
+[2] E. Murphy-Hill, C. Parnin, and A. P. Black, “How we refactor, and how we know it”(https://ieeexplore.ieee.org/document/6112738), IEEE Transactions on Software Engineering, vol. 38, no. 1, pp. 5–18, 2012.
 
 [3] BlackWasp - [Speed Test: Switch vs If-Else-If](http://www.blackwasp.co.uk/speedtestifelseswitch.aspx), accessed on 10th Febuary 2019.
 
