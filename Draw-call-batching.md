@@ -3,10 +3,10 @@ To draw a game object the engine issues a draw call to the graphics API. Draw ca
 ## Dynamic batching
 Dynamic batching is a Unity feature which can be split into being able to work on Meshes and the other bit being able to do particle systems, line renderers and trail renderers due to it working differently for meshes [[1]](https://docs.unity3d.com/Manual/DrawCallBatching.html). Dynamic batching tends only to be an advantage if the work required is less than that of doing a draw call. It works by using gameobject vertices and turns them into world space using the CPU. One of the main factors that depends on the resource requirements is the graphics API that is used by the user. The example listed [[1]](https://docs.unity3d.com/Manual/DrawCallBatching.html) is how consoles often can't make advantage of using dynamic batching because the call overheard tends to be too low.
 
+For meshes dynamic batching is only applied to meshes with less than 900 vertex attributes and less than 300 vertices. 
+
 ## Static batching
 Static batching is an optimisation that reduces draw calls for static game objects that share the same material. It works by grouping together the static game objects and building one shared vertex and index buffer for them. Compared to using dynamic batching, it will improve CPU performance since it doesn't transform vertices on the CPU, however, it uses more memory [[1]](https://docs.unity3d.com/Manual/DrawCallBatching.html). A drawback of static batching is that if any part of the static group of objects is visible the whole group will be rendered, which could impact the performance quite a lot [[2]](https://www.unity3dtips.com/unity-batching-dynamic-vs-static/). Sometimes static batching is not worth using because the memory cost will be too high, for example making the trees static in a forest level would use a lot of memory [[1]](https://docs.unity3d.com/Manual/DrawCallBatching.html).
-
-For meshes dynamic batching is only applied to meshes with less than 900 vertex attributes and less than 300 vertices. 
 
 ## Batch size limitations
 
