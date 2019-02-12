@@ -18,16 +18,27 @@ This is very similar to [[accidental complexity]] for example a developer making
 ### Software Design
 
 Abstraction Inversion 
+
 Ambiguous Viewpoint
+
 Big ball of mud
+
 Database-as-IPC
+
 Gold plating
+
 Inner-platform effect
+
 Input kludge
+
 Interface bloat
+
 Magic push button
+
 Race Hazard
+
 Stovepipe system
+
 Inside out
 
 
