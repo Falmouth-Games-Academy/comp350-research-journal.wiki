@@ -23,3 +23,4 @@ The first rule of optimisation is to do less work - Gareth Lewis
 * [[Time Complexity]]
 * [[Unit-Testing]]
 * [[Regression Testing]]
+* [[Identifying Code Smells]]
