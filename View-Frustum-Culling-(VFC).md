@@ -10,6 +10,8 @@ Frustum culling is the process of removing objects which are outside the cameras
 In this image, you can see that the green and yellow images are loaded, while the red images do not get loaded after being culled using viewing frustum techniques [[2]](http://www.lighthouse3d.com/tutorials/view-frustum-culling/). The red objects are not rendered due to more of the shape being outside the arc than in.
 The green sphere, although not visible to the camera, is still loaded in which results in unnecessary CPU memory being taken up. This can be rectified by using Frustum culling in conjunction with something like [Occlusion culling](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Occlusion-Culling) and [Back Face Culling](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Back-Face-Culling).
 
+![Gif](https://66.media.tumblr.com/2ed58f4e212197f03ab9f107252ecbf4/tumblr_inline_oqh1i08n6s1tm46jo_500.gif)
+
 ## Methods of Frustum Culling
 
 ### AABB & OBB methods
