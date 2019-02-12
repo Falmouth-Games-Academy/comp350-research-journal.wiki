@@ -91,7 +91,9 @@ Regardless, unless dealing with extraordinarily large numbers of input variables
 
 ## Should I refactor?
 
-Refactoring code can take a lot of time for much larger scale programs, this can also be very costly as it can takes developer time to make the changes and the new version of the code may not necessarily be an improvement. It can also lead to system downtime in some cases which can also be quite costly. Research carried out by R. Leitch et al. discusses ways to understand the economic value of refactoring and give a better idea of how much value will actually be added through refactoring [[8]](https://pdfs.semanticscholar.org/5e3f/7ddfacfe4aec50094334f457ae255c6a2260.pdf).
+Refactoring code can take a lot of time for much larger scale programs, this can also be very costly as it can takes developer time to make the changes and the new version of the code may not necessarily be an improvement. It can also lead to system downtime in some cases which can also be quite costly. Research carried out by R. Leitch et al. discusses ways to understand the economic value of refactoring and give a better idea of how much value will actually be added through refactoring [[8]](https://pdfs.semanticscholar.org/5e3f/7ddfacfe4aec50094334f457ae255c6a2260.pdf). 
+
+Although Refactoring can be a costly and time consuming process, it is a very important step in the development cycle as it can improve the code base to no end, and things such as Code Smells can make the process of deciding when to refactor much easier(see [[Code Smells]])
 
 ## References
 
