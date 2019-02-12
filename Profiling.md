@@ -49,6 +49,8 @@ If we look at video games we find that some games are more CPU intensive while o
 ## Call Count
 The call count measures the number of times a function has been called another object or function. This metric can be used to identify the most commonly called functions in your code. Knowing which functions are called most often will allow you to identify where to focus your time optimising. Optimising code that is rarely executed will see less of a return than optimising code that is called often[13]. Knowing which code is most commonly executed allows you to optimise optimally.
 
+The call count is located in the profiler, and becomes most useful for bug detection when it is run while the game is being played. This will help the developer easily identify at what time something gets called. If the call count increases rapidly you know somethings wrong, this is an easy bug to miss that will have a big influence on frame rate.
+
 ## References 
 [1] https://en.wikipedia.org/wiki/Profiling_(computer_programming)
 
