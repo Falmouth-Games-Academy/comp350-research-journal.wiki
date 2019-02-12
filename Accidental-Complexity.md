@@ -9,3 +9,5 @@ Essential complexity on the other hand is some areas  of complexity that cannot 
 [1] https://www.nutshell.com/blog/accidental-complexity-software-design/
 
 [2] Brooks, Frederick P.. “No Silver Bullet Essence and Accidents of Software Engineering.” Computer 20 (1986): 10-19.
+
+* [[Home]]
