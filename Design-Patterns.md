@@ -1,6 +1,6 @@
 # Design Patterns
 
-A design pattern is the re-usable form of a solution to a design problem. The main field it was introduced into was architecture by Christopher Alexander [[1]](http://ocw.knu.edu.tw/sysdata/doc/1/1b24102d69091f2d/pdf.pdf) but has now been adapted for other fields most notably computer science [[2]](https://www.amazon.co.uk/Design-patterns-elements-reusable-object-oriented/dp/0201633612).
+A design pattern is the re-usable form of a solution to a design problem. The main field it was introduced into was architecture by Christopher Alexander [[1]](http://ocw.knu.edu.tw/sysdata/doc/1/1b24102d69091f2d/pdf.pdf), but has now been adapted for other fields most notably computer science [[2]](https://www.amazon.co.uk/Design-patterns-elements-reusable-object-oriented/dp/0201633612).
 
 ## Anti Patterns
 
