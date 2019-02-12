@@ -1,10 +1,10 @@
-Occlusion culling is a method of optimisation where the scene does not render in images that cannot be seen by the camera. An example of this is if the camera is looking at a cup against a wall, the area of the wall which has been blocked by the cup would not be rendered. This reduces the number of objects drawn in a scene and is very popular for mobile devices [1,3], more on [[Mobile device optimisation]] here.
+Occlusion culling is a method of optimisation where the scene does not render in images that cannot be seen by the camera. An example of this is if the camera is looking at a cup against a wall, the area of the wall which has been blocked by the cup would not be rendered. This reduces the number of objects drawn in a scene and is very popular for mobile devices [[1]](http://www.gamasutra.com/view/feature/131801/occlusion_culling_algorithms.php) [[3]](https://developer.arm.com/graphics/resources/faqs). More on [[Mobile device optimisation]] here.
 
-Modern graphics engines will draw objects which are furthest from the camera first and then work its way towards the camera location drawing closer objects over further away objects, this is called overdraw [4]. Unity and Unreal offer the ability for occlusion culling with some manual setup[2,4]. Note that occlusion culling is similar but not the same as frustum culling, which deals with objects out of the cameras viewing arc.
+Modern graphics engines will draw objects which are furthest from the camera first and then work its way towards the camera location drawing closer objects over further away objects, this is called overdraw [[4]](https://docs.unity3d.com/Manual/OcclusionCulling.html). Unity and Unreal offer the ability for occlusion culling with some manual setup [[2]](https://docs.unrealengine.com/en-us/Engine/Rendering/VisibilityCulling) [[4]](https://docs.unity3d.com/Manual/OcclusionCulling.html). Note that occlusion culling is similar but not the same as frustum culling, which deals with objects out of the cameras viewing arc.
 
-Occlusion culling requires two steps. First, for a given viewpoint, we must select a small set of good occluders to use. Second, given good occluders, we must use them to cull away occluded portions of the scene [7].
+Occlusion culling requires two steps. First, for a given viewpoint, we must select a small set of good occluders to use. Second, given good occluders, we must use them to cull away occluded portions of the scene [[7]](https://wwwx.cs.unc.edu/~geom/papers/documents/technicalreports/tr96052.pdf).
 
-![Visibility culling techniques](https://www.researchgate.net/profile/Yiorgos_Chrysanthou/publication/2440562/figure/fig1/AS:279806554984453@1443722489691/Three-types-of-visibility-culling-techniques-1-View-Frustum-Culling-2-back-face.png "Visibility culling techniques") [8]
+![Visibility culling techniques](https://www.researchgate.net/profile/Yiorgos_Chrysanthou/publication/2440562/figure/fig1/AS:279806554984453@1443722489691/Three-types-of-visibility-culling-techniques-1-View-Frustum-Culling-2-back-face.png "Visibility culling techniques") [[8]](https://www.researchgate.net/publication/2440562_A_Survey_of_Visibility_for_Walkthrough_Applications).
 
 Also see [[Back Face Culling]].
 
@@ -13,7 +13,7 @@ When using occlusion culling there are several ways that developers can use cull
 
 Another way is top delegate everything to the GPU. This means making the GPU as independent from the CPU, making the GPU handle the culling and rendering without the CPU. This method provides good results, both for dynamic and static geometry with minimal lag. But on the negative side, this technique requires modern hardware with some serious computing ability, which is why you would see it being used for games that are made for a top-level piece of kit.
 
-Another technique would be to use a precomputed way, which is used most commonly for mobile phones as they don’t have the computing power compared to a gaming PC or even a console, which makes real-time occlusion culling look comfortable. On certain devices UE4 doesn’t use the GPU or the CPU at all, instead it falls back to an older technique using ‘precomputed visibility volumes’, where the scene is divided into several cells, and a set of visible geometry is calculated offline beforehand for each one. The culling is then performed at run time by checking the location of which cell the player is inside and then retrieving the list of non-occluded meshes. The major disadvantage of this technique is that to doesn’t work well with large levels/maps, the larger the map, the more cells are needed which has a major impact on performance [12]. This method can be very effective in a closed map split into corridors or small rooms. A well known example is Quake. A developer revealed in a post-mortem that they changed the rendering problem of different viewpoints of different rooms to a clipping problem of potentially visable sets(other rooms) [13].
+Another technique would be to use a precomputed way, which is used most commonly for mobile phones as they don’t have the computing power compared to a gaming PC or even a console, which makes real-time occlusion culling look comfortable. On certain devices UE4 doesn’t use the GPU or the CPU at all, instead it falls back to an older technique using ‘precomputed visibility volumes’, where the scene is divided into several cells, and a set of visible geometry is calculated offline beforehand for each one. The culling is then performed at run time by checking the location of which cell the player is inside and then retrieving the list of non-occluded meshes. The major disadvantage of this technique is that to doesn’t work well with large levels/maps, the larger the map, the more cells are needed which has a major impact on performance [[12]](https://www.gamesindustry.biz/articles/2016-12-07-overview-on-popular-occlusion-culling-techniques). This method can be very effective in a closed map split into corridors or small rooms. A well known example is Quake. A developer revealed in a post-mortem that they changed the rendering problem of different viewpoints of different rooms to a clipping problem of potentially visable sets(other rooms) [[13]](https://www.youtube.com/watch?v=1AUxDCHaw84).
 
 
 ## Z-Culling
@@ -39,12 +39,14 @@ for (each pixel in polygon's projection)
     }
 }
 ```
-[5]
+[[5]](https://www.geeksforgeeks.org/z-buffer-depth-buffer-method/)
 
-As this algorithm must examine every triangle in the input scene, z-buffering can consume a significant fraction of graphics processing. One way to avoid needlessly processing invisible portions of the scene is to use an occlusion culling algorithm to discard invisible polygons early in the graphics pipeline [6]. The graphics pipeline of Unity follows the structure suggested by [6]. In Unity, only objects that are visible get sent to the render[9]. From this, we can assume that in Unity Occlusion culling is done on the CPU, not the GPU. The problem with CPU based occlusion culling is CPUs cannot do rasterisation as fast as GPUs[10] however, the common issue with GPU based occlusion culling is syncing the data from the GPU back to the CPU[10]. A development blog by Bazhenovc[11] details a way to overcome this by using a method called reprojection. Reprojection uses depth buffer values from previous frames to cull objects from the current frame[11]. However, this can create visual errors when trying to render a fast moving camera. 
+As this algorithm must examine every triangle in the input scene, z-buffering can consume a significant fraction of graphics processing. One way to avoid needlessly processing invisible portions of the scene is to use an occlusion culling algorithm to discard invisible polygons early in the graphics pipeline [[6]](https://www.cs.princeton.edu/courses/archive/spring01/cs598b/papers/coorg97.pdf). The graphics pipeline of Unity follows the structure suggested by [[6]](https://www.cs.princeton.edu/courses/archive/spring01/cs598b/papers/coorg97.pdf). In Unity, only objects that are visible get sent to the render [[9]](https://docs.unity3d.com/Manual/OcclusionCulling.html
+). From this, we can assume that in Unity Occlusion culling is done on the CPU, not the GPU. The problem with CPU based occlusion culling is CPUs cannot do rasterisation as fast as GPUs[10] however, the common issue with GPU based occlusion culling is syncing the data from the GPU back to the CPU [[10]](https://interplayoflight.wordpress.com/2017/11/15/experiments-in-gpu-based-occlusion-culling/). A development blog by Bazhenovc [[11]](https://bazhenovc.github.io/blog/post/gpu-driven-occlusion-culling-slides-lif/) details a way to overcome this by using a method called reprojection. Reprojection uses depth buffer values from previous frames to cull objects from the current frame [[11]](https://bazhenovc.github.io/blog/post/gpu-driven-occlusion-culling-slides-lif/). However, this can create visual errors when trying to render a fast moving camera. 
 
-Consideration should also be given as to when z-testing or occlusion culling is performed. If this is one of the final steps of the pipeline, then other graphics processing, like shading or texture mapping, will have wasted computation time on invisible portions of the scene [6].
+Consideration should also be given as to when z-testing or occlusion culling is performed. If this is one of the final steps of the pipeline, then other graphics processing, like shading or texture mapping, will have wasted computation time on invisible portions of the scene [[6]](https://www.cs.princeton.edu/courses/archive/spring01/cs598b/papers/coorg97.pdf).
 
+## References
 
 [1] Gamasutra, [Occlusion culling algorithms](http://www.gamasutra.com/view/feature/131801/occlusion_culling_algorithms.php), accessed on 5th Febuary 2019.
 
@@ -62,12 +64,12 @@ Consideration should also be given as to when z-testing or occlusion culling is 
 
 [8] Cohen-Or, Daniel, et al. ["A survey of visibility for walkthrough applications."](https://www.researchgate.net/publication/2440562_A_Survey_of_Visibility_for_Walkthrough_Applications) *IEEE Transactions on Visualization and Computer Graphics* 9.3 (2003): 412-431.
 
-[9]https://docs.unity3d.com/Manual/OcclusionCulling.html
+[9] https://docs.unity3d.com/Manual/OcclusionCulling.html
 
-[10]https://interplayoflight.wordpress.com/2017/11/15/experiments-in-gpu-based-occlusion-culling/
+[10] https://interplayoflight.wordpress.com/2017/11/15/experiments-in-gpu-based-occlusion-culling/
 
-[11]https://bazhenovc.github.io/blog/post/gpu-driven-occlusion-culling-slides-lif/
+[11] https://bazhenovc.github.io/blog/post/gpu-driven-occlusion-culling-slides-lif/
 
-[12]https://www.gamesindustry.biz/articles/2016-12-07-overview-on-popular-occlusion-culling-techniques
+[12] https://www.gamesindustry.biz/articles/2016-12-07-overview-on-popular-occlusion-culling-techniques
 
 [13] Excerpt: [Quake Postmortem - Optimizing Level Viewing](https://www.youtube.com/watch?v=1AUxDCHaw84), accessed 11th Febuary 2019.
