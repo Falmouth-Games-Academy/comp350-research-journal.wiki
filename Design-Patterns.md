@@ -11,6 +11,8 @@ According to the authors of _Design Patterns_ there must be at least two key ele
 1. "A commonly used process, structure, or pattern of action that despite initially appearing to be appropriate and effective response to a problem, has more bad consequences than good".
 2. "Another solution exists that is documented, repeatable, and proven to be effective."
 
+
+
 [1] Alexander, Christopher (1977). A Pattern Language: Towns, Buildings, Construction. Oxford University Press. ISBN 0-19-501919-9.
 
 [2] Gamma, Helm, Johnson & Vlissides (1994). Design Patterns (the Gang of Four book). Addison-Wesley. ISBN 0-201-63361-2. (Note: there is debate about whether the "Gang of Four" book actually contains any patterns in the Alexandrian's sense.)
