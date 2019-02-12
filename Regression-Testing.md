@@ -13,6 +13,7 @@ Hybrid
 [[2]](https://en.wikipedia.org/wiki/Regression_testing)
 
 [1] - https://searchsoftwarequality.techtarget.com/definition/regression-testing
+
 [2] - https://en.wikipedia.org/wiki/Regression_testing
 
 💯 
