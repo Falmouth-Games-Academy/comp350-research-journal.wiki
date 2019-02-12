@@ -55,6 +55,12 @@ Another good example of good tools aiding development was The Chinese Room's Amn
 
 One of the primary successes for The Chinese Room's Amnesia: A Machine for Pigs was the solid inter team communication. The core development team's ability to work well together with minimal man-management required was one of the most obvious successes of the development, and without doubt influenced the quality and cohesiveness of the final product. Multiple members of the team had previously worked together on past projects such as the Half-Life 2 mod Off Limits, which meant there was an established rapport between them. It was then very simple for the more junior staff to find their own suitable fit within the team[[15]](http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php).
 
+### Porting to iOS
+
+When first making The Witness they already encountered some memory footprint issues with their lightmaps and that was when the game was being made for Computers [[17]](http://www.ludicon.com/castano/blog/2016/09/lightmap-compression-in-the-witness/). So when they decided to port it to a platform requires an even smaller memory footprint they had to look for further ways to optimise their lightmap technology [[18]](http://www.ludicon.com/castano/blog/2017/10/lightmap-optimizations-ios/). With a game whose gameplay highly relies on how things look the team had to be extremely careful with the entire porting process [[19]](https://www.gamespot.com/articles/the-witness-dev-on-overhauling-the-game-for-mobile/1100-6453873/). For the final iOS release the developers were able to reduce the lightmap memory footprint by 83% which the achieved by doing least squares vertex baking [[20]](https://www.cs.utah.edu/~ladislav/kavan11least/kavan11least.pdf).
+
+![PCvsMobile](https://i.imgur.com/1wRpHOj.png)
+
 ### References
 
 [1] http://lvictorino.com/blog/write-post-mortems.html
@@ -86,5 +92,13 @@ One of the primary successes for The Chinese Room's Amnesia: A Machine for Pigs 
 [15] Gamasutra, [Postmortem: The Chinese Room's Amnesia: A Machine for Pigs](http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php), accessed 12th February 2019
 
 [16] [HLP2 Engine Documentation](https://wiki.frictionalgames.com/hpl2/start)
+
+[17] [Lightmap Compression in The Witness](http://www.ludicon.com/castano/blog/2016/09/lightmap-compression-in-the-witness/)
+
+[18] [Lightmap optimizations for iOS](http://www.ludicon.com/castano/blog/2017/10/lightmap-optimizations-ios/)
+
+[19] [The Witness Dev On Overhauling The Game For Mobile, And Playing A Ton Of PUBG](https://www.gamespot.com/articles/the-witness-dev-on-overhauling-the-game-for-mobile/1100-6453873/)
+
+[20] ["Least Squares Vertex Baking", L. Kavan ](https://www.cs.utah.edu/~ladislav/kavan11least/kavan11least.pdf)
 
 * [[Home]]
