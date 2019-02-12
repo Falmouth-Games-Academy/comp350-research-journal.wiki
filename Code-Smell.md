@@ -13,7 +13,7 @@ Smells can occur throughout all of source code both in and out of classes. They 
 
 * Duplicated Code - Duplicated code should ideally be kept to a minimum. Duplication typically occurs when multiple programmers are working on different parts of the same program [[7]](https://refactoring.guru/smells/duplicate-code ). This can lead to similar looking code and as a result waste time and resources, even more so in bigger projects. Another example of duplication is when parts of the code look different but perform the same job, e.g. different variable names and addition/removal of code. 
 
-* Dead Code - if it isn't being used, it doesn't need to be there!
+* Dead Code - if it isn't being used, it doesn't need to be there! Dead code is a section of code in a program that gets executed but never used, effectively wasting computation time and memory. Such examples include: unused variables, dead functions and unreachable statements [[8]](https://www.aivosto.com/articles/deadcode.html). Dead code usually happens as a result of code changing (obsolete functions, replaced constants, etc.) and reusage (copying old code in new foundation) as programs are often maintained, fixed and developed further [[8]](https://www.aivosto.com/articles/deadcode.html).
 
 * Inconsistent Naming Convention - a standard set of terms should be used in your code to ensure that it can be interpreted clearly and easily. 
 
@@ -28,4 +28,5 @@ For more information on this, see [Identifying Code Smells](https://github.com/F
 [4] https://sourcemaking.com/refactoring/smells     
 [5] https://martinfowler.com/bliki/CodeSmell.html     
 [6] https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Identifying-Code-Smells     
-[7] https://refactoring.guru/smells/duplicate-code     
+[7] https://refactoring.guru/smells/duplicate-code    
+[8] https://www.aivosto.com/articles/deadcode.html      
