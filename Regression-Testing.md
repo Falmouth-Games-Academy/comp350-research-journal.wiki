@@ -15,6 +15,9 @@ This technique reduces the retesting and effort cost by utilising a subset of th
 ### Progressive
 Progressive testing, also known as incremental testing, involves testing modules in an incremental order. This means we start by completely testing one module, then test this module and the next module together as one module, and so on. The purpose of this type of testing is to give feedback after implementing one new module. [5]
 
+### Complete
+Complete regression testing is a good technique to use when multiple changes have been made to the existing code. This type of testing is especially useful when the new change has an impact on the root code of the application. Complete testing is also very useful for identifying unexpected bugs and issues. Once this testing is done, the system can be made available to the user. [3]
+
 Regression test selection
 
 Test case prioritization (General prioritization and version specific prioritization)
