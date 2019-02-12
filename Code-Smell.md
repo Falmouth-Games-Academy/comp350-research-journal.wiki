@@ -21,7 +21,7 @@ Smells can occur throughout all of source code both in and out of classes. They 
 
 For more information on this, see [Identifying Code Smells](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Identifying-Code-Smells).
 
-### References
+## References
 [1] https://en.wikipedia.org/wiki/Code_smell     
 [2] http://wiki.c2.com/?CodeSmell     
 [3] https://blog.codinghorror.com/code-smells/     
@@ -29,4 +29,5 @@ For more information on this, see [Identifying Code Smells](https://github.com/F
 [5] https://martinfowler.com/bliki/CodeSmell.html     
 [6] https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Identifying-Code-Smells     
 [7] https://refactoring.guru/smells/duplicate-code    
-[8] https://www.aivosto.com/articles/deadcode.html      
+[8] https://www.aivosto.com/articles/deadcode.html  
+[9] https://refactoring.guru/smells/long-method    
