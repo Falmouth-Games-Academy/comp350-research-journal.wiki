@@ -6,8 +6,18 @@ Accidental complexity is when a developer unintentionally makes a problem for th
 
 Essential complexity on the other hand is some areas  of complexity that cannot be reduced, for example in Fred Brooks book [2] he says that if a program needs to do 30 things then those 30 things are essential. 
 
+Essential complexity is a measurement developed by Thomas McCabe to see how well structured a program is. It measures entry points termination points and nondeductible nodes. The closer to 1 the value is, the better structured the program is [3].
+
+Another example of essential complexity is the "Hello World" program at present time would take around 10 seconds to write and compile now. But in the 1960s the compile time would take a lot longer due to technology but the code would not be that much different [5].
+
+Another example by Jon Harrop [4] was that over 40 developers were needed to do this project and it took 15 years whereas he
 [1] https://www.nutshell.com/blog/accidental-complexity-software-design/
 
 [2] Brooks, Frederick P.. “No Silver Bullet Essence and Accidents of Software Engineering.” Computer 20 (1986): 10-19.
 
+[3] https://www.ibm.com/support/knowledgecenter/en/SS3JHP_6.1.0/com.ibm.raa.analyze.doc/common/cesscom.html
+
+[4] http://flyingfrogblog.blogspot.com/2015/11/c-vs-c-performance-deleted.html
+
+[5] https://medium.com/background-thread/accidental-and-essential-complexity-programming-word-of-the-day-b4db4d2600d4
 * [[Home]]
