@@ -8,6 +8,7 @@ Welcome to the comp350-research-journal wiki for optimisation!
 * [[Back-Face Culling]]
 * [[Big O notation]]
 * [[Compression]]
+* [[Dirty Flag]]
 * [[Draw call batching]]
 * [[Dynamic Optimisation]]
 * [[Identifying-Code-Smells]]
