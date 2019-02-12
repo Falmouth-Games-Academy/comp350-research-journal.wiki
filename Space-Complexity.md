@@ -16,7 +16,7 @@ Much like [[Time Complexity]], the [[Space complexity]]  of an algorithm can als
 
 ## References
 
-[[1]](https://books.google.co.uk/books?id=vdZ4Bm-LnHMC&lpg=PR5&ots=dnumo-wAe5&dq=W.%20Kuo%20and%20M.%20J.%20Zuo%2C%20Optimal%20reliability%20modeling%3A%20principles%20and%20applications.%20John%20Wiley%20%26%20Sons%2C%202003%20%2C%20p.%2062&lr&pg=PR5#v=onepage&q&f=false) - W. Kuo and M. J. Zuo, Optimal reliability modeling: principles and applications. John Wiley & Sons, 2003 , p. 62.
+[1] W. Kuo and M. J. Zuo, [Optimal reliability modeling: principles and applications](https://books.google.co.uk/books?id=vdZ4Bm-LnHMC&lpg=PR5&ots=dnumo-wAe5&dq=W.%20Kuo%20and%20M.%20J.%20Zuo%2C%20Optimal%20reliability%20modeling%3A%20principles%20and%20applications.%20John%20Wiley%20%26%20Sons%2C%202003%20%2C%20p.%2062&lr&pg=PR5#v=onepage&q&f=false), John Wiley & Sons, 2003 , p. 62.
 
 [2] https://www.geeksforgeeks.org/g-fact-86/
 
