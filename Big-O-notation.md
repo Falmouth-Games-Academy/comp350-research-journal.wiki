@@ -12,8 +12,7 @@ Generally, the *efficiency* of an algorithm can be gauged by how long it takes t
 |*O*(*n*^3)|Cubic||
 |*O*(*n*^*c*)|Polynomial (different class for each *c* > 1)||
 |*O*(*c*^*n*)|Exponential (different class for each *c* > 1)|Travelling salesman problem using dynamic programming|
-|*O*(*n*!)|Factorial|Travelling salesman problem via brute force||
-|*O*(*n*^*n*)|Oh shit|| [1] [4]
+|*O*(*n*!)|Factorial|Travelling salesman problem via brute force|| [1] [4]
 
 
 ![Big O cheat sheet](https://ih1.redbubble.net/image.256104184.9408/flat,1000x1000,075,f.jpg "Big O cheat sheet")
