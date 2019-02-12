@@ -47,7 +47,7 @@ Developers used this tool to find a chicken bucket with 1,500,000 triangles and 
 
 ![Exposed Chicken bucket = 1,500,000 triangles](https://i.gyazo.com/c327990d393803836f04d602d4e3f6c1.png "Exposed Chicken bucket = 1,500,000 triangles")
 
-Another good example of good tools aiding development was The Chinese Room's Amnesia: A Machine for Pigs [15](http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php). During the development of this game the  HPL2 engine [[16]](https://wiki.frictionalgames.com/hpl2/start) was easily modifiable by TCR's programmer to create plugins and change the engine to help the team work to their full potential.
+Another good example of good tools aiding development was The Chinese Room's Amnesia: A Machine for Pigs [[15]](http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php). During the development of this game the  HPL2 engine [[16]](https://wiki.frictionalgames.com/hpl2/start) was easily modifiable by TCR's programmer to create plugins and change the engine to help the team work to their full potential[[15]](http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php). 
 
 ### References
 
