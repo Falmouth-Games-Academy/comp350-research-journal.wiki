@@ -1,6 +1,6 @@
 Regression testing is making sure the new changes you've made to a program still works with the older program. There are a series of tests written to ensure the newer version still works with the older one before pushing out updates. When new code is added it can break the already existing code, hence why regression testing is used [[1]](https://searchsoftwarequality.techtarget.com/definition/regression-testing)
 
-![Regression Testing [6]](https://www.guru99.com/images/regressiontestingtypes.png)
+![Regression Testing [6]](https://www.guru99.com/images/regressiontestingtypes.png) [[6]](https://www.guru99.com/regression-testing.html)
 
 Techniques used for regression testing are : 
 
