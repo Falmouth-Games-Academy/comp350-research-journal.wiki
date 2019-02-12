@@ -75,7 +75,6 @@ Developers used this tool to find a chicken bucket with 1,500,000 triangles and 
 
 [14] Gamasutra, [Postmortem: Epic Games' Unreal Tournament](http://www.gamasutra.com/view/feature/131569/postmortem_epic_games_unreal_.php), accessed 11th February 2019.
 
-[15] Gamasutra, [Postmortem: The Chinese Room's Amnesia: A Machine for Pigs] 
-(http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php), accessed 12th February 2019
+[15] Gamasutra, [Postmortem: The Chinese Room's Amnesia: A Machine for Pigs (http://www.gamasutra.com/view/feature/218372/postmortem_the_chinese_rooms_.php), accessed 12th February 2019
 
 * [[Home]]
