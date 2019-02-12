@@ -19,10 +19,13 @@ Smells can occur throughout all of source code both in and out of classes. They 
 
 * Long functions - Could be split into smaller more maintainable functions.
 
+For more information on this, see [Identifying Code Smells](https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Identifying-Code-Smells).
 
 ### References
-* [1] https://en.wikipedia.org/wiki/Code_smell
-* [2] http://wiki.c2.com/?CodeSmell
-* [3] https://blog.codinghorror.com/code-smells/
-* [4] https://sourcemaking.com/refactoring/smells
-* [5] https://martinfowler.com/bliki/CodeSmell.html
+[1] https://en.wikipedia.org/wiki/Code_smell     
+[2] http://wiki.c2.com/?CodeSmell     
+[3] https://blog.codinghorror.com/code-smells/     
+[4] https://sourcemaking.com/refactoring/smells     
+[5] https://martinfowler.com/bliki/CodeSmell.html     
+[6] https://github.com/Falmouth-Games-Academy/comp350-research-journal/wiki/Identifying-Code-Smells     
+[7] https://refactoring.guru/smells/duplicate-code     
