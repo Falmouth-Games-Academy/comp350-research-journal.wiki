@@ -61,4 +61,6 @@ Frustum culling's importance has grown in recent years as large open world games
 
 [10] Zhao, W. and Li, L., 2011, August. A New K-DOPs Collision Detection Algorithms Improved by GA. In International Conference on Wireless Communications and Applications (pp. 58-68). Springer, Berlin, Heidelberg.
 
+[11] [Horizon Zero Dawn, Guerilla Games](https://www.guerrilla-games.com/play/horizon)
+
 
