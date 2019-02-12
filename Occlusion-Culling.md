@@ -6,8 +6,7 @@ Occlusion culling requires two steps. First, for a given viewpoint, we must sele
 
 ![Visibility culling techniques](https://www.researchgate.net/profile/Yiorgos_Chrysanthou/publication/2440562/figure/fig1/AS:279806554984453@1443722489691/Three-types-of-visibility-culling-techniques-1-View-Frustum-Culling-2-back-face.png "Visibility culling techniques") [[8]](https://www.researchgate.net/publication/2440562_A_Survey_of_Visibility_for_Walkthrough_Applications).
 
-![Differences between Frustum Culling and Occlusion Culling]
-(https://66.media.tumblr.com/2ed58f4e212197f03ab9f107252ecbf4/tumblr_inline_oqh1i08n6s1tm46jo_500.gif "Differences between Frustum Culling and Occlusion Culling") 
+![Differences between Frustum Culling and Occlusion Culling](https://66.media.tumblr.com/2ed58f4e212197f03ab9f107252ecbf4/tumblr_inline_oqh1i08n6s1tm46jo_500.gif) 
 
 Also see [[Back Face Culling]] & [[View Frustum Culling (VFC)]].
 
