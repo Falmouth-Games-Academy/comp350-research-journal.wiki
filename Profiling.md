@@ -44,12 +44,10 @@ For example, an application could be memory intensive while barely using the CPU
 
 When making software for specific hardware it is important to understand the strengths and weaknesses of the hardware in order to avoid running into bottlenecks. To make the most out of a strong GPU more work should be allocated to it.
 
-If we look at video games we find that some games are more CPU intensive while others are GPU intensive. According to WePC [[12]](https://www.wepc.com/tips/cpu-gpu-bottleneck/), the games that are more CPU heavy are the ones that have high FPS with low resolution graphics such as: Cities: Skylines, Minecraft and Civilization V. While on the otherside we have the GPU heavy games which show higher frame rates when running on a higher quality graphics card such as: The Witcher 3, Metro: Last Light and Borderlands 2. The CPU intensive games given as an example require many more calculations for the gameplay. The GPU games are more focused on shaders and impressive graphics.
+If we look at video games we find that some games are more CPU intensive while others are GPU intensive. According to WePC [[12]](https://www.wepc.com/tips/cpu-gpu-bottleneck/), the games that are more CPU heavy are the ones that have high FPS with low-resolution graphics such as Cities, Skylines, Minecraft and Civilization V. On the other hand, we have the GPU heavy games which show higher frame rates when running on a higher quality graphics card such as The Witcher 3, Metro, Last Light and Borderlands 2. The CPU intensive games given as an example require many more calculations for the gameplay. The GPU games are more focused on shaders and impressive graphics.
 
 ## Call Count
-The call count tracks how often something is being called by another object or function. This can be a big drain on frame rate and also the best way to find expensive bugs in the game.
-
-The call count is located in the profiler 
+The call count measures the number of times a function has been called another object or function. This metric can be used to identify the most commonly called functions in your code. Knowing which functions are called most often will allow you to identify where to focus your time optimising. Optimising code that is rarely executed will see less of a return than optimising code that is called often[13]. 
 
 ## References 
 [1] https://en.wikipedia.org/wiki/Profiling_(computer_programming)
@@ -75,3 +73,5 @@ The call count is located in the profiler
 [11] http://blog.logicalincrements.com/2017/09/what-cpu-gpu-computer-bottlenecks-how-to-detect-them/
 
 [12] https://www.wepc.com/tips/cpu-gpu-bottleneck/
+
+[13]https://www.toptal.com/full-stack/code-optimization
