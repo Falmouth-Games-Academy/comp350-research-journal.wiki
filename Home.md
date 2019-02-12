@@ -7,6 +7,7 @@ Welcome to the comp350-research-journal wiki for optimisation!
 * [[A compare and contrast of game post mortems]]
 * [[Back-Face Culling]]
 * [[Big O notation]]
+* [[Code Smell]]
 * [[Compression]]
 * [[Dirty Flag]]
 * [[Draw call batching]]
